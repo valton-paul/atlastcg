@@ -247,14 +247,7 @@ export function CoronaBloom({
   const pulse = useSharedValue(0);
   useEffect(() => {
     pulse.set(
-      withDelay(
-        delay,
-        withRepeat(
-          withTiming(1, { duration: 1600, easing: Easing.inOut(Easing.quad) }),
-          -1,
-          true,
-        ),
-      ),
+      withDelay(delay, withRepeat(withTiming(1, { duration: 1600, easing: Easing.inOut(Easing.quad) }), -1, true)),
     );
     return () => cancelAnimation(pulse);
   }, [pulse, delay]);
@@ -439,10 +432,7 @@ export function PrestigeAtmosphere({
   const progress = useSharedValue(0);
   useEffect(() => {
     progress.set(
-      withDelay(
-        delay,
-        withTiming(1, { duration: kind === 'mythic' ? 900 : 600, easing: Easing.out(Easing.cubic) }),
-      ),
+      withDelay(delay, withTiming(1, { duration: kind === 'mythic' ? 900 : 600, easing: Easing.out(Easing.cubic) })),
     );
     return () => cancelAnimation(progress);
   }, [progress, delay, kind]);

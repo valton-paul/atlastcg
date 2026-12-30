@@ -402,12 +402,7 @@ export function WorldMap({
             preserveAspectRatio="xMidYMid meet"
           >
             <Rect x={0} y={0} width={MAP.width} height={MAP.height} fill={colors.nightDeep} />
-            <Countries
-              tiers={tiers}
-              selected={selected}
-              drawHighlight={drawHighlight}
-              drawWinner={drawWinner}
-            />
+            <Countries tiers={tiers} selected={selected} drawHighlight={drawHighlight} drawWinner={drawWinner} />
           </Svg>
         </Animated.View>
       </GestureDetector>

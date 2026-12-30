@@ -127,11 +127,9 @@ describe('expéditions', () => {
     const user = await startedPlayer();
     await finishSteps(user);
     const packsBefore = (await availablePacks(db, user)).length;
-    const fragmentsBefore = await scalar<number>(
-      db,
-      'select fragments from public.player_wallets where user_id = $1',
-      [user],
-    );
+    const fragmentsBefore = await scalar<number>(db, 'select fragments from public.player_wallets where user_id = $1', [
+      user,
+    ]);
     const xpBefore = await scalar<number>(db, 'select exploration_xp from public.profiles where id = $1', [user]);
 
     const first = await rpc<{

@@ -24,14 +24,14 @@ Expo SDK 58 · React Native · TypeScript · Expo Router · Supabase (PostgreSQL
 
 ## Ce que fait l’application
 
-| Pilier | Description |
-| --- | --- |
-| **Paquets** | Classique, Premium et Légendaire — 5 cartes par sachet, raretés du commun au mythique. Un nouveau compte démarre avec **14 classiques, 1 premium et 1 légendaire**. |
-| **Collection** | ~995 cartes sur **199 pays** : pays, capitales, monuments, paysages, cultures. Filtres par rareté, continent, albums thématiques. |
-| **Carte du monde** | Chaque pays découvert s’illumine. Les destinations d’expédition se tirent au sort (charges régénérées dans le temps). |
-| **Expéditions** | Situer un pays, découvrir un lieu, répondre à un quiz — XP d’exploration, fragments et maîtrise par pays. |
-| **Économie** | Doublons → fragments → boutique. Paquets minuteur (1 classique toutes les 10 min, réserve plafonnée). |
-| **Social** | Pseudos, codes publics, amis. |
+| Pilier             | Description                                                                                                                                                         |
+| ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Paquets**        | Classique, Premium et Légendaire — 5 cartes par sachet, raretés du commun au mythique. Un nouveau compte démarre avec **14 classiques, 1 premium et 1 légendaire**. |
+| **Collection**     | ~995 cartes sur **199 pays** : pays, capitales, monuments, paysages, cultures. Filtres par rareté, continent, albums thématiques.                                   |
+| **Carte du monde** | Chaque pays découvert s’illumine. Les destinations d’expédition se tirent au sort (charges régénérées dans le temps).                                               |
+| **Expéditions**    | Situer un pays, découvrir un lieu, répondre à un quiz — XP d’exploration, fragments et maîtrise par pays.                                                           |
+| **Économie**       | Doublons → fragments → boutique. Paquets minuteur (1 classique toutes les 10 min, réserve plafonnée).                                                               |
+| **Social**         | Pseudos, codes publics, amis.                                                                                                                                       |
 
 Le contenu éditorial vit dans `content/` (JSON) ; les migrations SQL et le seed généré vivent dans `supabase/`.
 
@@ -85,9 +85,9 @@ La CLI mémorise ce qui est déjà appliqué : relancer `db:push` n’envoie que
 
 Dans **Authentication → URL Configuration** :
 
-| Réglage | Exemple local | Exemple prod |
-| --- | --- | --- |
-| **Site URL** | `http://localhost:8081` | votre URL déployée |
+| Réglage           | Exemple local                                                                             | Exemple prod        |
+| ----------------- | ----------------------------------------------------------------------------------------- | ------------------- |
+| **Site URL**      | `http://localhost:8081`                                                                   | votre URL déployée  |
 | **Redirect URLs** | `http://localhost:8081/**`, `atlas://auth/callback`, `atlas://reset-password`, `exp://**` | idem + domaine prod |
 
 Sans confirmation d’e-mail désactivée côté projet, l’inscription envoie vers l’écran « Validez votre e-mail » tant que le lien n’est pas cliqué.
@@ -116,16 +116,16 @@ npm run db:push
 
 ## Aperçu des écrans
 
-| Écran | Aperçu |
-| --- | --- |
-| Connexion | <img src="public/images/sign-in.png" alt="Connexion" width="220" /> |
-| Inscription | <img src="public/images/sign-up.png" alt="Inscription" width="220" /> |
-| Accueil / paquets | <img src="public/images/home-packs.png" alt="Paquets" width="220" /> |
-| Collection | <img src="public/images/collection.png" alt="Collection" width="220" /> |
-| Fiche carte | <img src="public/images/card-detail.png" alt="Carte" width="220" /> |
-| Carte du monde | <img src="public/images/world-map.png" alt="Monde" width="220" /> |
-| Fiche pays | <img src="public/images/country-france.png" alt="France" width="220" /> |
-| Bienvenue | <img src="public/images/welcome.png" alt="Bienvenue" width="220" /> |
+| Écran             | Aperçu                                                                  |
+| ----------------- | ----------------------------------------------------------------------- |
+| Connexion         | <img src="public/images/sign-in.png" alt="Connexion" width="220" />     |
+| Inscription       | <img src="public/images/sign-up.png" alt="Inscription" width="220" />   |
+| Accueil / paquets | <img src="public/images/home-packs.png" alt="Paquets" width="220" />    |
+| Collection        | <img src="public/images/collection.png" alt="Collection" width="220" /> |
+| Fiche carte       | <img src="public/images/card-detail.png" alt="Carte" width="220" />     |
+| Carte du monde    | <img src="public/images/world-map.png" alt="Monde" width="220" />       |
+| Fiche pays        | <img src="public/images/country-france.png" alt="France" width="220" /> |
+| Bienvenue         | <img src="public/images/welcome.png" alt="Bienvenue" width="220" />     |
 
 ## Commandes utiles
 

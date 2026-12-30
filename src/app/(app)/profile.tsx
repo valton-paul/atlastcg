@@ -107,9 +107,7 @@ export default function ProfileScreen() {
           onPress={() =>
             Share.share({
               message: `Ajoute-moi sur Atlas TCG avec mon code explorateur : ${profile.public_code}`,
-            }).catch(
-              () => undefined,
-            )
+            }).catch(() => undefined)
           }
         />
       </Surface>

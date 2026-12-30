@@ -119,9 +119,7 @@ const shopSchema = z.object({
 export function parseSettings(rows: { key: string; value?: unknown }[]): EconomySettings {
   const shop = shopSchema.safeParse(rows.find((r) => r.key === 'fragment_shop')?.value);
   return {
-    fragmentOffers: shop.success
-      ? shop.data.offers.map((o) => ({ packSlug: o.pack_slug, cost: o.cost }))
-      : [],
+    fragmentOffers: shop.success ? shop.data.offers.map((o) => ({ packSlug: o.pack_slug, cost: o.cost })) : [],
   };
 }
 

@@ -260,7 +260,10 @@ export function RevealCard({
         withDelay(
           effect.flip * 0.5,
           withRepeat(
-            withSequence(withTiming(afterGlow, { duration: pulseMs }), withTiming(afterGlow * 0.55, { duration: pulseMs })),
+            withSequence(
+              withTiming(afterGlow, { duration: pulseMs }),
+              withTiming(afterGlow * 0.55, { duration: pulseMs }),
+            ),
             -1,
             true,
           ),
@@ -332,10 +335,7 @@ export function RevealCard({
         <LightRays color={accent} size={CARD_HEIGHT * 1.45} delay={burstDelay} intensity={0.35} />
       ) : null}
       {/* Halo = lueur de bord uniquement, sans plateau opaque derrière la carte. */}
-      <Animated.View
-        pointerEvents="none"
-        style={[styles.rimGlow, { borderColor: accent }, rimStyle]}
-      />
+      <Animated.View pointerEvents="none" style={[styles.rimGlow, { borderColor: accent }, rimStyle]} />
       {showStandardFx && effect.ring ? <Shockwave color={accent} size={CARD_HEIGHT * 0.95} delay={burstDelay} /> : null}
       {showEffects && isNew ? (
         <View style={styles.statusSlot}>
@@ -368,11 +368,7 @@ export function RevealCard({
           <Animated.View style={[styles.face, frontStyle]}>
             <AtlasCard card={card} isNew={false} quantity={quantity} size="large" />
             {flipped && !isNew ? (
-              <DuplicateConversion
-                fragments={fragments}
-                delay={convertDelay}
-                onConvert={onDuplicateConvert}
-              />
+              <DuplicateConversion fragments={fragments} delay={convertDelay} onConvert={onDuplicateConvert} />
             ) : null}
           </Animated.View>
         </Pressable>

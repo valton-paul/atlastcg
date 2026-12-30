@@ -24,8 +24,8 @@ export default function LegalScreen() {
 
       <SectionHeader title="Ce qu’Atlas TCG ne fait pas" />
       <Text color={colors.textMuted}>
-        Atlas TCG n’affiche aucune publicité, ne vend aucun paquet, n’utilise pas de traceur publicitaire et n’envoie pas
-        de notification.
+        Atlas TCG n’affiche aucune publicité, ne vend aucun paquet, n’utilise pas de traceur publicitaire et n’envoie
+        pas de notification.
       </Text>
 
       <SectionHeader title="Visibilité" />
@@ -43,8 +43,7 @@ export default function LegalScreen() {
       <SectionHeader title="Contenus et crédits" />
       <Text color={colors.textMuted}>
         Les contours des pays proviennent de Natural Earth (domaine public), via le jeu de données world-atlas. Les
-        textes culturels sont rédigés pour Atlas TCG et accompagnés de leurs sources ; signalez toute erreur à
-        l’équipe.
+        textes culturels sont rédigés pour Atlas TCG et accompagnés de leurs sources ; signalez toute erreur à l’équipe.
         Polices : Fraunces et Inter (licence SIL Open Font).
       </Text>
     </Screen>

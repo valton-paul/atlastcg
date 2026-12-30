@@ -130,21 +130,19 @@ export function capitalChoices(country: CountryEntry, all: CountryEntry[]): { ch
 function cardsForCountry(country: CountryEntry): CatalogCard[] {
   const iso = country.iso.toLowerCase();
   const { cards } = country;
-  const heritageCards = [cards.heritage, ...(cards.extras ?? [])].map(
-    (h): CatalogCard => ({
-      slug: h.slug,
-      title: h.title,
-      subtitle: h.subtitle ?? null,
-      category: h.category,
-      rarity: h.rarity,
-      countryCode: country.iso,
-      illustrationPath: h.illustration ?? null,
-      illustrationCredit: h.illustrationCredit ?? null,
-      discoveryText: h.discovery,
-      funFact: h.fact,
-      sources: h.sources,
-    }),
-  );
+  const heritageCards = [cards.heritage, ...(cards.extras ?? [])].map((h): CatalogCard => ({
+    slug: h.slug,
+    title: h.title,
+    subtitle: h.subtitle ?? null,
+    category: h.category,
+    rarity: h.rarity,
+    countryCode: country.iso,
+    illustrationPath: h.illustration ?? null,
+    illustrationCredit: h.illustrationCredit ?? null,
+    discoveryText: h.discovery,
+    funFact: h.fact,
+    sources: h.sources,
+  }));
   return [
     {
       slug: `pays-${iso}`,
@@ -388,8 +386,7 @@ export function parseCatalog(
         }
         const packSlug = (entry as { pack_slug?: unknown }).pack_slug;
         const quantity = (entry as { quantity?: unknown }).quantity;
-        if (typeof packSlug !== 'string' || !packSlugs.has(packSlug))
-          issues.push({ path, message: 'paquet inconnu' });
+        if (typeof packSlug !== 'string' || !packSlugs.has(packSlug)) issues.push({ path, message: 'paquet inconnu' });
         if (typeof quantity !== 'number' || !Number.isInteger(quantity) || quantity < 1 || quantity > 50)
           issues.push({ path, message: 'quantity doit être un entier entre 1 et 50' });
       }
@@ -439,8 +436,7 @@ export function parseCatalog(
       }
       const packSlug = (offer as { pack_slug?: unknown }).pack_slug;
       const cost = (offer as { cost?: unknown }).cost;
-      if (typeof packSlug !== 'string' || !packSlugs.has(packSlug))
-        issues.push({ path, message: 'paquet inconnu' });
+      if (typeof packSlug !== 'string' || !packSlugs.has(packSlug)) issues.push({ path, message: 'paquet inconnu' });
       if (typeof cost !== 'number' || !Number.isInteger(cost) || cost < 1)
         issues.push({ path, message: 'cost doit être un entier ≥ 1' });
     }

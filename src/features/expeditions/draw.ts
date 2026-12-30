@@ -83,8 +83,7 @@ export function useDrawExpedition() {
 
 export function useRevealExpeditionDraw() {
   return useMutation({
-    mutationFn: (drawId: string) =>
-      callRpc('reveal_expedition_draw', { p_draw_id: drawId }, revealSchema),
+    mutationFn: (drawId: string) => callRpc('reveal_expedition_draw', { p_draw_id: drawId }, revealSchema),
   });
 }
 

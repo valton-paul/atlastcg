@@ -187,13 +187,10 @@ export default function ExpeditionScreen() {
     const mistakes = Math.max(0, total - perfect);
     const wasPerfect = finaleReward?.perfect ?? (mistakes === 0 && total > 0);
     const fragments =
-      finaleReward?.fragments ??
-      expedition.reward_fragments + (wasPerfect ? expedition.perfect_bonus_fragments : 0);
+      finaleReward?.fragments ?? expedition.reward_fragments + (wasPerfect ? expedition.perfect_bonus_fragments : 0);
     const xp =
       finaleReward?.xp ??
-      expedition.reward_xp +
-        list.length * expedition.step_xp +
-        (wasPerfect ? expedition.perfect_bonus_xp : 0);
+      expedition.reward_xp + list.length * expedition.step_xp + (wasPerfect ? expedition.perfect_bonus_xp : 0);
 
     return (
       <Screen back title={expedition.title} subtitle={country?.name}>
@@ -239,17 +236,11 @@ export default function ExpeditionScreen() {
           </View>
           {finaleReward?.masteryTier ? (
             <Text align="center" color={colors.textMuted}>
-              Maîtrise :{' '}
-              {MASTERY_TIER_LABELS[finaleReward.masteryTier as MasteryTier] ?? finaleReward.masteryTier}
+              Maîtrise : {MASTERY_TIER_LABELS[finaleReward.masteryTier as MasteryTier] ?? finaleReward.masteryTier}
               {finaleReward.countryXp != null ? ` · ${finaleReward.countryXp} XP` : ''}
             </Text>
           ) : null}
-          <Button
-            label="Terminer"
-            icon="compass"
-            onPress={() => router.replace('/world')}
-            testID="expedition-finish"
-          />
+          <Button label="Terminer" icon="compass" onPress={() => router.replace('/world')} testID="expedition-finish" />
         </Surface>
       </Screen>
     );
@@ -367,15 +358,7 @@ function StepTimeline({
   );
 }
 
-function StepCard({
-  step,
-  heroUri,
-  stepXp,
-}: {
-  step: ExpeditionStep;
-  heroUri: string | null;
-  stepXp: number;
-}) {
+function StepCard({ step, heroUri, stepXp }: { step: ExpeditionStep; heroUri: string | null; stepXp: number }) {
   const submit = useSubmitStep();
   const invalidate = useInvalidatePlayer();
   const haptic = useHaptics();
@@ -443,11 +426,7 @@ function StepCard({
       {step.body ? <Text color={colors.textMuted}>{step.body}</Text> : null}
 
       {step.kind === 'discover' ? (
-        <Button
-          label="J’ai lu, continuer"
-          onPress={() => send(null)}
-          loading={submit.isPending}
-        />
+        <Button label="J’ai lu, continuer" onPress={() => send(null)} loading={submit.isPending} />
       ) : (
         <View style={styles.choices} accessibilityRole="radiogroup">
           {(step.choices ?? []).map((label, index) => {
@@ -478,7 +457,9 @@ function StepCard({
       )}
 
       {wrong ? (
-        <InlineMessage message={`Pas tout à fait. ${answer.explanation} Vous pouvez réessayer — le bonus de précision sera perdu.`} />
+        <InlineMessage
+          message={`Pas tout à fait. ${answer.explanation} Vous pouvez réessayer — le bonus de précision sera perdu.`}
+        />
       ) : null}
       {submit.isError ? <InlineMessage tone="error" message={errorMessage(submit.error)} /> : null}
       {step.kind !== 'discover' ? (

@@ -11,10 +11,7 @@
       "rarity": "epic",
       "discovery": "Vaste complexe cultuel de Thèbes antique, sur la rive orientale du Nil.",
       "fact": "Ses salles hypostyles et ses obélisques en font l’un des plus grands ensembles religieux de l’Égypte pharaonique.",
-      "sources": [
-        "UNESCO — Ancient Thebes with its Necropolis",
-        "Britannica — Karnak"
-      ]
+      "sources": ["UNESCO — Ancient Thebes with its Necropolis", "Britannica — Karnak"]
     }
   },
   {
@@ -29,9 +26,7 @@
       "rarity": "rare",
       "discovery": "Village fortifié en pisé au pied du Haut Atlas, étape historique des caravanes sahariennes.",
       "fact": "Inscrit au patrimoine mondial, il a servi de décor à de nombreux films pour ses kasbahs de terre.",
-      "sources": [
-        "UNESCO — Ksar of Ait-Ben-Haddou"
-      ]
+      "sources": ["UNESCO — Ksar of Ait-Ben-Haddou"]
     }
   },
   {
@@ -46,9 +41,7 @@
       "rarity": "rare",
       "discovery": "Ancienne capitale coloniale située sur une île du fleuve Sénégal, au nord du pays.",
       "fact": "Son plan urbain colonial et ses façades colorées sont inscrits au patrimoine mondial depuis 2000.",
-      "sources": [
-        "UNESCO — Island of Saint-Louis"
-      ]
+      "sources": ["UNESCO — Island of Saint-Louis"]
     }
   },
   {
@@ -63,10 +56,7 @@
       "rarity": "epic",
       "discovery": "Ancienne capitale du royaume d’Aksoum, haut lieu du christianisme éthiopien.",
       "fact": "Ses stèles monolithiques et ses tombes royales témoignent d’une puissance africaine antique liée au commerce de la mer Rouge.",
-      "sources": [
-        "UNESCO — Aksum",
-        "Britannica — Aksum"
-      ]
+      "sources": ["UNESCO — Aksum", "Britannica — Aksum"]
     }
   },
   {
@@ -81,10 +71,7 @@
       "rarity": "legendary",
       "discovery": "Ensemble de sites fossilifères autour de Sterkfontein, au nord-ouest de Johannesburg.",
       "fact": "On y a découvert des restes d’australopithèques, dont le célèbre « Little Foot », clés de l’évolution humaine.",
-      "sources": [
-        "UNESCO — Fossil Hominid Sites of South Africa",
-        "Britannica — Cradle of Humankind"
-      ]
+      "sources": ["UNESCO — Fossil Hominid Sites of South Africa", "Britannica — Cradle of Humankind"]
     }
   },
   {
@@ -99,9 +86,7 @@
       "rarity": "rare",
       "discovery": "Cité romaine fondée sous Trajan dans les Aurès, au nord-est de l’Algérie.",
       "fact": "Son plan en damier, son arc de triomphe et son théâtre illustrent l’urbanisme romain en Afrique du Nord.",
-      "sources": [
-        "UNESCO — Timgad"
-      ]
+      "sources": ["UNESCO — Timgad"]
     }
   },
   {
@@ -116,9 +101,7 @@
       "rarity": "uncommon",
       "discovery": "Falaises d’argile rouge érodées offrant un panorama lunaire au sud de Luanda.",
       "fact": "Le vent et la pluie y ont sculpté des formations rappelant un paysage de cratères.",
-      "sources": [
-        "Britannica — Angola"
-      ]
+      "sources": ["Britannica — Angola"]
     }
   },
   {
@@ -133,9 +116,7 @@
       "rarity": "common",
       "discovery": "Citadelle portugaise du XVIe siècle dominant la baie de Luanda.",
       "fact": "Elle abrite aujourd’hui le Musée des Forces Armées et rappelle le rôle de Luanda dans la traite atlantique.",
-      "sources": [
-        "Britannica — Luanda"
-      ]
+      "sources": ["Britannica — Luanda"]
     }
   },
   {
@@ -150,9 +131,7 @@
       "rarity": "epic",
       "discovery": "Massif de quartzite du désert du Kalahari, lieu sacré des peuples San.",
       "fact": "Plus de 4 500 peintures rupestres y ont été recensées ; le site est inscrit au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Tsodilo"
-      ]
+      "sources": ["UNESCO — Tsodilo"]
     }
   },
   {
@@ -167,9 +146,7 @@
       "rarity": "rare",
       "discovery": "Parc frontalier du fleuve Chobe, célèbre pour ses densités d’éléphants.",
       "fact": "En saison sèche, des centaines d’éléphants se rassemblent le long du fleuve pour s’abreuver.",
-      "sources": [
-        "Britannica — Chobe National Park"
-      ]
+      "sources": ["Britannica — Chobe National Park"]
     }
   },
   {
@@ -184,9 +161,7 @@
       "rarity": "rare",
       "discovery": "Ensemble de bas-fourneaux et de vestiges sidérurgiques répartis dans plusieurs provinces.",
       "fact": "Ils documentent une tradition du fer vieille de plus de 2 500 ans, inscrite au patrimoine mondial en 2019.",
-      "sources": [
-        "UNESCO — Ancient Ferrous Metallurgy Sites of Burkina Faso"
-      ]
+      "sources": ["UNESCO — Ancient Ferrous Metallurgy Sites of Burkina Faso"]
     }
   },
   {
@@ -201,9 +176,7 @@
       "rarity": "uncommon",
       "discovery": "Mosquée soudanaise en banco du début du XXe siècle, au cœur de Sya.",
       "fact": "Ses tours et ses poutres saillantes illustrent l’architecture de terre ouest-africaine.",
-      "sources": [
-        "Britannica — Bobo Dioulasso"
-      ]
+      "sources": ["Britannica — Bobo Dioulasso"]
     }
   },
   {
@@ -218,9 +191,7 @@
       "rarity": "rare",
       "discovery": "Ensemble rituel de percussions royales, patrimoine culturel immatériel de l’UNESCO.",
       "fact": "Les batteurs du karyenda accompagnent jadis les cérémonies de la cour et aujourd’hui les grandes fêtes nationales.",
-      "sources": [
-        "UNESCO — Le rituel du tambour royal du Burundi"
-      ]
+      "sources": ["UNESCO — Le rituel du tambour royal du Burundi"]
     }
   },
   {
@@ -235,9 +206,7 @@
       "rarity": "common",
       "discovery": "Forêt de montagne couvrant une partie de la crête Congo-Nil.",
       "fact": "C’est l’un des derniers grands massifs forestiers du Burundi, refuge de chimpanzés et d’oiseaux endémiques.",
-      "sources": [
-        "Britannica — Burundi"
-      ]
+      "sources": ["Britannica — Burundi"]
     }
   },
   {
@@ -252,10 +221,7 @@
       "rarity": "rare",
       "discovery": "Monument au bord de l’Atlantique, sur la Route de l’Esclave à Ouidah.",
       "fact": "Elle symbolise le départ forcé de captifs vers les Amériques depuis l’ancien royaume du Dahomey.",
-      "sources": [
-        "UNESCO — Slave Route Project",
-        "Britannica — Ouidah"
-      ]
+      "sources": ["UNESCO — Slave Route Project", "Britannica — Ouidah"]
     }
   },
   {
@@ -270,9 +236,7 @@
       "rarity": "uncommon",
       "discovery": "Cité lacustre de maisons sur pilotis, au nord de Cotonou.",
       "fact": "Fondée par des réfugiés toffin fuyant les razzias, elle est parfois appelée « Venise de l’Afrique ».",
-      "sources": [
-        "Britannica — Ganvié"
-      ]
+      "sources": ["Britannica — Ganvié"]
     }
   },
   {
@@ -287,9 +251,7 @@
       "rarity": "uncommon",
       "discovery": "Palais traditionnel bamiléké et case patrimoniale au cœur des Hauts-Plateaux.",
       "fact": "Ses toits coniques et ses sculptures sur bois incarnent l’autorité des chefferies de l’Ouest camerounais.",
-      "sources": [
-        "Britannica — Bamileke"
-      ]
+      "sources": ["Britannica — Bamileke"]
     }
   },
   {
@@ -304,9 +266,7 @@
       "rarity": "common",
       "discovery": "Réserve de savane sahélienne près du lac Tchad, l’une des plus anciennes d’Afrique centrale.",
       "fact": "Éléphants, girafes et lions y fréquentent les mares en saison sèche.",
-      "sources": [
-        "Britannica — Waza National Park"
-      ]
+      "sources": ["Britannica — Waza National Park"]
     }
   },
   {
@@ -321,10 +281,7 @@
       "rarity": "rare",
       "discovery": "Stratovolcan actif culminant à près de 2 800 m, point culminant du Cap-Vert.",
       "fact": "Une éruption en 2014–2015 a détruit des villages dans la caldeira de Chã das Caldeiras.",
-      "sources": [
-        "Britannica — Fogo",
-        "Smithsonian GVP — Fogo"
-      ]
+      "sources": ["Britannica — Fogo", "Smithsonian GVP — Fogo"]
     }
   },
   {
@@ -339,9 +296,7 @@
       "rarity": "common",
       "discovery": "Vieille ville de la capitale, autour de la mosquée du Vendredi et du port.",
       "fact": "Ses ruelles et ses maisons de pierre volcanique témoignent d’un héritage swahili et arabo-islamique.",
-      "sources": [
-        "Britannica — Moroni"
-      ]
+      "sources": ["Britannica — Moroni"]
     }
   },
   {
@@ -356,9 +311,7 @@
       "rarity": "uncommon",
       "discovery": "Cratère lacustre aux eaux alcalines, près de Mitsamiouli.",
       "fact": "Sa couleur change selon les saisons et les colonies de micro-algues.",
-      "sources": [
-        "Britannica — Comoros"
-      ]
+      "sources": ["Britannica — Comoros"]
     }
   },
   {
@@ -373,9 +326,7 @@
       "rarity": "rare",
       "discovery": "Première capitale coloniale de Côte d’Ivoire, au bord de la lagune et de l’Atlantique.",
       "fact": "Son quartier France, ses bâtiments administratifs et ses maisons de commerce sont inscrits au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Historic Town of Grand-Bassam"
-      ]
+      "sources": ["UNESCO — Historic Town of Grand-Bassam"]
     }
   },
   {
@@ -390,9 +341,7 @@
       "rarity": "rare",
       "discovery": "L’une des dernières forêts primaires d’Afrique de l’Ouest, refuge de chimpanzés et d’éléphants de forêt.",
       "fact": "Inscrit au patrimoine mondial, il conserve une biodiversité exceptionnelle menacée par le braconnage et la déforestation.",
-      "sources": [
-        "UNESCO — Taï National Park"
-      ]
+      "sources": ["UNESCO — Taï National Park"]
     }
   },
   {
@@ -407,9 +356,7 @@
       "rarity": "rare",
       "discovery": "Lac salé à la frontière éthiopienne, bordé de cheminées de carbonate de calcium.",
       "fact": "Ses paysages lunaires et ses flamants roses en font un site emblématique du rift afar.",
-      "sources": [
-        "Britannica — Lake Abbe"
-      ]
+      "sources": ["Britannica — Lake Abbe"]
     }
   },
   {
@@ -424,9 +371,7 @@
       "rarity": "common",
       "discovery": "Dernier grand massif forestier de Djibouti, sur les pentes des monts Goda.",
       "fact": "On y trouve encore le genévrier d’Afrique et une avifaune rare dans la Corne de l’Afrique.",
-      "sources": [
-        "Britannica — Djibouti"
-      ]
+      "sources": ["Britannica — Djibouti"]
     }
   },
   {
@@ -441,9 +386,7 @@
       "rarity": "uncommon",
       "discovery": "Immense dôme de granit près de Mbabane, l’un des plus grands monolithes du monde.",
       "fact": "Ses pentes lisses attirent randonneurs et grimpeurs surplombant la vallée du Mbuluzi.",
-      "sources": [
-        "Britannica — Eswatini"
-      ]
+      "sources": ["Britannica — Eswatini"]
     }
   },
   {
@@ -458,9 +401,7 @@
       "rarity": "common",
       "discovery": "Plus grande aire protégée d’Eswatini, vallées et plateaux du Highveld.",
       "fact": "Ses cascades et sa flore de montagne abritent antilopes et oiseaux endémiques.",
-      "sources": [
-        "Britannica — Malolotja"
-      ]
+      "sources": ["Britannica — Malolotja"]
     }
   },
   {
@@ -475,9 +416,7 @@
       "rarity": "rare",
       "discovery": "Parc de forêt dense centré sur le fleuve Ivindo et les chutes de Kongou.",
       "fact": "Inscrit au patrimoine mondial en 2021 pour ses écosystèmes intacts et ses clairières à éléphants.",
-      "sources": [
-        "UNESCO — Ivindo National Park"
-      ]
+      "sources": ["UNESCO — Ivindo National Park"]
     }
   },
   {
@@ -492,9 +431,7 @@
       "rarity": "uncommon",
       "discovery": "Parc côtier où savane, lagune et océan se rencontrent.",
       "fact": "On y observe parfois des éléphants et des buffles marchant sur la plage.",
-      "sources": [
-        "Britannica — Loango National Park"
-      ]
+      "sources": ["Britannica — Loango National Park"]
     }
   },
   {
@@ -509,9 +446,7 @@
       "rarity": "epic",
       "discovery": "Alignements mégalithiques partagés avec le Sénégal, datés du IIIe siècle av. J.-C. au XVIe siècle.",
       "fact": "Les cercles de Wassu et Kerbatch sont inscrits au patrimoine mondial pour leur densité exceptionnelle.",
-      "sources": [
-        "UNESCO — Stone Circles of Senegambia"
-      ]
+      "sources": ["UNESCO — Stone Circles of Senegambia"]
     }
   },
   {
@@ -526,9 +461,7 @@
       "rarity": "common",
       "discovery": "Village et musée associés à l’île Kunta Kinteh, sur la rive nord de la Gambie.",
       "fact": "Le site fait partie du bien UNESCO « Île Kunta Kinteh et sites associés », mémoire de la traite.",
-      "sources": [
-        "UNESCO — Kunta Kinteh Island and Related Sites"
-      ]
+      "sources": ["UNESCO — Kunta Kinteh Island and Related Sites"]
     }
   },
   {
@@ -543,10 +476,7 @@
       "rarity": "epic",
       "discovery": "Plus ancienne forteresse européenne d’Afrique subsaharienne, fondée par les Portugais en 1482.",
       "fact": "Devenue comptoir de la traite, elle fait partie des Forts et châteaux du Ghana inscrits à l’UNESCO.",
-      "sources": [
-        "UNESCO — Forts and Castles of Ghana",
-        "Britannica — Elmina Castle"
-      ]
+      "sources": ["UNESCO — Forts and Castles of Ghana", "Britannica — Elmina Castle"]
     }
   },
   {
@@ -561,9 +491,7 @@
       "rarity": "rare",
       "discovery": "Massif de plateaux et de falaises, « château d’eau » de l’Afrique de l’Ouest.",
       "fact": "Les sources du Sénégal, de la Gambie et du Niger y prennent naissance.",
-      "sources": [
-        "Britannica — Fouta Djallon"
-      ]
+      "sources": ["Britannica — Fouta Djallon"]
     }
   },
   {
@@ -578,9 +506,7 @@
       "rarity": "common",
       "discovery": "Vaste mosquée inaugurée en 1982, l’une des plus grandes d’Afrique de l’Ouest.",
       "fact": "Financée avec l’aide de l’Arabie saoudite, elle peut accueillir des dizaines de milliers de fidèles.",
-      "sources": [
-        "Britannica — Conakry"
-      ]
+      "sources": ["Britannica — Conakry"]
     }
   },
   {
@@ -595,9 +521,7 @@
       "rarity": "uncommon",
       "discovery": "Plus grand parc de Guinée équatoriale, forêt atlantique d’Afrique centrale.",
       "fact": "Il protège gorilles, chimpanzés et éléphants de forêt sur les monts de Niefang.",
-      "sources": [
-        "Britannica — Monte Alén National Park"
-      ]
+      "sources": ["Britannica — Monte Alén National Park"]
     }
   },
   {
@@ -612,9 +536,7 @@
       "rarity": "common",
       "discovery": "Cathédrale néogothique édifiée au début du XXe siècle sur l’île de Bioko.",
       "fact": "Ses flèches blanches marquent le centre historique de la capitale.",
-      "sources": [
-        "Britannica — Malabo"
-      ]
+      "sources": ["Britannica — Malabo"]
     }
   },
   {
@@ -629,9 +551,7 @@
       "rarity": "uncommon",
       "discovery": "Comptoir portugais du XVIe siècle sur le fleuve Cacheu, lié à la traite atlantique.",
       "fact": "Le fort abrite un musée sur l’histoire de la traite et la résistance locale.",
-      "sources": [
-        "Britannica — Cacheu"
-      ]
+      "sources": ["Britannica — Cacheu"]
     }
   },
   {
@@ -646,9 +566,7 @@
       "rarity": "common",
       "discovery": "Fête populaire annuelle mêlant masques, danses et défilés de quartiers.",
       "fact": "Les groupes de jeunes rivalisent de créativité en costumes colorés dans les rues de la capitale.",
-      "sources": [
-        "Britannica — Guinea-Bissau"
-      ]
+      "sources": ["Britannica — Guinea-Bissau"]
     }
   },
   {
@@ -663,9 +581,7 @@
       "rarity": "epic",
       "discovery": "Plus ancienne cité swahilie encore habitée, sur une île de la côte indienne.",
       "fact": "Ses ruelles sans voitures, ses maisons de corail et sa culture musulmane sont inscrits au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Lamu Old Town"
-      ]
+      "sources": ["UNESCO — Lamu Old Town"]
     }
   },
   {
@@ -680,9 +596,7 @@
       "rarity": "rare",
       "discovery": "Montagne-plateau fortifiée, berceau du royaume basotho sous Moshoeshoe Ier.",
       "fact": "Jamais prise militairement, elle reste un lieu de mémoire nationale du Lesotho.",
-      "sources": [
-        "Britannica — Thaba Bosiu"
-      ]
+      "sources": ["Britannica — Thaba Bosiu"]
     }
   },
   {
@@ -697,9 +611,7 @@
       "rarity": "uncommon",
       "discovery": "Cascade d’environ 192 m, l’une des plus hautes d’Afrique australe à chute unique.",
       "fact": "Elle alimente un canyon spectaculaire dans les montagnes du Maloti.",
-      "sources": [
-        "Britannica — Lesotho"
-      ]
+      "sources": ["Britannica — Lesotho"]
     }
   },
   {
@@ -714,10 +626,7 @@
       "rarity": "uncommon",
       "discovery": "Îlot sur la Mesurado où débarquèrent les premiers colons afro-américains en 1822.",
       "fact": "Il symbolise la fondation de la colonie qui deviendra le Liberia indépendant.",
-      "sources": [
-        "Britannica — Liberia",
-        "Britannica — Monrovia"
-      ]
+      "sources": ["Britannica — Liberia", "Britannica — Monrovia"]
     }
   },
   {
@@ -732,9 +641,7 @@
       "rarity": "common",
       "discovery": "Cascades en forêt près de Gbarnga, site naturel populaire du centre du Liberia.",
       "fact": "Deux chutes successives y alimentent des bassins naturels fréquentés par les visiteurs.",
-      "sources": [
-        "Britannica — Liberia"
-      ]
+      "sources": ["Britannica — Liberia"]
     }
   },
   {
@@ -749,9 +656,7 @@
       "rarity": "epic",
       "discovery": "Cité antique punique puis romaine sur la côte méditerranéenne, à l’ouest de Tripoli.",
       "fact": "Son théâtre restauré et ses temples témoignent du commerce saharien et maritime de la Tripolitaine.",
-      "sources": [
-        "UNESCO — Archaeological Site of Sabratha"
-      ]
+      "sources": ["UNESCO — Archaeological Site of Sabratha"]
     }
   },
   {
@@ -766,9 +671,7 @@
       "rarity": "rare",
       "discovery": "Oasis fortifiée du Sahara, « perle du désert », à la frontière algérienne et tunisienne.",
       "fact": "Son tissu urbain couvert et ses maisons à patio sont inscrits au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Old Town of Ghadamès"
-      ]
+      "sources": ["UNESCO — Old Town of Ghadamès"]
     }
   },
   {
@@ -783,9 +686,7 @@
       "rarity": "epic",
       "discovery": "Colline sacrée et résidence royale merina, au nord d’Antananarivo.",
       "fact": "Palais, enceintes et lieux de culte y incarnent l’identité politique et spirituelle du royaume merina.",
-      "sources": [
-        "UNESCO — Royal Hill of Ambohimanga"
-      ]
+      "sources": ["UNESCO — Royal Hill of Ambohimanga"]
     }
   },
   {
@@ -800,9 +701,7 @@
       "rarity": "rare",
       "discovery": "Plus grand ensemble de peintures rupestres d’Afrique centrale, lié aux Chewa et Akafula.",
       "fact": "Inscrit au patrimoine mondial, le site compte plus de 120 abris ornés.",
-      "sources": [
-        "UNESCO — Chongoni Rock-Art Area"
-      ]
+      "sources": ["UNESCO — Chongoni Rock-Art Area"]
     }
   },
   {
@@ -817,9 +716,7 @@
       "rarity": "uncommon",
       "discovery": "Massif granitique culminant à 3 002 m, point culminant du Malawi.",
       "fact": "Ses plateaux brumeux abritent des forêts de cèdres du Mulanje, espèce endémique menacée.",
-      "sources": [
-        "Britannica — Mulanje Massif"
-      ]
+      "sources": ["Britannica — Mulanje Massif"]
     }
   },
   {
@@ -834,10 +731,7 @@
       "rarity": "legendary",
       "discovery": "Escarpement de grès du pays dogon, villages perchés et sanctuaires rupestres.",
       "fact": "Architecture, masques et cosmogonie dogon y forment un paysage culturel inscrit au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Cliff of Bandiagara (Land of the Dogons)",
-        "Britannica — Dogon"
-      ]
+      "sources": ["UNESCO — Cliff of Bandiagara (Land of the Dogons)", "Britannica — Dogon"]
     }
   },
   {
@@ -852,9 +746,7 @@
       "rarity": "uncommon",
       "discovery": "Dunes de sables latéritiques aux teintes naturelles contrastées, dans le sud-ouest de Maurice.",
       "fact": "L’oxydation du fer et de l’aluminium y crée des bandes ocre, violettes et rouges sans se mélanger.",
-      "sources": [
-        "Britannica — Mauritius"
-      ]
+      "sources": ["Britannica — Mauritius"]
     }
   },
   {
@@ -869,9 +761,7 @@
       "rarity": "rare",
       "discovery": "Immense parc côtier de dunes, îles et vasières entre Nouadhibou et Cap Timiris.",
       "fact": "Halte majeure pour les oiseaux migrateurs paléarctiques, inscrit au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Banc d'Arguin National Park"
-      ]
+      "sources": ["UNESCO — Banc d'Arguin National Park"]
     }
   },
   {
@@ -886,9 +776,7 @@
       "rarity": "rare",
       "discovery": "Parc de savane et de forêt au pied du mont Gorongosa, relancé après la guerre civile.",
       "fact": "Sa restauration écologique en a fait un modèle de conservation communautaire en Afrique australe.",
-      "sources": [
-        "Britannica — Gorongosa National Park"
-      ]
+      "sources": ["Britannica — Gorongosa National Park"]
     }
   },
   {
@@ -903,9 +791,7 @@
       "rarity": "uncommon",
       "discovery": "Chaîne d’îles coralliennes du nord du Mozambique, parc national marin et terrestre.",
       "fact": "Récifs, mangroves et villages swahilis y coexistent le long de la côte de l’océan Indien.",
-      "sources": [
-        "Britannica — Quirimbas Islands"
-      ]
+      "sources": ["Britannica — Quirimbas Islands"]
     }
   },
   {
@@ -920,9 +806,7 @@
       "rarity": "epic",
       "discovery": "Site d’art rupestre du Damaraland, parmi les plus riches d’Afrique australe.",
       "fact": "Plus de 2 000 gravures sur grès y représentent animaux et empreintes ; inscrites à l’UNESCO.",
-      "sources": [
-        "UNESCO — Twyfelfontein or /Ui-//aes"
-      ]
+      "sources": ["UNESCO — Twyfelfontein or /Ui-//aes"]
     }
   },
   {
@@ -937,9 +821,7 @@
       "rarity": "rare",
       "discovery": "Parc centré sur l’immense pan salé d’Etosha, point d’eau vital en saison sèche.",
       "fact": "Éléphants, lions, rhinocéros et antilopes s’y concentrent autour des waterholes.",
-      "sources": [
-        "Britannica — Etosha National Park"
-      ]
+      "sources": ["Britannica — Etosha National Park"]
     }
   },
   {
@@ -954,9 +836,7 @@
       "rarity": "rare",
       "discovery": "Immense réserve saharienne alliant massif de l’Aïr et dunes du Ténéré.",
       "fact": "Inscrite au patrimoine mondial, elle abrite addax, gazelles et art rupestre touareg.",
-      "sources": [
-        "UNESCO — Air and Ténéré Natural Reserves"
-      ]
+      "sources": ["UNESCO — Air and Ténéré Natural Reserves"]
     }
   },
   {
@@ -971,10 +851,7 @@
       "rarity": "uncommon",
       "discovery": "Dernière population de girafes d’Afrique de l’Ouest vivant librement en zone peuplée.",
       "fact": "La sous-espèce peralta a été sauvée près de Niamey grâce à une protection communautaire.",
-      "sources": [
-        "Britannica — Niger",
-        "UICN — Giraffa camelopardalis peralta"
-      ]
+      "sources": ["Britannica — Niger", "UICN — Giraffa camelopardalis peralta"]
     }
   },
   {
@@ -989,9 +866,7 @@
       "rarity": "rare",
       "discovery": "Village fortifié et terrasses agricoles des monts Mandara, dans l’État d’Adamawa.",
       "fact": "Premier site culturel nigérian inscrit à l’UNESCO, il illustre une société montagnarde sidérurgique.",
-      "sources": [
-        "UNESCO — Sukur Cultural Landscape"
-      ]
+      "sources": ["UNESCO — Sukur Cultural Landscape"]
     }
   },
   {
@@ -1006,9 +881,7 @@
       "rarity": "epic",
       "discovery": "Enceinte royale baganda abritant les tombeaux de quatre kabakas, à Kampala.",
       "fact": "Le grand toit de chaume du Muzibu Azaala Mpanga est un chef-d’œuvre d’architecture en matériaux végétaux.",
-      "sources": [
-        "UNESCO — Tombs of Buganda Kings at Kasubi"
-      ]
+      "sources": ["UNESCO — Tombs of Buganda Kings at Kasubi"]
     }
   },
   {
@@ -1023,9 +896,7 @@
       "rarity": "rare",
       "discovery": "Réduction spectaculaire du Nil Victoria en un étroit goulot, au cœur d’un parc national.",
       "fact": "Crocodiles et hippopotames peuplent le fleuve en contrebas des cascades.",
-      "sources": [
-        "Britannica — Murchison Falls"
-      ]
+      "sources": ["Britannica — Murchison Falls"]
     }
   },
   {
@@ -1040,9 +911,7 @@
       "rarity": "legendary",
       "discovery": "Ensemble de lieux de mémoire (Nyamata, Murambi, Gisozi, Bisesero) inscrits à l’UNESCO en 2023.",
       "fact": "Ils documentent le génocide des Tutsi de 1994 et le travail de réconciliation du Rwanda.",
-      "sources": [
-        "UNESCO — Memorial sites of the Genocide"
-      ]
+      "sources": ["UNESCO — Memorial sites of the Genocide"]
     }
   },
   {
@@ -1057,9 +926,7 @@
       "rarity": "uncommon",
       "discovery": "Danse guerrière traditionnelle des Intore, autrefois liée à la cour royale.",
       "fact": "Danses, chants et tambours expriment encore la fierté et l’unité culturelle rwandaise.",
-      "sources": [
-        "Britannica — Rwanda"
-      ]
+      "sources": ["Britannica — Rwanda"]
     }
   },
   {
@@ -1074,10 +941,7 @@
       "rarity": "rare",
       "discovery": "Complexe forestier frontalier du Cameroun et du Congo, riche en éléphants et gorilles.",
       "fact": "La clairière de Dzanga Bai concentre des dizaines d’éléphants de forêt autour d’un marais salé.",
-      "sources": [
-        "UNESCO — Sangha Trinational",
-        "Britannica — Dzanga-Sangha"
-      ]
+      "sources": ["UNESCO — Sangha Trinational", "Britannica — Dzanga-Sangha"]
     }
   },
   {
@@ -1092,9 +956,7 @@
       "rarity": "common",
       "discovery": "Cathédrale de la capitale centrafricaine, édifice religieux majeur du centre-ville.",
       "fact": "Elle a accueilli la visite du pape François en 2015, symbole d’espoir en période de crise.",
-      "sources": [
-        "Britannica — Bangui"
-      ]
+      "sources": ["Britannica — Bangui"]
     }
   },
   {
@@ -1109,9 +971,7 @@
       "rarity": "uncommon",
       "discovery": "Grande église de style romano-byzantin construite de 1943 à 1949 à Brazzaville.",
       "fact": "Sa flèche verte et sa nef spacieuse en font un repère de la capitale congolaise.",
-      "sources": [
-        "Britannica — Brazzaville"
-      ]
+      "sources": ["Britannica — Brazzaville"]
     }
   },
   {
@@ -1126,9 +986,7 @@
       "rarity": "rare",
       "discovery": "Forêt primaire du nord du Congo, composante du Trinational de la Sangha.",
       "fact": "Gorilles des plaines, chimpanzés et éléphants de forêt y vivent dans un milieu peu perturbé.",
-      "sources": [
-        "UNESCO — Sangha Trinational"
-      ]
+      "sources": ["UNESCO — Sangha Trinational"]
     }
   },
   {
@@ -1143,9 +1001,7 @@
       "rarity": "rare",
       "discovery": "Parc des monts Kahuzi et Biega, refuge des gorilles de Grauer.",
       "fact": "Inscrit au patrimoine mondial, il est gravement menacé par l’insécurité et l’exploitation minière.",
-      "sources": [
-        "UNESCO — Kahuzi-Biega National Park"
-      ]
+      "sources": ["UNESCO — Kahuzi-Biega National Park"]
     }
   },
   {
@@ -1160,10 +1016,7 @@
       "rarity": "rare",
       "discovery": "Rapides du bas Congo parmi les plus puissants du monde par leur débit.",
       "fact": "Le site concentre un potentiel hydroélectrique exceptionnel sur le second fleuve d’Afrique.",
-      "sources": [
-        "Britannica — Congo River",
-        "Britannica — Inga Falls"
-      ]
+      "sources": ["Britannica — Congo River", "Britannica — Inga Falls"]
     }
   },
   {
@@ -1178,9 +1031,7 @@
       "rarity": "legendary",
       "discovery": "L’un des plus grands atolls coralliens élevés du monde, au sud-ouest des Seychelles.",
       "fact": "Il abrite la plus grande population de tortues géantes des Seychelles, inscrite au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Aldabra Atoll"
-      ]
+      "sources": ["UNESCO — Aldabra Atoll"]
     }
   },
   {
@@ -1195,9 +1046,7 @@
       "rarity": "uncommon",
       "discovery": "Plage bordée de blocs de granite sculptés par l’érosion, sur La Digue.",
       "fact": "Ses rochers et son lagon peu profond en font l’une des images les plus célèbres des Seychelles.",
-      "sources": [
-        "Britannica — Seychelles"
-      ]
+      "sources": ["Britannica — Seychelles"]
     }
   },
   {
@@ -1212,9 +1061,7 @@
       "rarity": "rare",
       "discovery": "Ancien comptoir britannique de traite des esclaves, au nord de Freetown.",
       "fact": "Ses ruines de fort et d’entrepôts rappellent le rôle de la Sierra Leone dans la traite atlantique.",
-      "sources": [
-        "Britannica — Bunce Island"
-      ]
+      "sources": ["Britannica — Bunce Island"]
     }
   },
   {
@@ -1229,9 +1076,7 @@
       "rarity": "common",
       "discovery": "Fromager historique du centre de Freetown, lieu de mémoire des affranchis.",
       "fact": "Selon la tradition, les premiers colons noirs s’y rassemblèrent à la fondation de la ville en 1787.",
-      "sources": [
-        "Britannica — Freetown"
-      ]
+      "sources": ["Britannica — Freetown"]
     }
   },
   {
@@ -1246,9 +1091,7 @@
       "rarity": "uncommon",
       "discovery": "Mosquée historique du quartier Hamar Weyne, parmi les plus anciennes de Mogadiscio.",
       "fact": "Elle témoigne du rayonnement islamique et commercial de la côte somalie au Moyen Âge.",
-      "sources": [
-        "Britannica — Mogadishu"
-      ]
+      "sources": ["Britannica — Mogadishu"]
     }
   },
   {
@@ -1263,9 +1106,7 @@
       "rarity": "common",
       "discovery": "Pointe extrême nord-est de la Corne de l’Afrique, entre golfe d’Aden et océan Indien.",
       "fact": "Les navigateurs antiques le connaissaient comme un repère majeur de la route de l’encens.",
-      "sources": [
-        "Britannica — Cape Guardafui"
-      ]
+      "sources": ["Britannica — Cape Guardafui"]
     }
   },
   {
@@ -1280,9 +1121,7 @@
       "rarity": "epic",
       "discovery": "Montagne sacrée et temples koushites près de Karima, cœur religieux de Napata.",
       "fact": "Avec les sites de la région napatéenne, elle est inscrite au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Gebel Barkal and the Sites of the Napatan Region"
-      ]
+      "sources": ["UNESCO — Gebel Barkal and the Sites of the Napatan Region"]
     }
   },
   {
@@ -1297,9 +1136,7 @@
       "rarity": "rare",
       "discovery": "Capitale de l’un des plus anciens royaumes d’Afrique, en amont de la troisième cataracte.",
       "fact": "Son deffufa de briques crues et ses nécropoles révèlent une civilisation contemporaine de l’Égypte pharaonique.",
-      "sources": [
-        "Britannica — Kerma"
-      ]
+      "sources": ["Britannica — Kerma"]
     }
   },
   {
@@ -1314,10 +1151,7 @@
       "rarity": "uncommon",
       "discovery": "Vaste parc de savane connu pour la migration des antilopes tiang et des gazelles de Mongalla.",
       "fact": "Après des décennies de conflit, il reste l’un des grands réservoirs de faune d’Afrique de l’Est.",
-      "sources": [
-        "Britannica — South Sudan",
-        "African Parks — Boma"
-      ]
+      "sources": ["Britannica — South Sudan", "African Parks — Boma"]
     }
   },
   {
@@ -1332,9 +1166,7 @@
       "rarity": "common",
       "discovery": "Peuple pastoral nilotique du Soudan du Sud, lié aux troupeaux de zébus.",
       "fact": "Chants, scarifications et cycles saisonniers de transhumance structurent encore la vie sociale dinka.",
-      "sources": [
-        "Britannica — Dinka"
-      ]
+      "sources": ["Britannica — Dinka"]
     }
   },
   {
@@ -1349,9 +1181,7 @@
       "rarity": "uncommon",
       "discovery": "Aire protégée couvrant forêts de montagne et côtes des deux îles principales.",
       "fact": "Elle abrite une avifaune endémique exceptionnelle dans les forêts guinéennes du Golfe de Guinée.",
-      "sources": [
-        "Britannica — São Tomé and Príncipe"
-      ]
+      "sources": ["Britannica — São Tomé and Príncipe"]
     }
   },
   {
@@ -1366,9 +1196,7 @@
       "rarity": "common",
       "discovery": "Ancienne plantation coloniale de cacao, parmi les plus vastes de l’île.",
       "fact": "Ses bâtiments et son hôpital témoignent de l’économie de plantation qui façonna l’archipel.",
-      "sources": [
-        "Britannica — São Tomé and Príncipe"
-      ]
+      "sources": ["Britannica — São Tomé and Príncipe"]
     }
   },
   {
@@ -1383,9 +1211,7 @@
       "rarity": "rare",
       "discovery": "Série de lacs dans le Sahara tchadien, alimentés par des nappes fossiles.",
       "fact": "Inscrits au patrimoine mondial, ils forment un paysage d’eau turquoise au milieu des dunes.",
-      "sources": [
-        "UNESCO — Lakes of Ounianga"
-      ]
+      "sources": ["UNESCO — Lakes of Ounianga"]
     }
   },
   {
@@ -1400,10 +1226,7 @@
       "rarity": "rare",
       "discovery": "Parc de savane du bassin du Salamat, sauvé du braconnage au XXIe siècle.",
       "fact": "Ses troupeaux d’éléphants et ses oiseaux d’eau en font un joyau de conservation sahélienne.",
-      "sources": [
-        "Britannica — Zakouma National Park",
-        "African Parks"
-      ]
+      "sources": ["Britannica — Zakouma National Park", "African Parks"]
     }
   },
   {
@@ -1418,10 +1241,7 @@
       "rarity": "uncommon",
       "discovery": "Grand marché vodoun de Lomé, connu pour ses amulettes et objets rituels.",
       "fact": "Il illustre la vitalité des pratiques religieuses ouest-africaines dans la capitale togolaise.",
-      "sources": [
-        "Britannica — Lomé",
-        "Britannica — Vodou"
-      ]
+      "sources": ["Britannica — Lomé", "Britannica — Vodou"]
     }
   },
   {
@@ -1436,9 +1256,7 @@
       "rarity": "common",
       "discovery": "Plus grand parc du Togo, forêts et savanes entre Fazao et Malfakassa.",
       "fact": "Il protège éléphants, buffles et une avifaune diversifiée sur les contreforts de l’Atakora.",
-      "sources": [
-        "Britannica — Togo"
-      ]
+      "sources": ["Britannica — Togo"]
     }
   },
   {
@@ -1453,10 +1271,7 @@
       "rarity": "epic",
       "discovery": "Mosquée fondatrice de l’Ifriqiya, modèle de l’architecture maghrébine.",
       "fact": "Son minaret et sa cour à colonnades font de Kairouan l’une des villes saintes de l’islam sunnite.",
-      "sources": [
-        "UNESCO — Kairouan",
-        "Britannica — Kairouan"
-      ]
+      "sources": ["UNESCO — Kairouan", "Britannica — Kairouan"]
     }
   },
   {
@@ -1471,9 +1286,7 @@
       "rarity": "rare",
       "discovery": "Parc de la vallée du Luangwa, berceau du walking safari moderne.",
       "fact": "Hippopotames, lions et éléphants y abondent le long des méandres du fleuve.",
-      "sources": [
-        "Britannica — South Luangwa National Park"
-      ]
+      "sources": ["Britannica — South Luangwa National Park"]
     }
   },
   {
@@ -1488,10 +1301,7 @@
       "rarity": "uncommon",
       "discovery": "Migration rituelle annuelle du roi lozi hors de la plaine inondable du Zambèze.",
       "fact": "La pirogue royale Nalikwanda conduit la cour de Lealui vers Limulunga au rythme des tambours.",
-      "sources": [
-        "Britannica — Kuomboka",
-        "Britannica — Lozi"
-      ]
+      "sources": ["Britannica — Kuomboka", "Britannica — Lozi"]
     }
   },
   {
@@ -1506,9 +1316,7 @@
       "rarity": "epic",
       "discovery": "Parc de la vallée du Zambèze, fameux pour ses forêts de mahoganys et ses mares saisonnières.",
       "fact": "Inscrit au patrimoine mondial avec les collines de Sapi et Chewore pour sa faune exceptionnelle.",
-      "sources": [
-        "UNESCO — Mana Pools National Park"
-      ]
+      "sources": ["UNESCO — Mana Pools National Park"]
     }
   },
   {
@@ -1523,9 +1331,7 @@
       "rarity": "rare",
       "discovery": "Paysage de chaos granitiques au sud de Bulawayo, sacré pour les Ndebele et les San.",
       "fact": "Art rupestre, tombe de Cecil Rhodes et aigles noirs y coexistent dans un parc national UNESCO.",
-      "sources": [
-        "UNESCO — Matobo Hills"
-      ]
+      "sources": ["UNESCO — Matobo Hills"]
     }
   },
   {
@@ -1540,10 +1346,7 @@
       "rarity": "rare",
       "discovery": "Site archéologique pré-aksoumite et aksoumite sur les hauts plateaux érythréens.",
       "fact": "Temples, digues et inscriptions rappellent une occupation millénaire sur la route de la mer Rouge.",
-      "sources": [
-        "UNESCO — Qohaito (liste indicative)",
-        "Britannica — Eritrea"
-      ]
+      "sources": ["UNESCO — Qohaito (liste indicative)", "Britannica — Eritrea"]
     }
   },
   {
@@ -1558,9 +1361,7 @@
       "rarity": "uncommon",
       "discovery": "Ancien port ottoman puis italien, aux îles et façades coralliennes de la mer Rouge.",
       "fact": "Son architecture ottomane et Art déco témoigne des empires qui se sont disputé la Corne.",
-      "sources": [
-        "Britannica — Massawa"
-      ]
+      "sources": ["Britannica — Massawa"]
     }
   },
   {
@@ -1575,10 +1376,7 @@
       "rarity": "rare",
       "discovery": "Plus grand glacier d'Europe, couvrant environ 8 % de la surface de l'Islande.",
       "fact": "Le parc national du Vatnajökull, créé en 2008, est l'un des plus vastes d'Europe.",
-      "sources": [
-        "UNESCO — Vatnajökull National Park",
-        "Encyclopædia Britannica — Vatnajökull"
-      ]
+      "sources": ["UNESCO — Vatnajökull National Park", "Encyclopædia Britannica — Vatnajökull"]
     }
   },
   {
@@ -1593,10 +1391,7 @@
       "rarity": "epic",
       "discovery": "Citadelle moghole de grès rouge édifiée par Shah Jahan au XVIIe siècle.",
       "fact": "Le Premier ministre hisse le drapeau indien depuis ses remparts chaque 15 août.",
-      "sources": [
-        "UNESCO — Red Fort Complex",
-        "Encyclopædia Britannica — Red Fort"
-      ]
+      "sources": ["UNESCO — Red Fort Complex", "Encyclopædia Britannica — Red Fort"]
     }
   },
   {
@@ -1611,10 +1406,7 @@
       "rarity": "rare",
       "discovery": "Ensemble de palais et de temples de la dynastie Nguyễn, au bord de la rivière des Parfums.",
       "fact": "Le complexe des monuments de Huế est inscrit au patrimoine mondial depuis 1993.",
-      "sources": [
-        "UNESCO — Complex of Hué Monuments",
-        "Encyclopædia Britannica — Hue"
-      ]
+      "sources": ["UNESCO — Complex of Hué Monuments", "Encyclopædia Britannica — Hue"]
     }
   },
   {
@@ -1629,10 +1421,7 @@
       "rarity": "uncommon",
       "discovery": "Temple hindou khmer perché sur une falaise dominant la frontière thaïlandaise.",
       "fact": "Inscrit au patrimoine mondial de l'UNESCO en 2008.",
-      "sources": [
-        "UNESCO — Temple of Preah Vihear",
-        "Encyclopædia Britannica — Preah Vihear"
-      ]
+      "sources": ["UNESCO — Temple of Preah Vihear", "Encyclopædia Britannica — Preah Vihear"]
     }
   },
   {
@@ -1647,10 +1436,7 @@
       "rarity": "epic",
       "discovery": "Lac salé situé à près de 430 mètres sous le niveau de la mer, le point le plus bas de la Terre émergée.",
       "fact": "Sa salinité, d'environ 34 %, empêche presque toute vie aquatique.",
-      "sources": [
-        "Encyclopædia Britannica — Dead Sea",
-        "UNESCO — Baptism Site “Bethany Beyond the Jordan”"
-      ]
+      "sources": ["Encyclopædia Britannica — Dead Sea", "UNESCO — Baptism Site “Bethany Beyond the Jordan”"]
     }
   },
   {
@@ -1665,10 +1451,7 @@
       "rarity": "epic",
       "discovery": "Mosquée ottomane du sultan Ahmed Ier, célèbre pour ses six minarets et ses faïences d'İznik.",
       "fact": "Elle fait partie des zones historiques d'Istanbul inscrites à l'UNESCO depuis 1985.",
-      "sources": [
-        "UNESCO — Historic Areas of Istanbul",
-        "Encyclopædia Britannica — Blue Mosque"
-      ]
+      "sources": ["UNESCO — Historic Areas of Istanbul", "Encyclopædia Britannica — Blue Mosque"]
     }
   },
   {
@@ -1683,10 +1466,7 @@
       "rarity": "uncommon",
       "discovery": "Ville ottomane aux toits de pierre, dominée par une forteresse médiévale.",
       "fact": "Son centre historique est inscrit au patrimoine mondial avec Berat depuis 2005.",
-      "sources": [
-        "UNESCO — Historic Centres of Berat and Gjirokastra",
-        "Encyclopædia Britannica — Gjirokastër"
-      ]
+      "sources": ["UNESCO — Historic Centres of Berat and Gjirokastra", "Encyclopædia Britannica — Gjirokastër"]
     }
   },
   {
@@ -1701,10 +1481,7 @@
       "rarity": "common",
       "discovery": "Maison seigneuriale du XVIe siècle qui a longtemps abrité le Conseil général d'Andorre.",
       "fact": "Elle symbolise les institutions co-principales du plus petit État des Pyrénées.",
-      "sources": [
-        "Encyclopædia Britannica — Andorra",
-        "UNESCO — Madriu-Perafita-Claror Valley"
-      ]
+      "sources": ["Encyclopædia Britannica — Andorra", "UNESCO — Madriu-Perafita-Claror Valley"]
     }
   },
   {
@@ -1719,10 +1496,7 @@
       "rarity": "common",
       "discovery": "Église romane andorrane du XIIe siècle, typique de l'art religieux pyrénéen.",
       "fact": "Elle conserve un retable baroque et des peintures murales médiévales remarquables.",
-      "sources": [
-        "Encyclopædia Britannica — Andorra",
-        "UNESCO — Madriu-Perafita-Claror Valley"
-      ]
+      "sources": ["Encyclopædia Britannica — Andorra", "UNESCO — Madriu-Perafita-Claror Valley"]
     }
   },
   {
@@ -1737,10 +1511,7 @@
       "rarity": "rare",
       "discovery": "Ville baroque natale de Mozart, dominée par la forteresse Hohensalzburg.",
       "fact": "Son centre historique est inscrit au patrimoine mondial depuis 1996.",
-      "sources": [
-        "UNESCO — Historic Centre of the City of Salzburg",
-        "Encyclopædia Britannica — Salzburg"
-      ]
+      "sources": ["UNESCO — Historic Centre of the City of Salzburg", "Encyclopædia Britannica — Salzburg"]
     }
   },
   {
@@ -1755,10 +1526,7 @@
       "rarity": "uncommon",
       "discovery": "Structure en forme de cristal de fer agrandi 165 milliards de fois, conçue pour l'Expo 58.",
       "fact": "Ses neuf sphères reliées par des tubes abritent expositions et un panorama sur Bruxelles.",
-      "sources": [
-        "Encyclopædia Britannica — Atomium",
-        "UNESCO — Major Town Houses of the Architect Victor Horta"
-      ]
+      "sources": ["Encyclopædia Britannica — Atomium", "UNESCO — Major Town Houses of the Architect Victor Horta"]
     }
   },
   {
@@ -1791,10 +1559,7 @@
       "rarity": "rare",
       "discovery": "Reliquat de forêt primaire d'Europe, refuge des bisons d'Europe.",
       "fact": "Le site transfrontalier est inscrit au patrimoine mondial avec la Pologne.",
-      "sources": [
-        "UNESCO — Białowieża Forest",
-        "Encyclopædia Britannica — Belovezhskaya Pushcha"
-      ]
+      "sources": ["UNESCO — Białowieża Forest", "Encyclopædia Britannica — Belovezhskaya Pushcha"]
     }
   },
   {
@@ -1809,10 +1574,7 @@
       "rarity": "uncommon",
       "discovery": "Vieux bazar ottoman au cœur de Sarajevo, avec mosquées, ateliers et cafés.",
       "fact": "Fondée au XVe siècle, elle reste le symbole culturel de la capitale bosniaque.",
-      "sources": [
-        "Encyclopædia Britannica — Sarajevo",
-        "UNESCO — Mehmed Paša Sokolović Bridge"
-      ]
+      "sources": ["Encyclopædia Britannica — Sarajevo", "UNESCO — Mehmed Paša Sokolović Bridge"]
     }
   },
   {
@@ -1827,10 +1589,7 @@
       "rarity": "uncommon",
       "discovery": "Pierres tombales médiévales sculptées, propres aux Balkans occidentaux.",
       "fact": "Les nécropoles de stećci sont inscrites au patrimoine mondial depuis 2016.",
-      "sources": [
-        "UNESCO — Stećci Medieval Tombstones Graveyards",
-        "Encyclopædia Britannica — Bosnia and Herzegovina"
-      ]
+      "sources": ["UNESCO — Stećci Medieval Tombstones Graveyards", "Encyclopædia Britannica — Bosnia and Herzegovina"]
     }
   },
   {
@@ -1845,10 +1604,7 @@
       "rarity": "uncommon",
       "discovery": "Ancienne cité grecque puis byzantine, densément parsemée d'églises médiévales.",
       "fact": "La ville antique de Nessebar est inscrite au patrimoine mondial depuis 1983.",
-      "sources": [
-        "UNESCO — Ancient City of Nessebar",
-        "Encyclopædia Britannica — Nesebŭr"
-      ]
+      "sources": ["UNESCO — Ancient City of Nessebar", "Encyclopædia Britannica — Nesebŭr"]
     }
   },
   {
@@ -1863,10 +1619,7 @@
       "rarity": "common",
       "discovery": "Formations de grès rouge façonnées par l'érosion, dominées par une forteresse.",
       "fact": "Leurs silhouettes évoquent des figures humaines et animales, d'où de nombreuses légendes.",
-      "sources": [
-        "Encyclopædia Britannica — Bulgaria",
-        "UNESCO — Boyana Church"
-      ]
+      "sources": ["Encyclopædia Britannica — Bulgaria", "UNESCO — Boyana Church"]
     }
   },
   {
@@ -1881,10 +1634,7 @@
       "rarity": "uncommon",
       "discovery": "Village néolithique fortifié parmi les mieux préservés de Méditerranée orientale.",
       "fact": "Le site est inscrit au patrimoine mondial depuis 1998.",
-      "sources": [
-        "UNESCO — Choirokoitia",
-        "Encyclopædia Britannica — Cyprus"
-      ]
+      "sources": ["UNESCO — Choirokoitia", "Encyclopædia Britannica — Cyprus"]
     }
   },
   {
@@ -1899,10 +1649,7 @@
       "rarity": "uncommon",
       "discovery": "Ensemble d'églises byzantines aux fresques exceptionnellement conservées.",
       "fact": "Dix églises du massif sont inscrites au patrimoine mondial de l'UNESCO.",
-      "sources": [
-        "UNESCO — Painted Churches in the Troodos Region",
-        "Encyclopædia Britannica — Troodos Mountains"
-      ]
+      "sources": ["UNESCO — Painted Churches in the Troodos Region", "Encyclopædia Britannica — Troodos Mountains"]
     }
   },
   {
@@ -1935,10 +1682,7 @@
       "rarity": "uncommon",
       "discovery": "Pierres runiques et tumulus marquant la christianisation du Danemark au Xe siècle.",
       "fact": "Le site des tumulus, église et pierres de Jelling est inscrit à l'UNESCO depuis 1994.",
-      "sources": [
-        "UNESCO — Jelling Mounds, Runic Stones and Church",
-        "Encyclopædia Britannica — Jelling"
-      ]
+      "sources": ["UNESCO — Jelling Mounds, Runic Stones and Church", "Encyclopædia Britannica — Jelling"]
     }
   },
   {
@@ -1953,10 +1697,7 @@
       "rarity": "common",
       "discovery": "Canal bordé de maisons colorées du XVIIe siècle, symbole vivant de Copenhague.",
       "fact": "Hans Christian Andersen y a vécu ; le quai reste l'un des plus photographiés du pays.",
-      "sources": [
-        "Encyclopædia Britannica — Copenhagen",
-        "UNESCO — Kronborg Castle"
-      ]
+      "sources": ["Encyclopædia Britannica — Copenhagen", "UNESCO — Kronborg Castle"]
     }
   },
   {
@@ -1971,10 +1712,7 @@
       "rarity": "common",
       "discovery": "Premier parc national d'Estonie, mosaïque de forêts, tourbières et manoirs côtiers.",
       "fact": "Créé en 1971, il protège plus de 700 km² de paysages baltiques.",
-      "sources": [
-        "Encyclopædia Britannica — Estonia",
-        "UNESCO — Historic Centre of Tallinn"
-      ]
+      "sources": ["Encyclopædia Britannica — Estonia", "UNESCO — Historic Centre of Tallinn"]
     }
   },
   {
@@ -1989,10 +1727,7 @@
       "rarity": "uncommon",
       "discovery": "Grand rassemblement choral qui célèbre l'identité nationale depuis 1869.",
       "fact": "Avec la fête de la danse, elle est inscrite au patrimoine culturel immatériel de l'UNESCO.",
-      "sources": [
-        "UNESCO — Baltic song and dance celebrations",
-        "Encyclopædia Britannica — Estonia"
-      ]
+      "sources": ["UNESCO — Baltic song and dance celebrations", "Encyclopædia Britannica — Estonia"]
     }
   },
   {
@@ -2007,10 +1742,7 @@
       "rarity": "uncommon",
       "discovery": "Cathédrale luthérienne néoclassique blanche dominant la place du Sénat.",
       "fact": "Conçue par Carl Ludvig Engel, elle est l'emblème architectural de la capitale finlandaise.",
-      "sources": [
-        "Encyclopædia Britannica — Helsinki",
-        "UNESCO — Fortress of Suomenlinna"
-      ]
+      "sources": ["Encyclopædia Britannica — Helsinki", "UNESCO — Fortress of Suomenlinna"]
     }
   },
   {
@@ -2025,10 +1757,7 @@
       "rarity": "rare",
       "discovery": "Édifice néogothique majestueux sur la rive du Danube, siège de l'Assemblée nationale.",
       "fact": "Achevé en 1902, il compte 691 salles et une coupole de 96 mètres.",
-      "sources": [
-        "UNESCO — Budapest, including the Banks of the Danube",
-        "Encyclopædia Britannica — Budapest"
-      ]
+      "sources": ["UNESCO — Budapest, including the Banks of the Danube", "Encyclopædia Britannica — Budapest"]
     }
   },
   {
@@ -2043,10 +1772,7 @@
       "rarity": "uncommon",
       "discovery": "Plus vaste steppe d'Europe centrale, berceau de la culture pastorale hongroise.",
       "fact": "Le parc national de Hortobágy est inscrit au patrimoine mondial depuis 1999.",
-      "sources": [
-        "UNESCO — Hortobágy National Park — the Puszta",
-        "Encyclopædia Britannica — Hortobágy"
-      ]
+      "sources": ["UNESCO — Hortobágy National Park — the Puszta", "Encyclopædia Britannica — Hortobágy"]
     }
   },
   {
@@ -2061,10 +1787,7 @@
       "rarity": "rare",
       "discovery": "Manuscrit enluminé celtique du IXe siècle conservé au Trinity College de Dublin.",
       "fact": "Ses Evangiles sont considérés comme un chef-d'œuvre de l'art insulaire médiéval.",
-      "sources": [
-        "Encyclopædia Britannica — Book of Kells",
-        "UNESCO — Brú na Bóinne"
-      ]
+      "sources": ["Encyclopædia Britannica — Book of Kells", "UNESCO — Brú na Bóinne"]
     }
   },
   {
@@ -2079,10 +1802,7 @@
       "rarity": "uncommon",
       "discovery": "Palais baroque conçu par Rastrelli, parfois surnommé le Versailles letton.",
       "fact": "Ses jardins à la française et ses salons dorés attirent des visiteurs du monde entier.",
-      "sources": [
-        "Encyclopædia Britannica — Latvia",
-        "UNESCO — Historic Centre of Riga"
-      ]
+      "sources": ["Encyclopædia Britannica — Latvia", "UNESCO — Historic Centre of Riga"]
     }
   },
   {
@@ -2097,10 +1817,7 @@
       "rarity": "common",
       "discovery": "Vallée encaissée de grès rouge, châteaux médiévaux et forêts de Lettonie centrale.",
       "fact": "Créé en 1973, c'est le plus ancien et le plus visité des parcs nationaux lettons.",
-      "sources": [
-        "Encyclopædia Britannica — Latvia",
-        "UNESCO — Historic Centre of Riga"
-      ]
+      "sources": ["Encyclopædia Britannica — Latvia", "UNESCO — Historic Centre of Riga"]
     }
   },
   {
@@ -2115,10 +1832,7 @@
       "rarity": "common",
       "discovery": "Plaine alpine du Rhin séparant le Liechtenstein de la Suisse.",
       "fact": "Elle concentre villages, vignobles et la majeure partie de la population du principauté.",
-      "sources": [
-        "Encyclopædia Britannica — Liechtenstein",
-        "UNESCO — Swiss Alps Jungfrau-Aletsch"
-      ]
+      "sources": ["Encyclopædia Britannica — Liechtenstein", "UNESCO — Swiss Alps Jungfrau-Aletsch"]
     }
   },
   {
@@ -2133,9 +1847,7 @@
       "rarity": "common",
       "discovery": "Station de montagne nichée dans les Alpes rhétiques, unique station de ski du pays.",
       "fact": "Située à plus de 1 600 mètres, elle offre un panorama sur les crêtes frontalières.",
-      "sources": [
-        "Encyclopædia Britannica — Liechtenstein"
-      ]
+      "sources": ["Encyclopædia Britannica — Liechtenstein"]
     }
   },
   {
@@ -2150,10 +1862,7 @@
       "rarity": "uncommon",
       "discovery": "Château de brique rouge sur une île du lac Galvė, ancienne résidence des Grands-ducs.",
       "fact": "Il fut l'un des centres politiques du Grand-duché de Lituanie au Moyen Âge.",
-      "sources": [
-        "Encyclopædia Britannica — Trakai",
-        "UNESCO — Kernavė Archaeological Site"
-      ]
+      "sources": ["Encyclopædia Britannica — Trakai", "UNESCO — Kernavė Archaeological Site"]
     }
   },
   {
@@ -2168,10 +1877,7 @@
       "rarity": "uncommon",
       "discovery": "Colline couverte de dizaines de milliers de croix, symbole de dévotion et de résistance.",
       "fact": "Malgré les tentatives soviétiques de destruction, les croix ont toujours réapparu.",
-      "sources": [
-        "Encyclopædia Britannica — Lithuania",
-        "UNESCO — Vilnius Historic Centre"
-      ]
+      "sources": ["Encyclopædia Britannica — Lithuania", "UNESCO — Vilnius Historic Centre"]
     }
   },
   {
@@ -2186,10 +1892,7 @@
       "rarity": "uncommon",
       "discovery": "L'un des plus grands châteaux fortifiés à l'ouest du Rhin, restauré au XXe siècle.",
       "fact": "Victor Hugo y séjourna en exil et en dessina plusieurs croquis.",
-      "sources": [
-        "Encyclopædia Britannica — Luxembourg",
-        "UNESCO — City of Luxembourg"
-      ]
+      "sources": ["Encyclopædia Britannica — Luxembourg", "UNESCO — City of Luxembourg"]
     }
   },
   {
@@ -2204,9 +1907,7 @@
       "rarity": "common",
       "discovery": "Région de grès aux gorges étroites, cascades et sentiers forestiers.",
       "fact": "Surnommée la Petite Suisse, la région est un haut lieu de randonnée du Grand-Duché.",
-      "sources": [
-        "Encyclopædia Britannica — Luxembourg"
-      ]
+      "sources": ["Encyclopædia Britannica — Luxembourg"]
     }
   },
   {
@@ -2239,10 +1940,7 @@
       "rarity": "uncommon",
       "discovery": "Cité antique fondée par Philippe II de Macédoine, célèbre pour ses mosaïques.",
       "fact": "Ses thermes et son théâtre romain témoignent d'une longue occupation jusqu'au Moyen Âge.",
-      "sources": [
-        "Encyclopædia Britannica — Bitola",
-        "UNESCO — Natural and Cultural Heritage of the Ohrid region"
-      ]
+      "sources": ["Encyclopædia Britannica — Bitola", "UNESCO — Natural and Cultural Heritage of the Ohrid region"]
     }
   },
   {
@@ -2257,10 +1955,7 @@
       "rarity": "rare",
       "discovery": "Capitale fortifiée des Hospitaliers, tracée sur la péninsule du Grand Port.",
       "fact": "Son centre historique dense est inscrit au patrimoine mondial depuis 1980.",
-      "sources": [
-        "UNESCO — City of Valletta",
-        "Encyclopædia Britannica — Valletta"
-      ]
+      "sources": ["UNESCO — City of Valletta", "Encyclopædia Britannica — Valletta"]
     }
   },
   {
@@ -2275,10 +1970,7 @@
       "rarity": "uncommon",
       "discovery": "Nécropole souterraine néolithique creusée dans le calcaire il y a plus de 5 000 ans.",
       "fact": "Inscrit au patrimoine mondial, l'accès est strictement limité pour préserver le site.",
-      "sources": [
-        "UNESCO — Ħal Saflieni Hypogeum",
-        "Encyclopædia Britannica — Malta"
-      ]
+      "sources": ["UNESCO — Ħal Saflieni Hypogeum", "Encyclopædia Britannica — Malta"]
     }
   },
   {
@@ -2293,10 +1985,7 @@
       "rarity": "uncommon",
       "discovery": "Complexe archéologique de grottes monastiques et de vestiges médiévaux sur un méandre.",
       "fact": "Le site concentre plus de 2 000 ans d'occupation humaine en Moldavie.",
-      "sources": [
-        "Encyclopædia Britannica — Moldova",
-        "UNESCO — Struve Geodetic Arc"
-      ]
+      "sources": ["Encyclopædia Britannica — Moldova", "UNESCO — Struve Geodetic Arc"]
     }
   },
   {
@@ -2311,9 +2000,7 @@
       "rarity": "common",
       "discovery": "Monastère rupestre orthodoxe creusé dans une falaise dominant le Dniestr.",
       "fact": "Ses cellules et églises troglodytes sont parmi les plus impressionnantes du pays.",
-      "sources": [
-        "Encyclopædia Britannica — Moldova"
-      ]
+      "sources": ["Encyclopædia Britannica — Moldova"]
     }
   },
   {
@@ -2328,10 +2015,7 @@
       "rarity": "uncommon",
       "discovery": "Institution fondée par Albert Ier, accrochée à la falaise surplombant la Méditerranée.",
       "fact": "Son aquarium et ses collections rappellent l'engagement monégasque pour les océans.",
-      "sources": [
-        "Encyclopædia Britannica — Monaco",
-        "UNESCO — Historic Centre of Menton"
-      ]
+      "sources": ["Encyclopædia Britannica — Monaco", "UNESCO — Historic Centre of Menton"]
     }
   },
   {
@@ -2346,9 +2030,7 @@
       "rarity": "common",
       "discovery": "Promontoire fortifié abritant le Palais princier et la vieille ville.",
       "fact": "C'est le noyau historique de la principauté, peuplé depuis l'Antiquité.",
-      "sources": [
-        "Encyclopædia Britannica — Monaco"
-      ]
+      "sources": ["Encyclopædia Britannica — Monaco"]
     }
   },
   {
@@ -2363,10 +2045,7 @@
       "rarity": "rare",
       "discovery": "Massif karstique aux lacs glaciaires et aux gorges du Tara, parmi les plus profondes d'Europe.",
       "fact": "Le parc national du Durmitor est inscrit au patrimoine mondial depuis 1980.",
-      "sources": [
-        "UNESCO — Durmitor National Park",
-        "Encyclopædia Britannica — Durmitor"
-      ]
+      "sources": ["UNESCO — Durmitor National Park", "Encyclopædia Britannica — Durmitor"]
     }
   },
   {
@@ -2381,10 +2060,7 @@
       "rarity": "uncommon",
       "discovery": "Plus grand lac des Balkans, partage entre Monténégro et Albanie.",
       "fact": "Sa biodiversité exceptionnelle en fait une réserve de biosphère et un parc national.",
-      "sources": [
-        "Encyclopædia Britannica — Lake Scutari",
-        "UNESCO — Natural and Culturo-Historical Region of Kotor"
-      ]
+      "sources": ["Encyclopædia Britannica — Lake Scutari", "UNESCO — Natural and Culturo-Historical Region of Kotor"]
     }
   },
   {
@@ -2399,10 +2075,7 @@
       "rarity": "uncommon",
       "discovery": "Parc floral mondialement connu pour ses millions de tulipes au printemps.",
       "fact": "Ouvert seulement quelques semaines par an, il attire plus d'un million de visiteurs.",
-      "sources": [
-        "Encyclopædia Britannica — Netherlands",
-        "UNESCO — Mill Network at Kinderdijk-Elshout"
-      ]
+      "sources": ["Encyclopædia Britannica — Netherlands", "UNESCO — Mill Network at Kinderdijk-Elshout"]
     }
   },
   {
@@ -2417,10 +2090,7 @@
       "rarity": "rare",
       "discovery": "Ville de collines aux palais romantiques, dont le coloré palais de Pena.",
       "fact": "Le paysage culturel de Sintra est inscrit au patrimoine mondial depuis 1995.",
-      "sources": [
-        "UNESCO — Cultural Landscape of Sintra",
-        "Encyclopædia Britannica — Sintra"
-      ]
+      "sources": ["UNESCO — Cultural Landscape of Sintra", "Encyclopædia Britannica — Sintra"]
     }
   },
   {
@@ -2435,10 +2105,7 @@
       "rarity": "rare",
       "discovery": "Forteresse médiévale liée à la légende de Dracula, au seuil des Carpates.",
       "fact": "Bien que Vlad Țepeș n'y ait sans doute pas vécu, le château incarne le mythe en Europe.",
-      "sources": [
-        "Encyclopædia Britannica — Bran Castle",
-        "UNESCO — Villages with Fortified Churches in Transylvania"
-      ]
+      "sources": ["Encyclopædia Britannica — Bran Castle", "UNESCO — Villages with Fortified Churches in Transylvania"]
     }
   },
   {
@@ -2453,10 +2120,7 @@
       "rarity": "uncommon",
       "discovery": "Trio de tours médiévales — Guaita, Cesta et Montale — emblème de la République.",
       "fact": "Elles figurent sur le drapeau et les armoiries de Saint-Marin.",
-      "sources": [
-        "UNESCO — San Marino Historic Centre and Mount Titano",
-        "Encyclopædia Britannica — San Marino"
-      ]
+      "sources": ["UNESCO — San Marino Historic Centre and Mount Titano", "Encyclopædia Britannica — San Marino"]
     }
   },
   {
@@ -2471,10 +2135,7 @@
       "rarity": "common",
       "discovery": "Église néoclassique dédiée à saint Marinus, fondateur légendaire de la République.",
       "fact": "Elle abrite les reliques du saint et domine la place de la Liberté.",
-      "sources": [
-        "UNESCO — San Marino Historic Centre and Mount Titano",
-        "Encyclopædia Britannica — San Marino"
-      ]
+      "sources": ["UNESCO — San Marino Historic Centre and Mount Titano", "Encyclopædia Britannica — San Marino"]
     }
   },
   {
@@ -2489,10 +2150,7 @@
       "rarity": "uncommon",
       "discovery": "Forteresse dominant le confluent de la Save et du Danube, cœur historique de Belgrade.",
       "fact": "Ses remparts ont été remodelés par Romains, Byzantins, Ottomans puis Autrichiens.",
-      "sources": [
-        "Encyclopædia Britannica — Belgrade",
-        "UNESCO — Studenica Monastery"
-      ]
+      "sources": ["Encyclopædia Britannica — Belgrade", "UNESCO — Studenica Monastery"]
     }
   },
   {
@@ -2507,10 +2165,7 @@
       "rarity": "uncommon",
       "discovery": "Gorges spectaculaires du Danube entre Serbie et Roumanie.",
       "fact": "Le parc national de Đerdap protège ce passage fluvial stratégique depuis l'Antiquité.",
-      "sources": [
-        "Encyclopædia Britannica — Iron Gate",
-        "UNESCO — Gamzigrad-Romuliana"
-      ]
+      "sources": ["Encyclopædia Britannica — Iron Gate", "UNESCO — Gamzigrad-Romuliana"]
     }
   },
   {
@@ -2525,10 +2180,7 @@
       "rarity": "uncommon",
       "discovery": "Ville ottomane au pied des montagnes de Sharri, riche en mosquées et églises.",
       "fact": "Elle fut longtemps un foyer culturel et administratif des Balkans occidentaux.",
-      "sources": [
-        "Encyclopædia Britannica — Prizren",
-        "UNESCO — Medieval Monuments in Kosovo"
-      ]
+      "sources": ["Encyclopædia Britannica — Prizren", "UNESCO — Medieval Monuments in Kosovo"]
     }
   },
   {
@@ -2543,10 +2195,7 @@
       "rarity": "rare",
       "discovery": "Plus haut massif des Carpates, partagé avec la Pologne.",
       "fact": "Le parc national des Tatras protège lacs glaciaires, chamois et pins nains.",
-      "sources": [
-        "Encyclopædia Britannica — High Tatras",
-        "UNESCO — Caves of Aggtelek Karst and Slovak Karst"
-      ]
+      "sources": ["Encyclopædia Britannica — High Tatras", "UNESCO — Caves of Aggtelek Karst and Slovak Karst"]
     }
   },
   {
@@ -2561,10 +2210,7 @@
       "rarity": "common",
       "discovery": "Château quadrangulaire dominant le Danube et la capitale slovaque.",
       "fact": "Il servit de résidence des rois de Hongrie et abrite aujourd'hui des musées nationaux.",
-      "sources": [
-        "Encyclopædia Britannica — Bratislava",
-        "UNESCO — Historic Town of Banská Štiavnica"
-      ]
+      "sources": ["Encyclopædia Britannica — Bratislava", "UNESCO — Historic Town of Banská Štiavnica"]
     }
   },
   {
@@ -2579,10 +2225,7 @@
       "rarity": "uncommon",
       "discovery": "Château renaissance incrusté dans une falaise karstique au-dessus d'une grotte.",
       "fact": "Il est considéré comme l'un des plus grands châteaux troglodytes du monde.",
-      "sources": [
-        "Encyclopædia Britannica — Slovenia",
-        "UNESCO — Škocjan Caves"
-      ]
+      "sources": ["Encyclopædia Britannica — Slovenia", "UNESCO — Škocjan Caves"]
     }
   },
   {
@@ -2597,10 +2240,7 @@
       "rarity": "rare",
       "discovery": "Château médiéval sur un îlot rocheux du lac Léman, près de Montreux.",
       "fact": "Lord Byron y situa son poème « Le Prisonnier de Chillon », rendant le lieu célèbre.",
-      "sources": [
-        "Encyclopædia Britannica — Chillon Castle",
-        "UNESCO — Lavaux, Vineyard Terraces"
-      ]
+      "sources": ["Encyclopædia Britannica — Chillon Castle", "UNESCO — Lavaux, Vineyard Terraces"]
     }
   },
   {
@@ -2615,10 +2255,7 @@
       "rarity": "rare",
       "discovery": "Résidence royale baroque avec théâtre de cour intact du XVIIIe siècle.",
       "fact": "Le domaine royal de Drottningholm est inscrit au patrimoine mondial depuis 1991.",
-      "sources": [
-        "UNESCO — Royal Domain of Drottningholm",
-        "Encyclopædia Britannica — Drottningholm"
-      ]
+      "sources": ["UNESCO — Royal Domain of Drottningholm", "Encyclopædia Britannica — Drottningholm"]
     }
   },
   {
@@ -2633,10 +2270,7 @@
       "rarity": "epic",
       "discovery": "Vaste complexe de palais et d'églises dominant la Vltava, siège du pouvoir tchèque.",
       "fact": "Il est souvent présenté comme le plus grand château ancien du monde encore habité.",
-      "sources": [
-        "UNESCO — Historic Centre of Prague",
-        "Encyclopædia Britannica — Prague Castle"
-      ]
+      "sources": ["UNESCO — Historic Centre of Prague", "Encyclopædia Britannica — Prague Castle"]
     }
   },
   {
@@ -2651,10 +2285,7 @@
       "rarity": "rare",
       "discovery": "Ville aux influences polonaises, autrichiennes et ukrainiennes, riche en architecture.",
       "fact": "Son centre historique est inscrit au patrimoine mondial depuis 1998.",
-      "sources": [
-        "UNESCO — L'viv – the Ensemble of the Historic Centre",
-        "Encyclopædia Britannica — Lviv"
-      ]
+      "sources": ["UNESCO — L'viv – the Ensemble of the Historic Centre", "Encyclopædia Britannica — Lviv"]
     }
   },
   {
@@ -2669,10 +2300,7 @@
       "rarity": "epic",
       "discovery": "Ensemble de musées abritant les collections des papes, dont la chapelle Sixtine.",
       "fact": "Ils comptent parmi les musées les plus visités au monde.",
-      "sources": [
-        "UNESCO — Vatican City",
-        "Encyclopædia Britannica — Vatican Museums"
-      ]
+      "sources": ["UNESCO — Vatican City", "Encyclopædia Britannica — Vatican Museums"]
     }
   },
   {
@@ -2687,10 +2315,7 @@
       "rarity": "uncommon",
       "discovery": "Minaret de brique du XIIe siècle, haut de 65 mètres, isolé dans une vallée reculée.",
       "fact": "Il est inscrit au patrimoine mondial et sur la Liste du patrimoine en péril.",
-      "sources": [
-        "UNESCO — Minaret and Archaeological Remains of Jam",
-        "Encyclopædia Britannica — Afghanistan"
-      ]
+      "sources": ["UNESCO — Minaret and Archaeological Remains of Jam", "Encyclopædia Britannica — Afghanistan"]
     }
   },
   {
@@ -2723,10 +2348,7 @@
       "rarity": "uncommon",
       "discovery": "Berceau historique de la dynastie saoudienne, quartier d'at-Turaif en pisé.",
       "fact": "Le site d'at-Turaif à Diriyah est inscrit au patrimoine mondial depuis 2010.",
-      "sources": [
-        "UNESCO — At-Turaif District in ad-Dir'iyah",
-        "Encyclopædia Britannica — Saudi Arabia"
-      ]
+      "sources": ["UNESCO — At-Turaif District in ad-Dir'iyah", "Encyclopædia Britannica — Saudi Arabia"]
     }
   },
   {
@@ -2741,10 +2363,7 @@
       "rarity": "rare",
       "discovery": "Oasis et vallée de grès sculptés, porte d'entrée vers le site nabatéen d'Hégra.",
       "fact": "La région abrite aussi des inscriptions dadanites et lihyanites millénaires.",
-      "sources": [
-        "UNESCO — Al-Hijr Archaeological Site (Madâin Sâlih)",
-        "Encyclopædia Britannica — Al-ʿUlā"
-      ]
+      "sources": ["UNESCO — Al-Hijr Archaeological Site (Madâin Sâlih)", "Encyclopædia Britannica — Al-ʿUlā"]
     }
   },
   {
@@ -2759,10 +2378,7 @@
       "rarity": "uncommon",
       "discovery": "Seul temple gréco-romain intact d'Arménie, perché au-dessus d'une gorge basaltique.",
       "fact": "Dédié probablement au dieu solaire Mihr, il fut reconstruit après le séisme de 1679.",
-      "sources": [
-        "Encyclopædia Britannica — Garni",
-        "UNESCO — Monasteries of Haghpat and Sanahin"
-      ]
+      "sources": ["Encyclopædia Britannica — Garni", "UNESCO — Monasteries of Haghpat and Sanahin"]
     }
   },
   {
@@ -2777,10 +2393,7 @@
       "rarity": "uncommon",
       "discovery": "Vaste lac d'altitude d'Arménie, bordé de monastères dont Sevanavank.",
       "fact": "Situé à près de 1 900 mètres, c'est l'un des plus grands lacs de haute montagne d'Eurasie.",
-      "sources": [
-        "Encyclopædia Britannica — Lake Sevan",
-        "UNESCO — Cathedral and Churches of Echmiatsin"
-      ]
+      "sources": ["Encyclopædia Britannica — Lake Sevan", "UNESCO — Cathedral and Churches of Echmiatsin"]
     }
   },
   {
@@ -2795,10 +2408,7 @@
       "rarity": "uncommon",
       "discovery": "Réserve de pétroglyphes et de mud volcanoes témoignant de millénaires d'occupation.",
       "fact": "Le paysage culturel d'art rupestre de Gobustan est inscrit à l'UNESCO depuis 2007.",
-      "sources": [
-        "UNESCO — Gobustan Rock Art Cultural Landscape",
-        "Encyclopædia Britannica — Gobustan"
-      ]
+      "sources": ["UNESCO — Gobustan Rock Art Cultural Landscape", "Encyclopædia Britannica — Gobustan"]
     }
   },
   {
@@ -2813,10 +2423,7 @@
       "rarity": "common",
       "discovery": "Colline où brûle en permanence une flamme de gaz naturel s'échappant du sol.",
       "fact": "Ce « mont qui brûle » illustre le surnom de terre du feu donné à l'Azerbaïdjan.",
-      "sources": [
-        "Encyclopædia Britannica — Azerbaijan",
-        "UNESCO — Walled City of Baku"
-      ]
+      "sources": ["Encyclopædia Britannica — Azerbaijan", "UNESCO — Walled City of Baku"]
     }
   },
   {
@@ -2831,10 +2438,7 @@
       "rarity": "common",
       "discovery": "Prosopis solitaire vieux de plusieurs siècles, poussant sans source d'eau visible.",
       "fact": "Il est devenu un symbole national dans un paysage aride presque sans végétation.",
-      "sources": [
-        "Encyclopædia Britannica — Bahrain",
-        "UNESCO — Qal’at al-Bahrain"
-      ]
+      "sources": ["Encyclopædia Britannica — Bahrain", "UNESCO — Qal’at al-Bahrain"]
     }
   },
   {
@@ -2849,10 +2453,7 @@
       "rarity": "uncommon",
       "discovery": "Itinéraire urbain évoquant l'économie perlière qui fit la richesse de Bahreïn.",
       "fact": "Le site est inscrit au patrimoine mondial depuis 2012.",
-      "sources": [
-        "UNESCO — Pearling, Testimony of an Island Economy",
-        "Encyclopædia Britannica — Bahrain"
-      ]
+      "sources": ["UNESCO — Pearling, Testimony of an Island Economy", "Encyclopædia Britannica — Bahrain"]
     }
   },
   {
@@ -2867,10 +2468,7 @@
       "rarity": "uncommon",
       "discovery": "Ruines du grand monastère bouddhique de Somapura Mahavihara (VIIIe–XIIe siècles).",
       "fact": "Le site est inscrit au patrimoine mondial depuis 1985.",
-      "sources": [
-        "UNESCO — Ruins of the Buddhist Vihara at Paharpur",
-        "Encyclopædia Britannica — Bangladesh"
-      ]
+      "sources": ["UNESCO — Ruins of the Buddhist Vihara at Paharpur", "Encyclopædia Britannica — Bangladesh"]
     }
   },
   {
@@ -2885,10 +2483,7 @@
       "rarity": "uncommon",
       "discovery": "Longue plage de sable souvent citée parmi les plus étendues du monde en continu.",
       "fact": "Elle s'étire sur plus de 120 kilomètres le long du golfe du Bengale.",
-      "sources": [
-        "Encyclopædia Britannica — Bangladesh",
-        "UNESCO — The Sundarbans"
-      ]
+      "sources": ["Encyclopædia Britannica — Bangladesh", "UNESCO — The Sundarbans"]
     }
   },
   {
@@ -2903,10 +2498,7 @@
       "rarity": "uncommon",
       "discovery": "Forteresse-monastère à la confluence du Pho Chhu et du Mo Chhu.",
       "fact": "Elle fut la capitale d'hiver du Bhoutan et reste un lieu de cérémonies royales.",
-      "sources": [
-        "Encyclopædia Britannica — Bhutan",
-        "UNESCO — Tentative List — Bhutan"
-      ]
+      "sources": ["Encyclopædia Britannica — Bhutan", "UNESCO — Tentative List — Bhutan"]
     }
   },
   {
@@ -2921,10 +2513,7 @@
       "rarity": "common",
       "discovery": "Vallée fertile abritant l'aéroport international et de nombreux dzongs.",
       "fact": "C'est le point d'entrée habituel des visiteurs vers le Royaume du Dragon-Tonnerre.",
-      "sources": [
-        "Encyclopædia Britannica — Paro",
-        "UNESCO — Taktsang Monastery context"
-      ]
+      "sources": ["Encyclopædia Britannica — Paro", "UNESCO — Taktsang Monastery context"]
     }
   },
   {
@@ -2939,10 +2528,7 @@
       "rarity": "rare",
       "discovery": "Pagode dorée de Yangon, le plus sacré des stūpas de Birmanie.",
       "fact": "Sa flèche est ornée de milliers de diamants et d'un diamant de 76 carats au sommet.",
-      "sources": [
-        "Encyclopædia Britannica — Shwe Dagon",
-        "UNESCO — Bagan"
-      ]
+      "sources": ["Encyclopædia Britannica — Shwe Dagon", "UNESCO — Bagan"]
     }
   },
   {
@@ -2957,10 +2543,7 @@
       "rarity": "uncommon",
       "discovery": "Lac d'altitude peuplé de villages sur pilotis et de jardins flottants.",
       "fact": "Les pêcheurs Intha sont célèbres pour ramer d'une jambe sur leur embarcation.",
-      "sources": [
-        "Encyclopædia Britannica — Inle Lake",
-        "UNESCO — Bagan"
-      ]
+      "sources": ["Encyclopædia Britannica — Inle Lake", "UNESCO — Bagan"]
     }
   },
   {
@@ -2975,10 +2558,7 @@
       "rarity": "uncommon",
       "discovery": "Cité lacustre sur pilotis, parfois appelée Venise de l'Orient.",
       "fact": "Des milliers d'habitants y vivent encore, reliés par passerelles et bateaux-taxis.",
-      "sources": [
-        "Encyclopædia Britannica — Bandar Seri Begawan",
-        "UNESCO — Tentative List — Brunei"
-      ]
+      "sources": ["Encyclopædia Britannica — Bandar Seri Begawan", "UNESCO — Tentative List — Brunei"]
     }
   },
   {
@@ -2993,9 +2573,7 @@
       "rarity": "common",
       "discovery": "Parc national de forêt tropicale primaire, accessible surtout par bateau.",
       "fact": "Il protège l'une des portions de forêt les mieux préservées de Bornéo.",
-      "sources": [
-        "Encyclopædia Britannica — Brunei"
-      ]
+      "sources": ["Encyclopædia Britannica — Brunei"]
     }
   },
   {
@@ -3010,10 +2588,7 @@
       "rarity": "uncommon",
       "discovery": "Ensemble de tombes à fresques du royaume de Koguryŏ (IIIe–VIIe siècles).",
       "fact": "Le complexe est inscrit au patrimoine mondial depuis 2004.",
-      "sources": [
-        "UNESCO — Complex of Koguryo Tombs",
-        "Encyclopædia Britannica — Koguryŏ"
-      ]
+      "sources": ["UNESCO — Complex of Koguryo Tombs", "Encyclopædia Britannica — Koguryŏ"]
     }
   },
   {
@@ -3028,9 +2603,7 @@
       "rarity": "common",
       "discovery": "Monument commémoratif inauguré en 1982 pour le retour de Kim Il-sung en 1945.",
       "fact": "Haut de 60 mètres, il dépasse légèrement l'Arc de triomphe parisien.",
-      "sources": [
-        "Encyclopædia Britannica — Pyongyang"
-      ]
+      "sources": ["Encyclopædia Britannica — Pyongyang"]
     }
   },
   {
@@ -3045,10 +2618,7 @@
       "rarity": "rare",
       "discovery": "Région de haute montagne aux tours de pierre défensives et villages isolés.",
       "fact": "La Haute Svanétie est inscrite au patrimoine mondial depuis 1996.",
-      "sources": [
-        "UNESCO — Upper Svaneti",
-        "Encyclopædia Britannica — Svaneti"
-      ]
+      "sources": ["UNESCO — Upper Svaneti", "Encyclopædia Britannica — Svaneti"]
     }
   },
   {
@@ -3063,10 +2633,7 @@
       "rarity": "epic",
       "discovery": "Plus grand temple hindou d'Indonésie, dédié à la trimūrti Shiva-Vishnu-Brahma.",
       "fact": "Le complexe est inscrit au patrimoine mondial depuis 1991.",
-      "sources": [
-        "UNESCO — Prambanan Temple Compounds",
-        "Encyclopædia Britannica — Prambanan"
-      ]
+      "sources": ["UNESCO — Prambanan Temple Compounds", "Encyclopædia Britannica — Prambanan"]
     }
   },
   {
@@ -3081,10 +2648,7 @@
       "rarity": "uncommon",
       "discovery": "Tell urbain occupé depuis plus de 6 000 ans, parmi les plus anciens du monde.",
       "fact": "La citadelle est inscrite au patrimoine mondial depuis 2014.",
-      "sources": [
-        "UNESCO — Erbil Citadel",
-        "Encyclopædia Britannica — Erbil"
-      ]
+      "sources": ["UNESCO — Erbil Citadel", "Encyclopædia Britannica — Erbil"]
     }
   },
   {
@@ -3099,10 +2663,7 @@
       "rarity": "rare",
       "discovery": "Vastes zones humides du Tigre et de l'Euphrate, berceau de la culture madan.",
       "fact": "Les Ahwar de l'Irak austral sont inscrits au patrimoine mondial depuis 2016.",
-      "sources": [
-        "UNESCO — The Ahwar of Southern Iraq",
-        "Encyclopædia Britannica — Mesopotamia"
-      ]
+      "sources": ["UNESCO — The Ahwar of Southern Iraq", "Encyclopædia Britannica — Mesopotamia"]
     }
   },
   {
@@ -3117,10 +2678,7 @@
       "rarity": "rare",
       "discovery": "Ville de terre crue aux badgirs (tours à vent) et au quartier zoroastrien.",
       "fact": "La ville historique de Yazd est inscrite au patrimoine mondial depuis 2017.",
-      "sources": [
-        "UNESCO — Historic City of Yazd",
-        "Encyclopædia Britannica — Yazd"
-      ]
+      "sources": ["UNESCO — Historic City of Yazd", "Encyclopædia Britannica — Yazd"]
     }
   },
   {
@@ -3135,10 +2693,7 @@
       "rarity": "uncommon",
       "discovery": "Concentration unique de bâtiments modernistes Bauhaus des années 1930.",
       "fact": "Inscrite au patrimoine mondial depuis 2003.",
-      "sources": [
-        "UNESCO — White City of Tel-Aviv",
-        "Encyclopædia Britannica — Tel Aviv–Yafo"
-      ]
+      "sources": ["UNESCO — White City of Tel-Aviv", "Encyclopædia Britannica — Tel Aviv–Yafo"]
     }
   },
   {
@@ -3153,10 +2708,7 @@
       "rarity": "uncommon",
       "discovery": "Port hérédien puis romain, avec théâtre, hippodrome et aqueduc.",
       "fact": "Hérode le Grand y fonda une cité majeure dédiée à César Auguste.",
-      "sources": [
-        "Encyclopædia Britannica — Caesarea",
-        "UNESCO — Biblical Tels"
-      ]
+      "sources": ["Encyclopædia Britannica — Caesarea", "UNESCO — Biblical Tels"]
     }
   },
   {
@@ -3171,10 +2723,7 @@
       "rarity": "uncommon",
       "discovery": "Canyon de grès rouge souvent comparé à une version kazakhe du Grand Canyon.",
       "fact": "Ses formations de la « Vallée des châteaux » s'étendent sur plusieurs kilomètres.",
-      "sources": [
-        "Encyclopædia Britannica — Kazakhstan",
-        "UNESCO — Saryarka – Steppe and Lakes of Northern Kazakhstan"
-      ]
+      "sources": ["Encyclopædia Britannica — Kazakhstan", "UNESCO — Saryarka – Steppe and Lakes of Northern Kazakhstan"]
     }
   },
   {
@@ -3189,10 +2738,7 @@
       "rarity": "uncommon",
       "discovery": "Mausolée timouride du XIIe–XIVe siècle dédié au soufi Khoja Ahmed Yasawi.",
       "fact": "Il est inscrit au patrimoine mondial depuis 2003.",
-      "sources": [
-        "UNESCO — Mausoleum of Khoja Ahmed Yasawi",
-        "Encyclopædia Britannica — Turkistan"
-      ]
+      "sources": ["UNESCO — Mausoleum of Khoja Ahmed Yasawi", "Encyclopædia Britannica — Turkistan"]
     }
   },
   {
@@ -3207,10 +2753,7 @@
       "rarity": "uncommon",
       "discovery": "Montagne sacrée dominant Och, lieu de pèlerinage depuis l'Antiquité.",
       "fact": "Le site est inscrit au patrimoine mondial depuis 2009.",
-      "sources": [
-        "UNESCO — Sulaiman-Too Sacred Mountain",
-        "Encyclopædia Britannica — Kyrgyzstan"
-      ]
+      "sources": ["UNESCO — Sulaiman-Too Sacred Mountain", "Encyclopædia Britannica — Kyrgyzstan"]
     }
   },
   {
@@ -3225,10 +2768,7 @@
       "rarity": "common",
       "discovery": "Minaret du XIe siècle, vestige de la cité de Balasagun sur la Route de la soie.",
       "fact": "Elle s'élève encore à environ 24 mètres malgré les séismes et restaurations.",
-      "sources": [
-        "Encyclopædia Britannica — Kyrgyzstan",
-        "UNESCO — Silk Roads"
-      ]
+      "sources": ["Encyclopædia Britannica — Kyrgyzstan", "UNESCO — Silk Roads"]
     }
   },
   {
@@ -3243,10 +2783,7 @@
       "rarity": "common",
       "discovery": "Île archéologique aux traces dilmoun, hellénistiques et islamiques.",
       "fact": "Alexandre le Grand y établit une garnison connue sous le nom d'Ikaros.",
-      "sources": [
-        "Encyclopædia Britannica — Kuwait",
-        "UNESCO — Tentative List — Failaka"
-      ]
+      "sources": ["Encyclopædia Britannica — Kuwait", "UNESCO — Tentative List — Failaka"]
     }
   },
   {
@@ -3261,9 +2798,7 @@
       "rarity": "common",
       "discovery": "Principale mosquée du pays, inaugurée en 1986, à la coupole bleue distinctive.",
       "fact": "Elle peut accueillir des milliers de fidèles dans sa salle de prière principale.",
-      "sources": [
-        "Encyclopædia Britannica — Kuwait"
-      ]
+      "sources": ["Encyclopædia Britannica — Kuwait"]
     }
   },
   {
@@ -3278,10 +2813,7 @@
       "rarity": "uncommon",
       "discovery": "Ensemble de temples hindous puis bouddhiques au pied du mont Phou Kao.",
       "fact": "Le paysage culturel de Champassak est inscrit à l'UNESCO depuis 2001.",
-      "sources": [
-        "UNESCO — Vat Phou and Associated Ancient Settlements",
-        "Encyclopædia Britannica — Laos"
-      ]
+      "sources": ["UNESCO — Vat Phou and Associated Ancient Settlements", "Encyclopædia Britannica — Laos"]
     }
   },
   {
@@ -3296,10 +2828,7 @@
       "rarity": "uncommon",
       "discovery": "Plateaux parsemés de jarres de pierre millénaires à la fonction encore débattue.",
       "fact": "Le site est inscrit au patrimoine mondial depuis 2019.",
-      "sources": [
-        "UNESCO — Megalithic Jar Sites in Xiengkhuang",
-        "Encyclopædia Britannica — Plain of Jars"
-      ]
+      "sources": ["UNESCO — Megalithic Jar Sites in Xiengkhuang", "Encyclopædia Britannica — Plain of Jars"]
     }
   },
   {
@@ -3314,10 +2843,7 @@
       "rarity": "rare",
       "discovery": "L'une des plus anciennes villes continûment habitées, port phénicien majeur.",
       "fact": "Byblos est inscrite au patrimoine mondial depuis 1984.",
-      "sources": [
-        "UNESCO — Byblos",
-        "Encyclopædia Britannica — Byblos"
-      ]
+      "sources": ["UNESCO — Byblos", "Encyclopædia Britannica — Byblos"]
     }
   },
   {
@@ -3350,10 +2876,7 @@
       "rarity": "uncommon",
       "discovery": "Ville portuaire au métissage malais, chinois, indien et européen.",
       "fact": "Avec Malacca, elle est inscrite au patrimoine mondial depuis 2008.",
-      "sources": [
-        "UNESCO — Melaka and George Town",
-        "Encyclopædia Britannica — George Town"
-      ]
+      "sources": ["UNESCO — Melaka and George Town", "Encyclopædia Britannica — George Town"]
     }
   },
   {
@@ -3368,10 +2891,7 @@
       "rarity": "rare",
       "discovery": "Plus haut sommet de la Malaisie, culminant à 4 095 mètres à Bornéo.",
       "fact": "Le parc du Kinabalu est inscrit au patrimoine mondial pour sa biodiversité.",
-      "sources": [
-        "UNESCO — Kinabalu Park",
-        "Encyclopædia Britannica — Mount Kinabalu"
-      ]
+      "sources": ["UNESCO — Kinabalu Park", "Encyclopædia Britannica — Mount Kinabalu"]
     }
   },
   {
@@ -3386,10 +2906,7 @@
       "rarity": "common",
       "discovery": "Mosquée de corail du XVIIe siècle au cœur de la capitale maldivienne.",
       "fact": "Ses murs de corail taillé en font un exemple rare d'architecture islamique océanique.",
-      "sources": [
-        "Encyclopædia Britannica — Maldives",
-        "UNESCO — Tentative List — Male Friday Mosque"
-      ]
+      "sources": ["Encyclopædia Britannica — Maldives", "UNESCO — Tentative List — Male Friday Mosque"]
     }
   },
   {
@@ -3404,10 +2921,7 @@
       "rarity": "uncommon",
       "discovery": "Barrières et platiers coralliens formant l'archipel d'atolls des Maldives.",
       "fact": "Ils abritent une biodiversité marine exceptionnelle menacée par le réchauffement.",
-      "sources": [
-        "Encyclopædia Britannica — Maldives",
-        "UNESCO — Biosphere Reserve — Baa Atoll"
-      ]
+      "sources": ["Encyclopædia Britannica — Maldives", "UNESCO — Biosphere Reserve — Baa Atoll"]
     }
   },
   {
@@ -3422,10 +2936,7 @@
       "rarity": "uncommon",
       "discovery": "Paysage culturel des steppes, berceau de plusieurs empires nomades.",
       "fact": "Le site est inscrit au patrimoine mondial depuis 2004.",
-      "sources": [
-        "UNESCO — Orkhon Valley Cultural Landscape",
-        "Encyclopædia Britannica — Orkhon River"
-      ]
+      "sources": ["UNESCO — Orkhon Valley Cultural Landscape", "Encyclopædia Britannica — Orkhon River"]
     }
   },
   {
@@ -3440,10 +2951,7 @@
       "rarity": "rare",
       "discovery": "Vaste désert froid d'Asie centrale, célèbre pour ses dunes et fossiles de dinosaures.",
       "fact": "Il s'étend sur plus d'un million de kilomètres carrés entre Mongolie et Chine.",
-      "sources": [
-        "Encyclopædia Britannica — Gobi",
-        "UNESCO — Uvs Nuur Basin"
-      ]
+      "sources": ["Encyclopædia Britannica — Gobi", "UNESCO — Uvs Nuur Basin"]
     }
   },
   {
@@ -3458,10 +2966,7 @@
       "rarity": "epic",
       "discovery": "Lieu de naissance traditionnel du Bouddha Siddhartha Gautama.",
       "fact": "Le site est inscrit au patrimoine mondial depuis 1997.",
-      "sources": [
-        "UNESCO — Lumbini, the Birthplace of the Lord Buddha",
-        "Encyclopædia Britannica — Lumbini"
-      ]
+      "sources": ["UNESCO — Lumbini, the Birthplace of the Lord Buddha", "Encyclopædia Britannica — Lumbini"]
     }
   },
   {
@@ -3476,10 +2981,7 @@
       "rarity": "rare",
       "discovery": "Place des palais royaux néwar, densément ornée de temples et de statues.",
       "fact": "Elle fait partie de la vallée de Katmandou inscrite à l'UNESCO depuis 1979.",
-      "sources": [
-        "UNESCO — Kathmandu Valley",
-        "Encyclopædia Britannica — Kathmandu"
-      ]
+      "sources": ["UNESCO — Kathmandu Valley", "Encyclopædia Britannica — Kathmandu"]
     }
   },
   {
@@ -3494,10 +2996,7 @@
       "rarity": "uncommon",
       "discovery": "Imposante forteresse omanaise du XVIIe siècle au cœur de l'ancienne capitale.",
       "fact": "Sa tour circulaire massive domine le souk et les palmeraies environnantes.",
-      "sources": [
-        "Encyclopædia Britannica — Nizwā",
-        "UNESCO — Bahla Fort"
-      ]
+      "sources": ["Encyclopædia Britannica — Nizwā", "UNESCO — Bahla Fort"]
     }
   },
   {
@@ -3512,10 +3011,7 @@
       "rarity": "common",
       "discovery": "Vallée escarpée menant à une piscine naturelle et une grotte derrière une cascade.",
       "fact": "C'est l'un des wadis les plus emblématiques de la randonnée au Sultanat.",
-      "sources": [
-        "Encyclopædia Britannica — Oman",
-        "UNESCO — Land of Frankincense"
-      ]
+      "sources": ["Encyclopædia Britannica — Oman", "UNESCO — Land of Frankincense"]
     }
   },
   {
@@ -3530,10 +3026,7 @@
       "rarity": "epic",
       "discovery": "Cité oasis de la Route de la soie, densément parsemée de médersas et de mosquées.",
       "fact": "Le centre historique de Boukhara est inscrit au patrimoine mondial depuis 1993.",
-      "sources": [
-        "UNESCO — Historic Centre of Bukhara",
-        "Encyclopædia Britannica — Bukhara"
-      ]
+      "sources": ["UNESCO — Historic Centre of Bukhara", "Encyclopædia Britannica — Bukhara"]
     }
   },
   {
@@ -3548,10 +3041,7 @@
       "rarity": "rare",
       "discovery": "Citadelle moghole et ses jardins de Shalimar, chef-d'œuvre d'art islamique.",
       "fact": "Le fort et les jardins de Shalimar sont inscrits à l'UNESCO depuis 1981.",
-      "sources": [
-        "UNESCO — Fort and Shalamar Gardens in Lahore",
-        "Encyclopædia Britannica — Lahore"
-      ]
+      "sources": ["UNESCO — Fort and Shalamar Gardens in Lahore", "Encyclopædia Britannica — Lahore"]
     }
   },
   {
@@ -3566,10 +3056,7 @@
       "rarity": "uncommon",
       "discovery": "Ville sainte autour du Tombeau des Patriarches, riche en architecture mamelouke.",
       "fact": "La vieille ville d'Hébron/Al-Khalīl est inscrite au patrimoine mondial depuis 2017.",
-      "sources": [
-        "UNESCO — Hebron/Al-Khalil Old Town",
-        "Encyclopædia Britannica — Hebron"
-      ]
+      "sources": ["UNESCO — Hebron/Al-Khalil Old Town", "Encyclopædia Britannica — Hebron"]
     }
   },
   {
@@ -3584,10 +3071,7 @@
       "rarity": "rare",
       "discovery": "L'une des plus anciennes cités du monde, autour du tell d'es-Sultan.",
       "fact": "Tell es-Sultan / Jéricho antique est inscrit au patrimoine mondial depuis 2023.",
-      "sources": [
-        "UNESCO — Ancient Jericho/Tell es-Sultan",
-        "Encyclopædia Britannica — Jericho"
-      ]
+      "sources": ["UNESCO — Ancient Jericho/Tell es-Sultan", "Encyclopædia Britannica — Jericho"]
     }
   },
   {
@@ -3602,10 +3086,7 @@
       "rarity": "uncommon",
       "discovery": "Milliers de collines coniques qui brunissent en saison sèche, d'où leur nom.",
       "fact": "Elles constituent l'un des paysages naturels les plus reconnaissables des Philippines.",
-      "sources": [
-        "Encyclopædia Britannica — Bohol",
-        "UNESCO — Puerto-Princesa Subterranean River"
-      ]
+      "sources": ["Encyclopædia Britannica — Bohol", "UNESCO — Puerto-Princesa Subterranean River"]
     }
   },
   {
@@ -3620,10 +3101,7 @@
       "rarity": "rare",
       "discovery": "Fleuve navigable sous une montagne karstique avant de rejoindre la mer de Chine méridionale.",
       "fact": "Le parc est inscrit au patrimoine mondial et figure parmi les Nouvelles 7 Merveilles de la nature.",
-      "sources": [
-        "UNESCO — Puerto-Princesa Subterranean River National Park",
-        "Encyclopædia Britannica — Palawan"
-      ]
+      "sources": ["UNESCO — Puerto-Princesa Subterranean River National Park", "Encyclopædia Britannica — Palawan"]
     }
   },
   {
@@ -3638,10 +3116,7 @@
       "rarity": "uncommon",
       "discovery": "Musée conçu par I. M. Pei sur une île artificielle face à la corniche de Doha.",
       "fact": "Ses collections couvrent quatorze siècles d'art islamique, de l'Espagne à l'Asie centrale.",
-      "sources": [
-        "Encyclopædia Britannica — Qatar",
-        "UNESCO — Al Zubarah Archaeological Site"
-      ]
+      "sources": ["Encyclopædia Britannica — Qatar", "UNESCO — Al Zubarah Archaeological Site"]
     }
   },
   {
@@ -3656,10 +3131,7 @@
       "rarity": "common",
       "discovery": "Marché traditionnel restauré, cœur vivant du commerce et de la vie nocturne qatarie.",
       "fact": "Son nom évoque un marché « debout » où les marchands vendaient leurs marchandises à pied.",
-      "sources": [
-        "Encyclopædia Britannica — Doha",
-        "UNESCO — Al Zubarah Archaeological Site"
-      ]
+      "sources": ["Encyclopædia Britannica — Doha", "UNESCO — Al Zubarah Archaeological Site"]
     }
   },
   {
@@ -3674,10 +3146,7 @@
       "rarity": "rare",
       "discovery": "Parc urbain futuriste aux « Supertrees » et serres climatisées géantes.",
       "fact": "Inauguré en 2012, il incarne la stratégie de cité-jardin de Singapour.",
-      "sources": [
-        "Encyclopædia Britannica — Singapore",
-        "UNESCO — Singapore Botanic Gardens"
-      ]
+      "sources": ["Encyclopædia Britannica — Singapore", "UNESCO — Singapore Botanic Gardens"]
     }
   },
   {
@@ -3692,9 +3161,7 @@
       "rarity": "common",
       "discovery": "Créature mythique mi-lion mi-poisson, emblème moderne de Singapour.",
       "fact": "La statue originale de 1972 crache de l'eau vers le détroit de Marina.",
-      "sources": [
-        "Encyclopædia Britannica — Singapore"
-      ]
+      "sources": ["Encyclopædia Britannica — Singapore"]
     }
   },
   {
@@ -3709,10 +3176,7 @@
       "rarity": "rare",
       "discovery": "Temple bouddhique abritant une relique de la dent du Bouddha.",
       "fact": "La ville sainte de Kandy est inscrite au patrimoine mondial depuis 1988.",
-      "sources": [
-        "UNESCO — Sacred City of Kandy",
-        "Encyclopædia Britannica — Temple of the Tooth"
-      ]
+      "sources": ["UNESCO — Sacred City of Kandy", "Encyclopædia Britannica — Temple of the Tooth"]
     }
   },
   {
@@ -3727,10 +3191,7 @@
       "rarity": "uncommon",
       "discovery": "Place forte coloniale portugaise puis hollandaise face à l'océan Indien.",
       "fact": "La vieille ville fortifiée de Galle est inscrite à l'UNESCO depuis 1988.",
-      "sources": [
-        "UNESCO — Old Town of Galle and its Fortifications",
-        "Encyclopædia Britannica — Galle"
-      ]
+      "sources": ["UNESCO — Old Town of Galle and its Fortifications", "Encyclopædia Britannica — Galle"]
     }
   },
   {
@@ -3763,10 +3224,7 @@
       "rarity": "rare",
       "discovery": "Mosquée du VIIIe siècle au cœur de la vieille ville de Damas.",
       "fact": "Elle compte parmi les plus anciennes et prestigieuses mosquées du monde islamique.",
-      "sources": [
-        "UNESCO — Ancient City of Damascus",
-        "Encyclopædia Britannica — Great Mosque of Damascus"
-      ]
+      "sources": ["UNESCO — Ancient City of Damascus", "Encyclopædia Britannica — Great Mosque of Damascus"]
     }
   },
   {
@@ -3781,9 +3239,7 @@
       "rarity": "uncommon",
       "discovery": "Plus grand lac de Taïwan, entouré de montagnes et de villages autochtones.",
       "fact": "Son nom évoque la forme ronde d'une partie et croissante de l'autre.",
-      "sources": [
-        "Encyclopædia Britannica — Taiwan"
-      ]
+      "sources": ["Encyclopædia Britannica — Taiwan"]
     }
   },
   {
@@ -3798,10 +3254,7 @@
       "rarity": "uncommon",
       "discovery": "Site proto-urbain d'Asie centrale (IVe–IIIe millénaires av. J.-C.).",
       "fact": "Il est inscrit au patrimoine mondial depuis 2010.",
-      "sources": [
-        "UNESCO — Proto-urban Site of Sarazm",
-        "Encyclopædia Britannica — Tajikistan"
-      ]
+      "sources": ["UNESCO — Proto-urban Site of Sarazm", "Encyclopædia Britannica — Tajikistan"]
     }
   },
   {
@@ -3816,10 +3269,7 @@
       "rarity": "common",
       "discovery": "Lac de montagne nommé d'après Alexandre le Grand, dans les monts Fann.",
       "fact": "Situé à plus de 2 000 mètres, il est un haut lieu de randonnée tadjike.",
-      "sources": [
-        "Encyclopædia Britannica — Tajikistan",
-        "UNESCO — Tajik National Park"
-      ]
+      "sources": ["Encyclopædia Britannica — Tajikistan", "UNESCO — Tajik National Park"]
     }
   },
   {
@@ -3834,10 +3284,7 @@
       "rarity": "epic",
       "discovery": "Complexe de palais et de temples royaux, dont le Wat Phra Kaew et son Bouddha d'émeraude.",
       "fact": "Construit à partir de 1782, il reste le cadre des cérémonies royales majeures.",
-      "sources": [
-        "Encyclopædia Britannica — Bangkok",
-        "UNESCO — Historic City of Ayutthaya"
-      ]
+      "sources": ["Encyclopædia Britannica — Bangkok", "UNESCO — Historic City of Ayutthaya"]
     }
   },
   {
@@ -3852,9 +3299,7 @@
       "rarity": "common",
       "discovery": "Statue du Christ Roi dominant la baie de Dili depuis une colline côtière.",
       "fact": "Inaugurée en 1996, elle est devenue un symbole visuel de Timor oriental.",
-      "sources": [
-        "Encyclopædia Britannica — East Timor"
-      ]
+      "sources": ["Encyclopædia Britannica — East Timor"]
     }
   },
   {
@@ -3869,10 +3314,7 @@
       "rarity": "common",
       "discovery": "Île volcanique aux récifs coralliens parmi les plus riches du Triangle de corail.",
       "fact": "Ses eaux protégées en font un haut lieu d'observation de la biodiversité marine.",
-      "sources": [
-        "Encyclopædia Britannica — East Timor",
-        "UNESCO — Tentative List — Timor-Leste"
-      ]
+      "sources": ["Encyclopædia Britannica — East Timor", "UNESCO — Tentative List — Timor-Leste"]
     }
   },
   {
@@ -3887,10 +3329,7 @@
       "rarity": "rare",
       "discovery": "Oasis de la Route de la soie, l'une des plus grandes cités du monde médiéval.",
       "fact": "Le parc national historique et culturel de l'ancienne Merv est inscrit à l'UNESCO.",
-      "sources": [
-        "UNESCO — State Historical and Cultural Park “Ancient Merv”",
-        "Encyclopædia Britannica — Merv"
-      ]
+      "sources": ["UNESCO — State Historical and Cultural Park “Ancient Merv”", "Encyclopædia Britannica — Merv"]
     }
   },
   {
@@ -3905,10 +3344,7 @@
       "rarity": "uncommon",
       "discovery": "Ancienne capitale parthe aux forteresses de pisé et trésors hellénistiques.",
       "fact": "La forteresse parthe de Nisa est inscrite au patrimoine mondial depuis 2007.",
-      "sources": [
-        "UNESCO — Parthian Fortresses of Nisa",
-        "Encyclopædia Britannica — Nisa"
-      ]
+      "sources": ["UNESCO — Parthian Fortresses of Nisa", "Encyclopædia Britannica — Nisa"]
     }
   },
   {
@@ -3923,10 +3359,7 @@
       "rarity": "epic",
       "discovery": "Vieille ville aux maisons-tours de brique crue ornées de motifs de plâtre blanc.",
       "fact": "Le centre historique de Sanaa est inscrit au patrimoine mondial depuis 1986.",
-      "sources": [
-        "UNESCO — Old City of Sana'a",
-        "Encyclopædia Britannica — Sanaa"
-      ]
+      "sources": ["UNESCO — Old City of Sana'a", "Encyclopædia Britannica — Sanaa"]
     }
   },
   {
@@ -3941,10 +3374,7 @@
       "rarity": "epic",
       "discovery": "Grande mosquée de marbre blanc aux dômes et minarets monumentaux.",
       "fact": "Elle peut accueillir plus de 40 000 fidèles et abrite l'un des plus grands tapis du monde.",
-      "sources": [
-        "Encyclopædia Britannica — Abu Dhabi",
-        "UNESCO — Cultural Sites of Al Ain"
-      ]
+      "sources": ["Encyclopædia Britannica — Abu Dhabi", "UNESCO — Cultural Sites of Al Ain"]
     }
   },
   {
@@ -3959,10 +3389,7 @@
       "rarity": "uncommon",
       "discovery": "Ensemble d'oasis irriguées par aflaj, au pied du djebel Hafeet.",
       "fact": "Les sites culturels d'Al Aïn sont inscrits au patrimoine mondial depuis 2011.",
-      "sources": [
-        "UNESCO — Cultural Sites of Al Ain",
-        "Encyclopædia Britannica — Al-ʿAyn"
-      ]
+      "sources": ["UNESCO — Cultural Sites of Al Ain", "Encyclopædia Britannica — Al-ʿAyn"]
     }
   },
   {
@@ -3977,10 +3404,7 @@
       "rarity": "epic",
       "discovery": "Parc des Rocheuses canadiennes aux lacs turquoise et aux sommets enneigés.",
       "fact": "Créé en 1885, c'est le plus ancien parc national du Canada.",
-      "sources": [
-        "UNESCO — Parc des Rocheuses canadiennes",
-        "Parcs Canada — Banff"
-      ]
+      "sources": ["UNESCO — Parc des Rocheuses canadiennes", "Parcs Canada — Banff"]
     }
   },
   {
@@ -3995,9 +3419,7 @@
       "rarity": "rare",
       "discovery": "Vallée andine aux collines colorées, route caravanière depuis des millénaires.",
       "fact": "Elle est inscrite au patrimoine mondial de l'UNESCO depuis 2003.",
-      "sources": [
-        "UNESCO — Quebrada de Humahuaca"
-      ]
+      "sources": ["UNESCO — Quebrada de Humahuaca"]
     }
   },
   {
@@ -4012,10 +3434,7 @@
       "rarity": "epic",
       "discovery": "Massif de granite et lacs glaciaires au cœur de la Patagonie chilienne.",
       "fact": "Le parc national figure parmi les plus visités du Chili.",
-      "sources": [
-        "Encyclopædia Britannica — Torres del Paine",
-        "CONAF — Torres del Paine"
-      ]
+      "sources": ["Encyclopædia Britannica — Torres del Paine", "CONAF — Torres del Paine"]
     }
   },
   {
@@ -4030,9 +3449,7 @@
       "rarity": "uncommon",
       "discovery": "Arche naturelle de calcaire battue par les vagues de l'Atlantique.",
       "fact": "Elle se trouve sur la côte est d'Antigua, près de Willikies.",
-      "sources": [
-        "Encyclopædia Britannica — Antigua and Barbuda"
-      ]
+      "sources": ["Encyclopædia Britannica — Antigua and Barbuda"]
     }
   },
   {
@@ -4047,10 +3464,7 @@
       "rarity": "uncommon",
       "discovery": "Ancienne plantation sucrière dont les moulins à vent dominent encore la plaine.",
       "fact": "Fondée au XVIIe siècle, elle illustre l'économie de plantation des Antilles.",
-      "sources": [
-        "UNESCO Tentative — Betty's Hope",
-        "Encyclopædia Britannica — Antigua and Barbuda"
-      ]
+      "sources": ["UNESCO Tentative — Betty's Hope", "Encyclopædia Britannica — Antigua and Barbuda"]
     }
   },
   {
@@ -4065,9 +3479,7 @@
       "rarity": "rare",
       "discovery": "Chapelet d'îlots aux eaux turquoise au cœur de l'archipel bahaméen.",
       "fact": "Les Exumas abritent une aire marine protégée et des plages isolées.",
-      "sources": [
-        "Encyclopædia Britannica — The Bahamas"
-      ]
+      "sources": ["Encyclopædia Britannica — The Bahamas"]
     }
   },
   {
@@ -4082,9 +3494,7 @@
       "rarity": "uncommon",
       "discovery": "Fort britannique du XVIIIe siècle dominant le port de Nassau.",
       "fact": "Il a été nommé en l'honneur de la reine Charlotte, épouse de George III.",
-      "sources": [
-        "Encyclopædia Britannica — Nassau"
-      ]
+      "sources": ["Encyclopædia Britannica — Nassau"]
     }
   },
   {
@@ -4099,9 +3509,7 @@
       "rarity": "rare",
       "discovery": "Centre colonial et garnison militaire inscrits au patrimoine mondial.",
       "fact": "Le site « Historic Bridgetown and its Garrison » est classé UNESCO depuis 2011.",
-      "sources": [
-        "UNESCO — Historic Bridgetown and its Garrison"
-      ]
+      "sources": ["UNESCO — Historic Bridgetown and its Garrison"]
     }
   },
   {
@@ -4116,9 +3524,7 @@
       "rarity": "uncommon",
       "discovery": "Réseau de grottes calcaires aux stalactites et rivières souterraines.",
       "fact": "C'est l'une des attractions naturelles les plus visitées de l'île.",
-      "sources": [
-        "Encyclopædia Britannica — Barbados"
-      ]
+      "sources": ["Encyclopædia Britannica — Barbados"]
     }
   },
   {
@@ -4133,9 +3539,7 @@
       "rarity": "rare",
       "discovery": "Cité maya couronnée par la pyramide El Castillo, près de la rivière Mopan.",
       "fact": "Son nom maya est souvent traduit par « pierre de la femme » ou « dame de pierre ».",
-      "sources": [
-        "Encyclopædia Britannica — Xunantunich"
-      ]
+      "sources": ["Encyclopædia Britannica — Xunantunich"]
     }
   },
   {
@@ -4150,9 +3554,7 @@
       "rarity": "epic",
       "discovery": "Plus long récif corallien de l'hémisphère nord, inscrit au patrimoine mondial.",
       "fact": "Il fait partie du système récifal mésoaméricain.",
-      "sources": [
-        "UNESCO — Belize Barrier Reef Reserve System"
-      ]
+      "sources": ["UNESCO — Belize Barrier Reef Reserve System"]
     }
   },
   {
@@ -4167,9 +3569,7 @@
       "rarity": "rare",
       "discovery": "Forêt de nuages d'altitude réputée pour sa biodiversité et ses ponts suspendus.",
       "fact": "La réserve abrite notamment l'inséparable quetzal resplendissant.",
-      "sources": [
-        "Encyclopædia Britannica — Monteverde"
-      ]
+      "sources": ["Encyclopædia Britannica — Monteverde"]
     }
   },
   {
@@ -4184,9 +3584,7 @@
       "rarity": "epic",
       "discovery": "Île océanique isolée, sanctuaire de requins et de forêts tropicales.",
       "fact": "Elle est inscrite au patrimoine mondial de l'UNESCO depuis 1997.",
-      "sources": [
-        "UNESCO — Cocos Island National Park"
-      ]
+      "sources": ["UNESCO — Cocos Island National Park"]
     }
   },
   {
@@ -4201,9 +3599,7 @@
       "rarity": "rare",
       "discovery": "Ville coloniale aux places pavées et maisons colorées du centre de Cuba.",
       "fact": "Trinidad et la vallée des Ingenios sont inscrites à l'UNESCO depuis 1988.",
-      "sources": [
-        "UNESCO — Trinidad and the Valley de los Ingenios"
-      ]
+      "sources": ["UNESCO — Trinidad and the Valley de los Ingenios"]
     }
   },
   {
@@ -4218,9 +3614,7 @@
       "rarity": "rare",
       "discovery": "Parc national volcanique de forêts tropicales, lacs et fumerolles.",
       "fact": "Il est inscrit au patrimoine mondial de l'UNESCO depuis 1997.",
-      "sources": [
-        "UNESCO — Morne Trois Pitons National Park"
-      ]
+      "sources": ["UNESCO — Morne Trois Pitons National Park"]
     }
   },
   {
@@ -4235,9 +3629,7 @@
       "rarity": "uncommon",
       "discovery": "Territoire du peuple autochtone kalinago sur la côte est de l'île.",
       "fact": "C'est l'un des derniers espaces communautaires kalinago des Petites Antilles.",
-      "sources": [
-        "Encyclopædia Britannica — Dominica"
-      ]
+      "sources": ["Encyclopædia Britannica — Dominica"]
     }
   },
   {
@@ -4252,9 +3644,7 @@
       "rarity": "uncommon",
       "discovery": "Parc national d'altitude autour d'un lac de cratère au centre de Grenade.",
       "fact": "La forêt tropicale y abrite une faune variée, dont des singes mona introduits.",
-      "sources": [
-        "Encyclopædia Britannica — Grenada"
-      ]
+      "sources": ["Encyclopædia Britannica — Grenada"]
     }
   },
   {
@@ -4269,9 +3659,7 @@
       "rarity": "uncommon",
       "discovery": "Fort colonial dominant le port de Saint-Georges.",
       "fact": "Construit au début du XVIIIe siècle, il reste un symbole de la capitale.",
-      "sources": [
-        "Encyclopædia Britannica — Saint George's"
-      ]
+      "sources": ["Encyclopædia Britannica — Saint George's"]
     }
   },
   {
@@ -4286,9 +3674,7 @@
       "rarity": "epic",
       "discovery": "Lac de caldeira entouré de volcans dans les hautes terres mayas.",
       "fact": "Aldous Huxley le décrivait comme l'un des plus beaux lacs du monde.",
-      "sources": [
-        "Encyclopædia Britannica — Lake Atitlán"
-      ]
+      "sources": ["Encyclopædia Britannica — Lake Atitlán"]
     }
   },
   {
@@ -4303,9 +3689,7 @@
       "rarity": "rare",
       "discovery": "Palais royal du roi Henri Christophe au pied de la citadelle.",
       "fact": "Avec la citadelle et Ramiers, il forme un site UNESCO.",
-      "sources": [
-        "UNESCO — National History Park – Citadel, Sans Souci, Ramiers"
-      ]
+      "sources": ["UNESCO — National History Park – Citadel, Sans Souci, Ramiers"]
     }
   },
   {
@@ -4320,10 +3704,7 @@
       "rarity": "uncommon",
       "discovery": "Carnaval réputé pour ses masques en papier mâché et ses défilés colorés.",
       "fact": "Jacmel est aussi connue pour son architecture et son artisanat.",
-      "sources": [
-        "UNESCO — Jacmel",
-        "Encyclopædia Britannica — Haiti"
-      ]
+      "sources": ["UNESCO — Jacmel", "Encyclopædia Britannica — Haiti"]
     }
   },
   {
@@ -4338,9 +3719,7 @@
       "rarity": "rare",
       "discovery": "Vaste réserve de forêt tropicale sur la côte caraïbe du Honduras.",
       "fact": "Elle est inscrite au patrimoine mondial de l'UNESCO depuis 1982.",
-      "sources": [
-        "UNESCO — Río Plátano Biosphere Reserve"
-      ]
+      "sources": ["UNESCO — Río Plátano Biosphere Reserve"]
     }
   },
   {
@@ -4355,9 +3734,7 @@
       "rarity": "uncommon",
       "discovery": "Archipel caraïbe aux récifs coralliens, dont Roatán et Utila.",
       "fact": "Les îles appartiennent au système récifal mésoaméricain.",
-      "sources": [
-        "Encyclopædia Britannica — Bay Islands"
-      ]
+      "sources": ["Encyclopædia Britannica — Bay Islands"]
     }
   },
   {
@@ -4372,9 +3749,7 @@
       "rarity": "rare",
       "discovery": "Cascades de travertin que les visiteurs montent souvent en file.",
       "fact": "Elles se jettent près de la mer des Caraïbes, à Ocho Rios.",
-      "sources": [
-        "Encyclopædia Britannica — Jamaica"
-      ]
+      "sources": ["Encyclopædia Britannica — Jamaica"]
     }
   },
   {
@@ -4389,9 +3764,7 @@
       "rarity": "rare",
       "discovery": "Île formée de deux volcans au milieu du lac Nicaragua.",
       "fact": "Son nom nahuatl évoque « deux montagnes ».",
-      "sources": [
-        "Encyclopædia Britannica — Ometepe"
-      ]
+      "sources": ["Encyclopædia Britannica — Ometepe"]
     }
   },
   {
@@ -4406,9 +3779,7 @@
       "rarity": "uncommon",
       "discovery": "Ville coloniale colorée sur les rives du lac Nicaragua.",
       "fact": "Fondée au XVIe siècle, elle compte parmi les plus anciennes cités d'Amérique centrale.",
-      "sources": [
-        "Encyclopædia Britannica — Granada Nicaragua"
-      ]
+      "sources": ["Encyclopædia Britannica — Granada Nicaragua"]
     }
   },
   {
@@ -4423,9 +3794,7 @@
       "rarity": "rare",
       "discovery": "Ruines de la première ville de Panama, détruite en 1671.",
       "fact": "Avec le Casco Antiguo, le site est inscrit au patrimoine mondial de l'UNESCO.",
-      "sources": [
-        "UNESCO — Archaeological Site of Panamá Viejo and Historic District of Panamá"
-      ]
+      "sources": ["UNESCO — Archaeological Site of Panamá Viejo and Historic District of Panamá"]
     }
   },
   {
@@ -4440,9 +3809,7 @@
       "rarity": "epic",
       "discovery": "Archipel et réserve marine au large de la côte pacifique.",
       "fact": "Il est inscrit au patrimoine mondial de l'UNESCO depuis 2005.",
-      "sources": [
-        "UNESCO — Coiba National Park and its Special Zone of Marine Protection"
-      ]
+      "sources": ["UNESCO — Coiba National Park and its Special Zone of Marine Protection"]
     }
   },
   {
@@ -4457,9 +3824,7 @@
       "rarity": "rare",
       "discovery": "Premier siège colonial permanent en Amérique, aux rues pavées et fortifications.",
       "fact": "La ville coloniale est inscrite au patrimoine mondial depuis 1990.",
-      "sources": [
-        "UNESCO — Colonial City of Santo Domingo"
-      ]
+      "sources": ["UNESCO — Colonial City of Santo Domingo"]
     }
   },
   {
@@ -4474,9 +3839,7 @@
       "rarity": "uncommon",
       "discovery": "Lac salé en dépression, habitat de crocodiles américains et d'iguanes.",
       "fact": "C'est le plus grand lac des Caraïbes.",
-      "sources": [
-        "Encyclopædia Britannica — Lake Enriquillo"
-      ]
+      "sources": ["Encyclopædia Britannica — Lake Enriquillo"]
     }
   },
   {
@@ -4491,9 +3854,7 @@
       "rarity": "uncommon",
       "discovery": "Cône volcanique souvent couronné de nuages au centre de Niévès.",
       "fact": "Il culmine à environ 985 mètres.",
-      "sources": [
-        "Encyclopædia Britannica — Nevis"
-      ]
+      "sources": ["Encyclopædia Britannica — Nevis"]
     }
   },
   {
@@ -4508,9 +3869,7 @@
       "rarity": "uncommon",
       "discovery": "Capitale de Saint-Christophe-et-Niévès, fondée par les Français au XVIIe siècle.",
       "fact": "Son centre conserve un héritage colonial autour de The Circus et Independence Square.",
-      "sources": [
-        "Encyclopædia Britannica — Basseterre"
-      ]
+      "sources": ["Encyclopædia Britannica — Basseterre"]
     }
   },
   {
@@ -4525,9 +3884,7 @@
       "rarity": "rare",
       "discovery": "Îlots inhabités aux récifs protégés au cœur des Grenadines.",
       "fact": "Ils forment un parc marin prisé des plongeurs et des voiliers.",
-      "sources": [
-        "Encyclopædia Britannica — Saint Vincent and the Grenadines"
-      ]
+      "sources": ["Encyclopædia Britannica — Saint Vincent and the Grenadines"]
     }
   },
   {
@@ -4542,9 +3899,7 @@
       "rarity": "uncommon",
       "discovery": "Fort britannique dominant la capitale Kingstown.",
       "fact": "Il a été construit à la fin du XVIIIe siècle pour défendre le port.",
-      "sources": [
-        "Encyclopædia Britannica — Kingstown"
-      ]
+      "sources": ["Encyclopædia Britannica — Kingstown"]
     }
   },
   {
@@ -4559,9 +3914,7 @@
       "rarity": "uncommon",
       "discovery": "Ancienne île fortifiée reliée à la côte nord par une chaussée.",
       "fact": "Elle abrite les vestiges du fort Rodney et un panorama sur Rodney Bay.",
-      "sources": [
-        "Encyclopædia Britannica — Saint Lucia"
-      ]
+      "sources": ["Encyclopædia Britannica — Saint Lucia"]
     }
   },
   {
@@ -4576,9 +3929,7 @@
       "rarity": "uncommon",
       "discovery": "Caldeira volcanique abritant les sources soufrées de Sainte-Lucie.",
       "fact": "Le site géothermique est souvent appelé « volcan drivable ».",
-      "sources": [
-        "Encyclopædia Britannica — Saint Lucia"
-      ]
+      "sources": ["Encyclopædia Britannica — Saint Lucia"]
     }
   },
   {
@@ -4593,9 +3944,7 @@
       "rarity": "rare",
       "discovery": "Complexe archéologique maya aux pyramides de pierre et stèles.",
       "fact": "C'est l'un des sites préhispaniques majeurs du Salvador.",
-      "sources": [
-        "Encyclopædia Britannica — El Salvador"
-      ]
+      "sources": ["Encyclopædia Britannica — El Salvador"]
     }
   },
   {
@@ -4610,9 +3959,7 @@
       "rarity": "uncommon",
       "discovery": "Lac de cratère aux eaux turquoise dans l'ouest du Salvador.",
       "fact": "Il s'est formé dans la caldeira d'un volcan.",
-      "sources": [
-        "Encyclopædia Britannica — El Salvador"
-      ]
+      "sources": ["Encyclopædia Britannica — El Salvador"]
     }
   },
   {
@@ -4627,9 +3974,7 @@
       "rarity": "rare",
       "discovery": "Plus grand dépôt naturel d'asphalte du monde, près de La Brea.",
       "fact": "Son bitume a longtemps servi à paver des routes, jusqu'à Londres.",
-      "sources": [
-        "Encyclopædia Britannica — Pitch Lake"
-      ]
+      "sources": ["Encyclopædia Britannica — Pitch Lake"]
     }
   },
   {
@@ -4644,9 +3989,7 @@
       "rarity": "rare",
       "discovery": "Grand carnaval caribéen de calypso, de soca et de costumes.",
       "fact": "Il précède le carême et attire des défilés massifs à Port-d'Espagne.",
-      "sources": [
-        "Encyclopædia Britannica — Carnival"
-      ]
+      "sources": ["Encyclopædia Britannica — Carnival"]
     }
   },
   {
@@ -4661,9 +4004,7 @@
       "rarity": "epic",
       "discovery": "Capitale cérémonielle préinca aux monoliths et portes de pierre.",
       "fact": "Le site est inscrit au patrimoine mondial de l'UNESCO depuis 2000.",
-      "sources": [
-        "UNESCO — Tiwanaku: Spiritual and Political Centre of the Tiwanaku Culture"
-      ]
+      "sources": ["UNESCO — Tiwanaku: Spiritual and Political Centre of the Tiwanaku Culture"]
     }
   },
   {
@@ -4678,9 +4019,7 @@
       "rarity": "epic",
       "discovery": "Cité tayrona de terrasses de pierre enfouie dans la forêt tropicale.",
       "fact": "Elle est aussi appelée Teyuna et précède Machu Picchu de plusieurs siècles.",
-      "sources": [
-        "Encyclopædia Britannica — Colombia"
-      ]
+      "sources": ["Encyclopædia Britannica — Colombia"]
     }
   },
   {
@@ -4695,9 +4034,7 @@
       "rarity": "uncommon",
       "discovery": "Grand marché couvert au cœur de Georgetown, capitale du Guyana.",
       "fact": "Son horloge et ses halles sont un repère urbain depuis l'époque coloniale.",
-      "sources": [
-        "Encyclopædia Britannica — Georgetown Guyana"
-      ]
+      "sources": ["Encyclopædia Britannica — Georgetown Guyana"]
     }
   },
   {
@@ -4712,9 +4049,7 @@
       "rarity": "rare",
       "discovery": "Réserve de forêt tropicale dédiée à la conservation et à la recherche.",
       "fact": "Elle s'étend sur près d'un million d'acres au centre du pays.",
-      "sources": [
-        "Encyclopædia Britannica — Guyana"
-      ]
+      "sources": ["Encyclopædia Britannica — Guyana"]
     }
   },
   {
@@ -4729,10 +4064,7 @@
       "rarity": "epic",
       "discovery": "Plus grande zone humide tropicale du monde, partagée avec le Brésil et la Bolivie.",
       "fact": "Le Pantanal paraguayen accueille une faune abondante en saison des pluies.",
-      "sources": [
-        "UNESCO — Pantanal Conservation Area",
-        "Encyclopædia Britannica — Pantanal"
-      ]
+      "sources": ["UNESCO — Pantanal Conservation Area", "Encyclopædia Britannica — Pantanal"]
     }
   },
   {
@@ -4747,9 +4079,7 @@
       "rarity": "uncommon",
       "discovery": "Lac d'eau douce près d'Asunción, bordé de villes balnéaires.",
       "fact": "Il inspire chansons et folklore paraguayens depuis le XIXe siècle.",
-      "sources": [
-        "Encyclopædia Britannica — Paraguay"
-      ]
+      "sources": ["Encyclopædia Britannica — Paraguay"]
     }
   },
   {
@@ -4764,9 +4094,7 @@
       "rarity": "rare",
       "discovery": "Centre-ville colonial en bois inscrit au patrimoine mondial.",
       "fact": "Son architecture mêle influences néerlandaises et créoles.",
-      "sources": [
-        "UNESCO — Historic Inner City of Paramaribo"
-      ]
+      "sources": ["UNESCO — Historic Inner City of Paramaribo"]
     }
   },
   {
@@ -4781,10 +4109,7 @@
       "rarity": "uncommon",
       "discovery": "Héritage des communautés afro-descendantes échappées des plantations.",
       "fact": "Leurs langues, arts et villages de l'intérieur marquent l'identité du pays.",
-      "sources": [
-        "UNESCO — Maroon Heritage",
-        "Encyclopædia Britannica — Suriname"
-      ]
+      "sources": ["UNESCO — Maroon Heritage", "Encyclopædia Britannica — Suriname"]
     }
   },
   {
@@ -4799,9 +4124,7 @@
       "rarity": "rare",
       "discovery": "Tradition afro-uruguyenne de tambours et de défilés de carnaval.",
       "fact": "Elle est inscrite au patrimoine culturel immatériel de l'UNESCO depuis 2009.",
-      "sources": [
-        "UNESCO — Candombe and its socio-cultural space"
-      ]
+      "sources": ["UNESCO — Candombe and its socio-cultural space"]
     }
   },
   {
@@ -4816,9 +4139,7 @@
       "rarity": "uncommon",
       "discovery": "Péninsule balnéaire à la rencontre du Río de la Plata et de l'Atlantique.",
       "fact": "La Main (La Mano) y est devenue un symbole photographique.",
-      "sources": [
-        "Encyclopædia Britannica — Punta del Este"
-      ]
+      "sources": ["Encyclopædia Britannica — Punta del Este"]
     }
   },
   {
@@ -4833,9 +4154,7 @@
       "rarity": "epic",
       "discovery": "Tepuy aux parois verticales à la frontière du Venezuela, du Brésil et du Guyana.",
       "fact": "Il aurait inspiré Le Monde perdu d'Arthur Conan Doyle.",
-      "sources": [
-        "Encyclopædia Britannica — Mount Roraima"
-      ]
+      "sources": ["Encyclopædia Britannica — Mount Roraima"]
     }
   },
   {
@@ -4850,9 +4169,7 @@
       "rarity": "rare",
       "discovery": "Archipel corallien aux eaux turquoise au nord de Caracas.",
       "fact": "Il forme un parc national marin depuis 1972.",
-      "sources": [
-        "Encyclopædia Britannica — Los Roques"
-      ]
+      "sources": ["Encyclopædia Britannica — Los Roques"]
     }
   },
   {
@@ -4867,9 +4184,7 @@
       "rarity": "epic",
       "discovery": "Centre colonial des Andes inscrit parmi les premiers sites UNESCO.",
       "fact": "Il a été classé patrimoine mondial en 1978.",
-      "sources": [
-        "UNESCO — City of Quito"
-      ]
+      "sources": ["UNESCO — City of Quito"]
     }
   },
   {
@@ -4884,9 +4199,7 @@
       "rarity": "rare",
       "discovery": "Stratovolcan enneigé parmi les plus hauts du monde encore actif.",
       "fact": "Il culmine à environ 5 897 mètres.",
-      "sources": [
-        "Encyclopædia Britannica — Cotopaxi"
-      ]
+      "sources": ["Encyclopædia Britannica — Cotopaxi"]
     }
   },
   {
@@ -4901,9 +4214,7 @@
       "rarity": "uncommon",
       "discovery": "Dunes côtières protégées sur la côte sud de Viti Levu.",
       "fact": "Le parc national livre aussi des vestiges archéologiques.",
-      "sources": [
-        "Encyclopædia Britannica — Fiji"
-      ]
+      "sources": ["Encyclopædia Britannica — Fiji"]
     }
   },
   {
@@ -4918,9 +4229,7 @@
       "rarity": "uncommon",
       "discovery": "Danse narrative fidjienne mêlant chant, percussion et gestes codifiés.",
       "fact": "Elle raconte souvent des légendes, des guerres ou des rites de passage.",
-      "sources": [
-        "Encyclopædia Britannica — Fiji"
-      ]
+      "sources": ["Encyclopædia Britannica — Fiji"]
     }
   },
   {
@@ -4935,9 +4244,7 @@
       "rarity": "uncommon",
       "discovery": "Atoll capitale, théâtre d'une bataille décisive de la Seconde Guerre mondiale.",
       "fact": "South Tarawa concentre aujourd'hui une grande part de la population.",
-      "sources": [
-        "Encyclopædia Britannica — Tarawa"
-      ]
+      "sources": ["Encyclopædia Britannica — Tarawa"]
     }
   },
   {
@@ -4952,9 +4259,7 @@
       "rarity": "uncommon",
       "discovery": "Maison commune à toit de pandanus, cœur de la vie villageoise gilbertine.",
       "fact": "Les décisions communautaires s'y prennent encore souvent.",
-      "sources": [
-        "Encyclopædia Britannica — Kiribati"
-      ]
+      "sources": ["Encyclopædia Britannica — Kiribati"]
     }
   },
   {
@@ -4969,9 +4274,7 @@
       "rarity": "rare",
       "discovery": "Lagon où reposent de nombreux épaves de la flotte japonaise de 1944.",
       "fact": "C'est l'un des sites de plongée sur épaves les plus célèbres au monde.",
-      "sources": [
-        "Encyclopædia Britannica — Chuuk"
-      ]
+      "sources": ["Encyclopædia Britannica — Chuuk"]
     }
   },
   {
@@ -4986,9 +4289,7 @@
       "rarity": "rare",
       "discovery": "Disques de calcite géants utilisés comme monnaie traditionnelle à Yap.",
       "fact": "Certaines pierres mesurent plusieurs mètres de diamètre.",
-      "sources": [
-        "Encyclopædia Britannica — Yap"
-      ]
+      "sources": ["Encyclopædia Britannica — Yap"]
     }
   },
   {
@@ -5003,9 +4304,7 @@
       "rarity": "uncommon",
       "discovery": "Large baie de la côte est, l'une des plages les plus ouvertes de Nauru.",
       "fact": "Elle contraste avec le plateau central longtemps exploité pour le phosphate.",
-      "sources": [
-        "Encyclopædia Britannica — Nauru"
-      ]
+      "sources": ["Encyclopædia Britannica — Nauru"]
     }
   },
   {
@@ -5020,9 +4319,7 @@
       "rarity": "uncommon",
       "discovery": "Point culminant de l'île, ancien poste d'observation de la Seconde Guerre mondiale.",
       "fact": "Il culmine à environ 70 mètres.",
-      "sources": [
-        "Encyclopædia Britannica — Nauru"
-      ]
+      "sources": ["Encyclopædia Britannica — Nauru"]
     }
   },
   {
@@ -5037,9 +4334,7 @@
       "rarity": "uncommon",
       "discovery": "Piscines naturelles creusées dans le calcaire de la côte nord-ouest.",
       "fact": "Par marée basse, elles forment des bassins limpides prisés des baigneurs.",
-      "sources": [
-        "Encyclopædia Britannica — Niue"
-      ]
+      "sources": ["Encyclopædia Britannica — Niue"]
     }
   },
   {
@@ -5054,9 +4349,7 @@
       "rarity": "uncommon",
       "discovery": "Grotte marine aux piscines naturelles sur la côte ouest.",
       "fact": "Selon la tradition, elle est liée aux origines du peuplement de Niue.",
-      "sources": [
-        "Encyclopædia Britannica — Niue"
-      ]
+      "sources": ["Encyclopædia Britannica — Niue"]
     }
   },
   {
@@ -5071,9 +4364,7 @@
       "rarity": "epic",
       "discovery": "Lac marin où évoluent des millions de méduses quasi inoffensives.",
       "fact": "Il se trouve sur l'île d'Eil Malk, dans les Rock Islands.",
-      "sources": [
-        "Encyclopædia Britannica — Palau"
-      ]
+      "sources": ["Encyclopædia Britannica — Palau"]
     }
   },
   {
@@ -5088,9 +4379,7 @@
       "rarity": "uncommon",
       "discovery": "Plus grande île de Palaos, aux collines, mangroves et sites traditionnels.",
       "fact": "Elle concentre la plupart des États de la République de Palaos.",
-      "sources": [
-        "Encyclopædia Britannica — Palau"
-      ]
+      "sources": ["Encyclopædia Britannica — Palau"]
     }
   },
   {
@@ -5105,9 +4394,7 @@
       "rarity": "rare",
       "discovery": "Sentier de montagne théâtre de combats décisifs en 1942.",
       "fact": "Il relie la côte sud à Kokoda à travers la cordillère Owen Stanley.",
-      "sources": [
-        "Encyclopædia Britannica — Kokoda Track"
-      ]
+      "sources": ["Encyclopædia Britannica — Kokoda Track"]
     }
   },
   {
@@ -5122,9 +4409,7 @@
       "rarity": "rare",
       "discovery": "Tradition de masques, gambles et maisons des hommes le long du fleuve Sepik.",
       "fact": "Elle compte parmi les expressions artistiques les plus célèbres de Mélanésie.",
-      "sources": [
-        "Encyclopædia Britannica — Sepik River"
-      ]
+      "sources": ["Encyclopædia Britannica — Sepik River"]
     }
   },
   {
@@ -5139,9 +4424,7 @@
       "rarity": "uncommon",
       "discovery": "Tombe de l'écrivain écossais au sommet du mont Vaea, près d'Apia.",
       "fact": "Stevenson vécut ses dernières années à Vailima, à Samoa.",
-      "sources": [
-        "Encyclopædia Britannica — Robert Louis Stevenson"
-      ]
+      "sources": ["Encyclopædia Britannica — Robert Louis Stevenson"]
     }
   },
   {
@@ -5156,9 +4439,7 @@
       "rarity": "rare",
       "discovery": "Mode de vie samoan fondé sur la famille élargie, le respect et le service.",
       "fact": "Le matai, chef de famille, joue un rôle central dans la vie villageoise.",
-      "sources": [
-        "Encyclopædia Britannica — Samoa"
-      ]
+      "sources": ["Encyclopædia Britannica — Samoa"]
     }
   },
   {
@@ -5173,9 +4454,7 @@
       "rarity": "uncommon",
       "discovery": "Alignement de souffleurs marins où l'océan jaillit à travers le calcaire.",
       "fact": "Le site se trouve sur la côte sud de Tongatapu.",
-      "sources": [
-        "Encyclopædia Britannica — Tonga"
-      ]
+      "sources": ["Encyclopædia Britannica — Tonga"]
     }
   },
   {
@@ -5190,9 +4469,7 @@
       "rarity": "uncommon",
       "discovery": "Résidence royale en bois blanc face au front de mer de la capitale.",
       "fact": "Elle date de 1867 et reste un symbole de la monarchie tongienne.",
-      "sources": [
-        "Encyclopædia Britannica — Nuku'alofa"
-      ]
+      "sources": ["Encyclopædia Britannica — Nuku'alofa"]
     }
   },
   {
@@ -5207,9 +4484,7 @@
       "rarity": "uncommon",
       "discovery": "Atoll le plus septentrional de Tuvalu, aux îlots de cocotiers et récifs.",
       "fact": "Comme le reste de l'archipel, il est très vulnérable à la montée des eaux.",
-      "sources": [
-        "Encyclopædia Britannica — Tuvalu"
-      ]
+      "sources": ["Encyclopædia Britannica — Tuvalu"]
     }
   },
   {
@@ -5224,9 +4499,7 @@
       "rarity": "uncommon",
       "discovery": "Danse et chant traditionnels tuvaluans exécutés lors des fêtes communautaires.",
       "fact": "Les danseurs frappent souvent des boîtes en métal pour rythmer la musique.",
-      "sources": [
-        "Encyclopædia Britannica — Tuvalu"
-      ]
+      "sources": ["Encyclopædia Britannica — Tuvalu"]
     }
   },
   {
@@ -5241,9 +4514,7 @@
       "rarity": "epic",
       "discovery": "Volcan actif aux explosions stromboliennes presque permanentes.",
       "fact": "Il est accessible depuis l'île de Tanna et brille la nuit.",
-      "sources": [
-        "Encyclopædia Britannica — Yasur"
-      ]
+      "sources": ["Encyclopædia Britannica — Yasur"]
     }
   },
   {
@@ -5258,9 +4529,7 @@
       "rarity": "uncommon",
       "discovery": "Point culminant de Rarotonga, île principale des îles Cook.",
       "fact": "Il culmine à environ 652 mètres au centre montagneux de l'île.",
-      "sources": [
-        "Encyclopædia Britannica — Cook Islands"
-      ]
+      "sources": ["Encyclopædia Britannica — Cook Islands"]
     }
   },
   {
@@ -5275,9 +4544,7 @@
       "rarity": "uncommon",
       "discovery": "Lagon peu profond bordé d'îlots de sable sur la côte sud-est de Rarotonga.",
       "fact": "C'est l'un des sites de baignade et de voile les plus fréquentés de l'île.",
-      "sources": [
-        "Encyclopædia Britannica — Cook Islands"
-      ]
+      "sources": ["Encyclopædia Britannica — Cook Islands"]
     }
   },
   {
@@ -5292,9 +4559,7 @@
       "rarity": "uncommon",
       "discovery": "Atoll-capitale formant une longue bande de terre autour d'un lagon.",
       "fact": "Il concentre l'administration et une grande part de la population.",
-      "sources": [
-        "Encyclopædia Britannica — Majuro"
-      ]
+      "sources": ["Encyclopædia Britannica — Majuro"]
     }
   },
   {
@@ -5309,9 +4574,7 @@
       "rarity": "rare",
       "discovery": "Cartes de navigation en bâtonnets représentant houles et atolls.",
       "fact": "Les navigateurs marshallais s'en servaient pour enseigner les routes océaniques.",
-      "sources": [
-        "Encyclopædia Britannica — Marshall Islands"
-      ]
+      "sources": ["Encyclopædia Britannica — Marshall Islands"]
     }
   },
   {
@@ -5326,9 +4589,7 @@
       "rarity": "rare",
       "discovery": "L'un des plus grands lagons salés bordés de récifs au monde.",
       "fact": "Il se trouve dans la Province occidentale des Salomon.",
-      "sources": [
-        "Encyclopædia Britannica — Solomon Islands"
-      ]
+      "sources": ["Encyclopædia Britannica — Solomon Islands"]
     }
   },
   {
@@ -5343,9 +4604,7 @@
       "rarity": "rare",
       "discovery": "Île théâtre de la campagne décisive du Pacifique en 1942-1943.",
       "fact": "Honiara, la capitale, s'y trouve aujourd'hui.",
-      "sources": [
-        "Encyclopædia Britannica — Guadalcanal"
-      ]
+      "sources": ["Encyclopædia Britannica — Guadalcanal"]
     }
   }
 ]

@@ -29,11 +29,7 @@ import {
 } from '@/features/collection/progress';
 import { sortCards } from '@/features/collection/filters';
 import { useCountryJournal, useCountryMastery } from '@/features/expeditions/journal';
-import {
-  MASTERY_TIER_LABELS,
-  masteryNextThreshold,
-  masteryTier,
-} from '@/features/expeditions/mastery';
+import { MASTERY_TIER_LABELS, masteryNextThreshold, masteryTier } from '@/features/expeditions/mastery';
 import { useAtlasData } from '@/features/player/useAtlasData';
 import { errorMessage } from '@/lib/errors';
 
@@ -72,8 +68,7 @@ export default function CountryScreen() {
   const expeditionState = expedition ? player.expeditions.get(expedition.id) : undefined;
   const silhouette = SILHOUETTES.paths[country.iso_numeric];
   const displayName = discovered ? country.name : '???';
-  const masteryXp =
-    masteryQuery.data?.find((m) => m.country_code === country.iso_code)?.xp ?? 0;
+  const masteryXp = masteryQuery.data?.find((m) => m.country_code === country.iso_code)?.xp ?? 0;
   const masteryCompleted =
     masteryQuery.data?.find((m) => m.country_code === country.iso_code)?.expeditions_completed ?? 0;
   const mastery = masteryTier(masteryXp);
@@ -86,7 +81,9 @@ export default function CountryScreen() {
     <Screen
       back
       title={displayName}
-      subtitle={discovered ? `${CONTINENT_LABELS[country.continent]} · ${country.region}` : CONTINENT_LABELS[country.continent]}
+      subtitle={
+        discovered ? `${CONTINENT_LABELS[country.continent]} · ${country.region}` : CONTINENT_LABELS[country.continent]
+      }
     >
       <Surface tone={discovered ? 'explore' : 'panel'} style={styles.hero}>
         {silhouette ? (
@@ -149,8 +146,8 @@ export default function CountryScreen() {
             <Surface tone="panel">
               <Text variant="bodyStrong">???</Text>
               <Text variant="caption" color={colors.textMuted}>
-                Obtenez une carte de ce pays pour découvrir l’expédition associée. Les destinations se
-                tirent sur la carte du monde.
+                Obtenez une carte de ce pays pour découvrir l’expédition associée. Les destinations se tirent sur la
+                carte du monde.
               </Text>
             </Surface>
           ) : (
@@ -169,8 +166,8 @@ export default function CountryScreen() {
                 </Text>
               ) : (
                 <Text variant="caption" color={colors.textMuted}>
-                  Les destinations se tirent au sort sur la carte du monde (1 charge). Vous ne choisissez
-                  pas le pays à explorer.
+                  Les destinations se tirent au sort sur la carte du monde (1 charge). Vous ne choisissez pas le pays à
+                  explorer.
                 </Text>
               )}
               {canResume ? (

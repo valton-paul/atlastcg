@@ -225,45 +225,18 @@ function MiniCard({
           clipPath={`url(#${clipId})`}
         />
       ) : (
-        <Path
-          d="M8 30 L16 12 L24 30 Z M12 30 V36 H20 V30"
-          fill={border}
-          opacity={0.55}
-          clipPath={`url(#${clipId})`}
-        />
+        <Path d="M8 30 L16 12 L24 30 Z M12 30 V36 H20 V30" fill={border} opacity={0.55} clipPath={`url(#${clipId})`} />
       )}
-      <Rect
-        x={0}
-        y={0}
-        width={32}
-        height={48}
-        rx={3}
-        fill={`url(#${clipId}-scrim)`}
-        clipPath={`url(#${clipId})`}
-      />
+      <Rect x={0} y={0} width={32} height={48} rx={3} fill={`url(#${clipId}-scrim)`} clipPath={`url(#${clipId})`} />
       <Rect x={0} y={0} width={32} height={48} rx={3} fill="none" stroke={border} strokeWidth={1.25} />
       <Circle cx={6.5} cy={6.5} r={3.4} fill="rgba(7,13,26,0.82)" />
-      <SvgText
-        x={6.5}
-        y={7.7}
-        fontSize={3.1}
-        fill="#F2F5FA"
-        fontFamily={fonts.bodySemiBold}
-        textAnchor="middle"
-      >
+      <SvgText x={6.5} y={7.7} fontSize={3.1} fill="#F2F5FA" fontFamily={fonts.bodySemiBold} textAnchor="middle">
         {stamp}
       </SvgText>
       {/* Glyphe mythique (soleil) en coin */}
       <Circle cx={25.5} cy={6.5} r={3.2} fill="rgba(7,13,26,0.75)" stroke={border} strokeWidth={0.5} />
       <Circle cx={25.5} cy={6.5} r={1.35} fill={border} />
-      <SvgText
-        x={16}
-        y={43.5}
-        fontSize={3.4}
-        fill="#F2F5FA"
-        fontFamily={fonts.display}
-        textAnchor="middle"
-      >
+      <SvgText x={16} y={43.5} fontSize={3.4} fill="#F2F5FA" fontFamily={fonts.display} textAnchor="middle">
         {label}
       </SvgText>
     </G>
@@ -281,13 +254,7 @@ type Props = {
 };
 
 /** Paquet scellé façon sachet foil (bords crantés, bandes striées, éventail de cartes). */
-export function PackVisual({
-  slug,
-  width = 180,
-  cardsPerPack = 5,
-  glow = 0,
-  animated = true,
-}: Props) {
+export function PackVisual({ slug, width = 180, cardsPerPack = 5, glow = 0, animated = true }: Props) {
   const theme = packTheme(slug);
   const height = width * 1.55;
   const uid = useId().replace(/:/g, '');
@@ -486,7 +453,13 @@ export function PackVisual({
 
           {animate ? (
             <AnimatedG animatedProps={sweepProps} pointerEvents="none" clipPath={`url(#${id}-body-clip)`}>
-              <Rect x={0} y={SEAL_INNER_TOP} width={9} height={SEAL_INNER_BOT - SEAL_INNER_TOP} fill={`url(#${id}-sweep)`} />
+              <Rect
+                x={0}
+                y={SEAL_INNER_TOP}
+                width={9}
+                height={SEAL_INNER_BOT - SEAL_INNER_TOP}
+                fill={`url(#${id}-sweep)`}
+              />
             </AnimatedG>
           ) : null}
 
@@ -516,14 +489,7 @@ export function PackVisual({
               >
                 {theme.label}
               </SvgText>
-              <SvgText
-                x={50}
-                y={116}
-                fill="#A9B6CC"
-                fontSize={3.6}
-                fontFamily={fonts.body}
-                textAnchor="middle"
-              >
+              <SvgText x={50} y={116} fill="#A9B6CC" fontSize={3.6} fontFamily={fonts.body} textAnchor="middle">
                 {theme.tagline}
               </SvgText>
               {/* Pastille X CARTES */}

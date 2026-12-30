@@ -199,8 +199,7 @@ export function OpenPackFlow({
     setTrackedRevealIndex(revealIndex);
     setFragmentGain(null);
   }
-  const liveFragments =
-    revealingBaseFragments === null ? null : revealingBaseFragments + gainedFragments;
+  const liveFragments = revealingBaseFragments === null ? null : revealingBaseFragments + gainedFragments;
 
   const current = state.phase === 'revealing' ? ordered[state.index] : undefined;
   const currentRank = current ? rank(current.rarity) : 0;
@@ -505,9 +504,7 @@ export function OpenPackFlow({
             color={rarityStyles[current.rarity].color}
             peak={prestigeKind === 'mythic' ? 0.72 : 0.48}
             duration={prestigeKind === 'mythic' ? 900 : 680}
-            delay={
-              REVEAL_EFFECTS[current.rarity].suspend + REVEAL_EFFECTS[current.rarity].flip * 0.42
-            }
+            delay={REVEAL_EFFECTS[current.rarity].suspend + REVEAL_EFFECTS[current.rarity].flip * 0.42}
           />
           {prestigeKind === 'mythic' ? (
             <ScreenFlash
@@ -515,11 +512,7 @@ export function OpenPackFlow({
               color="#FFFFFF"
               peak={0.28}
               duration={420}
-              delay={
-                REVEAL_EFFECTS[current.rarity].suspend +
-                REVEAL_EFFECTS[current.rarity].flip * 0.42 +
-                120
-              }
+              delay={REVEAL_EFFECTS[current.rarity].suspend + REVEAL_EFFECTS[current.rarity].flip * 0.42 + 120}
             />
           ) : null}
         </>

@@ -116,11 +116,7 @@ export function useExchangeFragments() {
   const client = useQueryClient();
   return useMutation({
     mutationFn: (packSlug: string) =>
-      callRpc(
-        'exchange_fragments',
-        { p_idempotency_key: randomUUID(), p_pack_slug: packSlug },
-        exchangeSchema,
-      ),
+      callRpc('exchange_fragments', { p_idempotency_key: randomUUID(), p_pack_slug: packSlug }, exchangeSchema),
     onSettled: () => client.invalidateQueries({ queryKey: queryKeys.player }),
   });
 }

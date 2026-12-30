@@ -196,8 +196,7 @@ export default function WorldScreen() {
   const drawing = drawPhase === 'spinning' || drawPhase === 'winner';
   /** Tirage / expédition en cours : le pays reste verrouillé (et en rouge si destination tirée). */
   const countryLocked = drawing || drawPhase === 'reveal' || !!activeExpedition;
-  const effectiveSelected =
-    drawing ? null : countryLocked && activeCountryNumeric ? activeCountryNumeric : selected;
+  const effectiveSelected = drawing ? null : countryLocked && activeCountryNumeric ? activeCountryNumeric : selected;
   const selectedCountry = effectiveSelected
     ? catalog.countries.find((c) => c.iso_numeric === effectiveSelected)
     : undefined;
@@ -206,8 +205,7 @@ export default function WorldScreen() {
   const panelWidth = frame ? Math.min(SIDE_PANEL_WIDTH, frame.width * 0.42) : 0;
   const panelOpen = !!(selectedCountry && selectedTier) && drawPhase !== 'spinning';
   const drawBarVisible = drawPhase !== 'reveal';
-  const panelBottomPad =
-    drawBarVisible && !side ? DRAW_BAR_SPACE + spacing.md : spacing.md;
+  const panelBottomPad = drawBarVisible && !side ? DRAW_BAR_SPACE + spacing.md : spacing.md;
   const insetRight = panelOpen && side ? panelWidth + spacing.md * 2 : 0;
   const insetBottom = panelOpen && !side ? panelHeight + panelBottomPad : drawBarVisible ? DRAW_BAR_SPACE : 0;
   const chargeCount = charges.data?.charges ?? 0;

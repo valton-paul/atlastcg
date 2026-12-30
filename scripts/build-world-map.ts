@@ -133,9 +133,10 @@ const countries = features.map((f) => {
 });
 
 type CapitalCoord = { lat: number; lng: number };
-const capitalCoords = JSON.parse(
-  readFileSync(join(root, 'scripts', 'data', 'capital-coords.json'), 'utf8'),
-) as Record<string, CapitalCoord>;
+const capitalCoords = JSON.parse(readFileSync(join(root, 'scripts', 'data', 'capital-coords.json'), 'utf8')) as Record<
+  string,
+  CapitalCoord
+>;
 
 /**
  * Silhouettes calées sur le territoire principal (sans outre-mer éloigné) pour que

@@ -17,15 +17,7 @@ type Props = {
   iconOnly?: boolean;
 };
 
-export function Chip({
-  label,
-  selected = false,
-  onPress,
-  count,
-  countLabel,
-  rarity,
-  iconOnly = false,
-}: Props) {
+export function Chip({ label, selected = false, onPress, count, countLabel, rarity, iconOnly = false }: Props) {
   const accent = rarity ? rarityStyles[rarity].color : colors.turquoise;
   const compact = iconOnly && !!rarity;
   const quantity = countLabel ?? (count !== undefined ? String(count) : undefined);
@@ -45,11 +37,7 @@ export function Chip({
       ]}
     >
       {rarity ? (
-        <RarityGlyph
-          rarity={rarity}
-          size={compact ? 12 : 10}
-          color={selected ? colors.nightDeep : undefined}
-        />
+        <RarityGlyph rarity={rarity} size={compact ? 12 : 10} color={selected ? colors.nightDeep : undefined} />
       ) : null}
       {compact ? (
         quantity !== undefined ? (

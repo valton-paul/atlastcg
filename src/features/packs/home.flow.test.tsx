@@ -80,9 +80,7 @@ describe('accueil', () => {
     expect(screen.getByLabelText(/Ouvrir le paquet Classique, 2 en stock/)).toBeOnTheScreen();
     expect(screen.getByText('×2 en stock')).toBeOnTheScreen();
     expect(await screen.findByText('2 / 15')).toBeOnTheScreen();
-    expect(
-      await screen.findByLabelText(/^2 sur 15\. Prochain paquet dans 7:4[1-3]\.$/),
-    ).toBeOnTheScreen();
+    expect(await screen.findByLabelText(/^2 sur 15\. Prochain paquet dans 7:4[1-3]\.$/)).toBeOnTheScreen();
 
     await fireEvent.press(screen.getByTestId('home-open-pack'));
     // Ouverture en overlay sur l’accueil (pas de navigation vers /open).

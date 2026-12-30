@@ -117,7 +117,7 @@ function pointInRing(ring: Ring, x: number, y: number): boolean {
     const yi = ys[i]!;
     const xj = xs[j]!;
     const yj = ys[j]!;
-    if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) {
+    if (yi > y !== yj > y && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) {
       inside = !inside;
     }
   }

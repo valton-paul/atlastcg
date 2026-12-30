@@ -100,12 +100,7 @@ export default function CardScreen() {
             onPress={() => router.push(`/country/${country.iso_code}`)}
           />
         ) : null}
-        <CardFullscreenModal
-          visible={fullscreen}
-          card={cardData}
-          locked
-          onClose={() => setFullscreen(false)}
-        />
+        <CardFullscreenModal visible={fullscreen} card={cardData} locked onClose={() => setFullscreen(false)} />
       </Screen>
     );
   }

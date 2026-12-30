@@ -175,9 +175,7 @@ export default function HomeScreen() {
           <View>
             <ScrollView
               ref={(node) => {
-                carouselRef.current = node
-                  ? { scrollTo: (opts) => node.scrollTo(opts) }
-                  : null;
+                carouselRef.current = node ? { scrollTo: (opts) => node.scrollTo(opts) } : null;
               }}
               horizontal
               pagingEnabled
@@ -261,11 +259,7 @@ export default function HomeScreen() {
           testID="home-open-pack"
         />
 
-        <View
-          style={styles.counter}
-          accessible
-          accessibilityLabel={counterLabel(total, timed.data, nextPackIn)}
-        >
+        <View style={styles.counter} accessible accessibilityLabel={counterLabel(total, timed.data, nextPackIn)}>
           <Text variant="bodyStrong" align="center">
             {total} / {timed.data?.maxStored ?? 15}
           </Text>

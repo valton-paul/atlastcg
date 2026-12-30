@@ -176,7 +176,12 @@ export function AtlasCard({
         <View style={styles.rarityRow}>
           <RarityGlyph rarity={card.rarity} size={compact ? 8 : 10} />
           {!compact ? (
-            <Text variant="caption" color={locked ? colors.textFaint : rarity.color} style={styles.flex} numberOfLines={1}>
+            <Text
+              variant="caption"
+              color={locked ? colors.textFaint : rarity.color}
+              style={styles.flex}
+              numberOfLines={1}
+            >
               {rarity.label}
             </Text>
           ) : (
@@ -190,7 +195,11 @@ export function AtlasCard({
                   styles.dot,
                   {
                     backgroundColor:
-                      rarityStyles[key].rank <= rarity.rank ? (locked ? colors.borderStrong : rarity.color) : `${rarity.color}33`,
+                      rarityStyles[key].rank <= rarity.rank
+                        ? locked
+                          ? colors.borderStrong
+                          : rarity.color
+                        : `${rarity.color}33`,
                   },
                 ]}
               />
@@ -306,17 +315,19 @@ function Ember({ index, color }: { index: number; color: string }) {
   });
   return (
     <Animated.View
-      style={[
-        styles.ember,
-        { left: `${left}%`, bottom: 48, backgroundColor: color, shadowColor: color },
-        style,
-      ]}
+      style={[styles.ember, { left: `${left}%`, bottom: 48, backgroundColor: color, shadowColor: color }, style]}
     />
   );
 }
 
 function CategoryMark({ category, color }: { category: CardCategory; color: string }) {
-  const stroke = { stroke: color, strokeWidth: 1.6, fill: 'none' as const, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const };
+  const stroke = {
+    stroke: color,
+    strokeWidth: 1.6,
+    fill: 'none' as const,
+    strokeLinecap: 'round' as const,
+    strokeLinejoin: 'round' as const,
+  };
   return (
     <Svg width={14} height={14} viewBox="0 0 16 16" {...decorativeSvgProps}>
       {category === 'monument' ? <Path {...stroke} d="M2 14 8 2l6 12M5 14V8M11 14V8" /> : null}
@@ -328,9 +339,13 @@ function CategoryMark({ category, color }: { category: CardCategory; color: stri
           <Path {...stroke} d="M6 10h1.5M9.5 10H11" />
         </>
       ) : null}
-      {category === 'culture' ? <Path {...stroke} d="M8 2c4 3 6 3 6 2v5c0 4-3 6-6 7-3-1-6-3-6-7V4c1 1 4 1 6-2z" /> : null}
+      {category === 'culture' ? (
+        <Path {...stroke} d="M8 2c4 3 6 3 6 2v5c0 4-3 6-6 7-3-1-6-3-6-7V4c1 1 4 1 6-2z" />
+      ) : null}
       {category === 'country' ? <Circle {...stroke} cx={8} cy={8} r={6} /> : null}
-      {category === 'special' ? <Path {...stroke} d="M8 1.5 9.6 6h4.6L11 9.1l1.4 4.6L8 11.2 3.6 13.7 5 9.1 1.8 6h4.6z" /> : null}
+      {category === 'special' ? (
+        <Path {...stroke} d="M8 1.5 9.6 6h4.6L11 9.1l1.4 4.6L8 11.2 3.6 13.7 5 9.1 1.8 6h4.6z" />
+      ) : null}
     </Svg>
   );
 }

@@ -64,9 +64,7 @@ export function CardArtwork({ category, rarity, isoNumeric, illustrationPath, lo
             style={[StyleSheet.absoluteFill, { backgroundColor: `rgba(11, 20, 38, ${1 - saturate})` }]}
           />
         ) : null}
-        {category === 'capital' && !locked ? (
-          <CapitalMedallion isoNumeric={isoNumeric} rarity={rarity} />
-        ) : null}
+        {category === 'capital' && !locked ? <CapitalMedallion isoNumeric={isoNumeric} rarity={rarity} /> : null}
       </View>
     );
   }
@@ -249,10 +247,7 @@ function CapitalHybridArt({
           <G transform={`translate(${pin.x} ${pin.y})`}>
             <Circle r={10} fill={colors.nightDeep} opacity={0.5} />
             <Circle r={7} fill={colors.nightDeep} stroke={accent} strokeWidth={1.6} />
-            <Path
-              d="M0 -3.6l1.1 2.2 2.4.3-1.8 1.65.5 2.4L0 1.8l-2.2 1.15.5-2.4-1.8-1.65 2.4-.3z"
-              fill={accent}
-            />
+            <Path d="M0 -3.6l1.1 2.2 2.4.3-1.8 1.65.5 2.4L0 1.8l-2.2 1.15.5-2.4-1.8-1.65 2.4-.3z" fill={accent} />
           </G>
         ) : null}
 

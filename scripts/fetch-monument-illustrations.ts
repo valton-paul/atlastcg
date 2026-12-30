@@ -83,8 +83,7 @@ async function wikiJson(url: string, attempt = 1): Promise<unknown> {
 }
 
 async function primaryImageTitle(qid: string): Promise<string | null> {
-  const url =
-    `https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&property=P18&entity=${encodeURIComponent(qid)}`;
+  const url = `https://www.wikidata.org/w/api.php?action=wbgetclaims&format=json&property=P18&entity=${encodeURIComponent(qid)}`;
   const data = (await wikiJson(url)) as {
     claims?: { P18?: { mainsnak?: { datavalue?: { value?: string } } }[] };
   };
@@ -105,9 +104,7 @@ async function searchCommons(query: string): Promise<string[]> {
     `https://commons.wikimedia.org/w/api.php?action=query&list=search&format=json&srnamespace=6&srlimit=8` +
     `&srsearch=${encodeURIComponent(query)}`;
   const data = (await wikiJson(url)) as { query?: { search?: { title: string }[] } };
-  return (data.query?.search ?? [])
-    .map((s) => s.title)
-    .filter((t) => /\.(jpe?g|png|webp)$/i.test(t));
+  return (data.query?.search ?? []).map((s) => s.title).filter((t) => /\.(jpe?g|png|webp)$/i.test(t));
 }
 
 type CommonsInfo = {
@@ -310,10 +307,7 @@ async function collectSearchCandidates(card: HeritageCard): Promise<ResolvedFile
 async function main() {
   const mapping = loadMapping();
   const all = listHeritageCards();
-  const cards =
-    forceSlugs.size > 0
-      ? all.filter((c) => forceSlugs.has(c.slug))
-      : all.filter((c) => !c.illustration);
+  const cards = forceSlugs.size > 0 ? all.filter((c) => forceSlugs.has(c.slug)) : all.filter((c) => !c.illustration);
   const todo = cards.slice(0, Number.isFinite(limit) ? limit : cards.length);
 
   console.log(
@@ -366,8 +360,7 @@ async function main() {
       }
 
       if (!chosen) {
-        const reason =
-          licenseNotes.length > 0 ? `licence:${licenseNotes.join('|')}` : 'introuvable';
+        const reason = licenseNotes.length > 0 ? `licence:${licenseNotes.join('|')}` : 'introuvable';
         console.log(reason.startsWith('licence:') ? `licence refusée (${licenseNotes[0]})` : 'introuvable');
         skipped.push({ slug: card.slug, reason });
         await sleep(1500);
@@ -377,9 +370,7 @@ async function main() {
       // Ne pas écraser un mapping { file: … } forcé à la main.
       const existing = mapping[card.slug];
       const forcedFile =
-        typeof existing === 'object' && existing && typeof existing.file === 'string'
-          ? existing.file
-          : null;
+        typeof existing === 'object' && existing && typeof existing.file === 'string' ? existing.file : null;
       if (chosen.resolved.mappingUpdate && !forcedFile) {
         mapping[card.slug] = chosen.resolved.mappingUpdate;
       }

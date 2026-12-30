@@ -28,16 +28,7 @@ type Props = {
 };
 
 /** Détail d'un pays affiché par-dessus la carte, sans quitter la vue. */
-export function CountryPanel({
-  catalog,
-  owned,
-  country,
-  tier,
-  onClose,
-  locked = false,
-  style,
-  onHeight,
-}: Props) {
+export function CountryPanel({ catalog, owned, country, tier, onClose, locked = false, style, onHeight }: Props) {
   const router = useRouter();
   const progress = countryProgress(catalog, owned, country.iso_code);
   const discovered = progress.owned > 0;

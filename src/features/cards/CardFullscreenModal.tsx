@@ -42,10 +42,7 @@ export function CardFullscreenModal({ visible, card, locked = false, quantity, o
         />
         <View style={styles.column} pointerEvents="box-none">
           <View
-            style={[
-              styles.toolbar,
-              { paddingTop: Math.max(insets.top, spacing.md), paddingHorizontal: spacing.md },
-            ]}
+            style={[styles.toolbar, { paddingTop: Math.max(insets.top, spacing.md), paddingHorizontal: spacing.md }]}
             pointerEvents="box-none"
           >
             <Text variant="caption" color={colors.textMuted} style={styles.hint}>

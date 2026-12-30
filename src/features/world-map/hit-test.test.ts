@@ -1,10 +1,4 @@
-import {
-  countryAtSvgPoint,
-  framePointToSvg,
-  isTinyMapCountry,
-  pathBBoxArea,
-  pointInSvgPath,
-} from './hit-test';
+import { countryAtSvgPoint, framePointToSvg, isTinyMapCountry, pathBBoxArea, pointInSvgPath } from './hit-test';
 import mapData from './data/world-map.json';
 
 const MAP = mapData as {

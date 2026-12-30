@@ -11,10 +11,7 @@
       "rarity": "epic",
       "discovery": "Parc des Rocheuses canadiennes aux lacs turquoise et aux sommets enneigés.",
       "fact": "Créé en 1885, c'est le plus ancien parc national du Canada.",
-      "sources": [
-        "UNESCO — Parc des Rocheuses canadiennes",
-        "Parcs Canada — Banff"
-      ]
+      "sources": ["UNESCO — Parc des Rocheuses canadiennes", "Parcs Canada — Banff"]
     }
   },
   {
@@ -29,9 +26,7 @@
       "rarity": "rare",
       "discovery": "Vallée andine aux collines colorées, route caravanière depuis des millénaires.",
       "fact": "Elle est inscrite au patrimoine mondial de l'UNESCO depuis 2003.",
-      "sources": [
-        "UNESCO — Quebrada de Humahuaca"
-      ]
+      "sources": ["UNESCO — Quebrada de Humahuaca"]
     }
   },
   {
@@ -46,10 +41,7 @@
       "rarity": "epic",
       "discovery": "Massif de granite et lacs glaciaires au cœur de la Patagonie chilienne.",
       "fact": "Le parc national figure parmi les plus visités du Chili.",
-      "sources": [
-        "Encyclopædia Britannica — Torres del Paine",
-        "CONAF — Torres del Paine"
-      ]
+      "sources": ["Encyclopædia Britannica — Torres del Paine", "CONAF — Torres del Paine"]
     }
   },
   {
@@ -64,9 +56,7 @@
       "rarity": "uncommon",
       "discovery": "Arche naturelle de calcaire battue par les vagues de l'Atlantique.",
       "fact": "Elle se trouve sur la côte est d'Antigua, près de Willikies.",
-      "sources": [
-        "Encyclopædia Britannica — Antigua and Barbuda"
-      ]
+      "sources": ["Encyclopædia Britannica — Antigua and Barbuda"]
     }
   },
   {
@@ -81,10 +71,7 @@
       "rarity": "uncommon",
       "discovery": "Ancienne plantation sucrière dont les moulins à vent dominent encore la plaine.",
       "fact": "Fondée au XVIIe siècle, elle illustre l'économie de plantation des Antilles.",
-      "sources": [
-        "UNESCO Tentative — Betty's Hope",
-        "Encyclopædia Britannica — Antigua and Barbuda"
-      ]
+      "sources": ["UNESCO Tentative — Betty's Hope", "Encyclopædia Britannica — Antigua and Barbuda"]
     }
   },
   {
@@ -99,9 +86,7 @@
       "rarity": "rare",
       "discovery": "Chapelet d'îlots aux eaux turquoise au cœur de l'archipel bahaméen.",
       "fact": "Les Exumas abritent une aire marine protégée et des plages isolées.",
-      "sources": [
-        "Encyclopædia Britannica — The Bahamas"
-      ]
+      "sources": ["Encyclopædia Britannica — The Bahamas"]
     }
   },
   {
@@ -116,9 +101,7 @@
       "rarity": "uncommon",
       "discovery": "Fort britannique du XVIIIe siècle dominant le port de Nassau.",
       "fact": "Il a été nommé en l'honneur de la reine Charlotte, épouse de George III.",
-      "sources": [
-        "Encyclopædia Britannica — Nassau"
-      ]
+      "sources": ["Encyclopædia Britannica — Nassau"]
     }
   },
   {
@@ -133,9 +116,7 @@
       "rarity": "rare",
       "discovery": "Centre colonial et garnison militaire inscrits au patrimoine mondial.",
       "fact": "Le site « Historic Bridgetown and its Garrison » est classé UNESCO depuis 2011.",
-      "sources": [
-        "UNESCO — Historic Bridgetown and its Garrison"
-      ]
+      "sources": ["UNESCO — Historic Bridgetown and its Garrison"]
     }
   },
   {
@@ -150,9 +131,7 @@
       "rarity": "uncommon",
       "discovery": "Réseau de grottes calcaires aux stalactites et rivières souterraines.",
       "fact": "C'est l'une des attractions naturelles les plus visitées de l'île.",
-      "sources": [
-        "Encyclopædia Britannica — Barbados"
-      ]
+      "sources": ["Encyclopædia Britannica — Barbados"]
     }
   },
   {
@@ -167,9 +146,7 @@
       "rarity": "rare",
       "discovery": "Cité maya couronnée par la pyramide El Castillo, près de la rivière Mopan.",
       "fact": "Son nom maya est souvent traduit par « pierre de la femme » ou « dame de pierre ».",
-      "sources": [
-        "Encyclopædia Britannica — Xunantunich"
-      ]
+      "sources": ["Encyclopædia Britannica — Xunantunich"]
     }
   },
   {
@@ -184,9 +161,7 @@
       "rarity": "epic",
       "discovery": "Plus long récif corallien de l'hémisphère nord, inscrit au patrimoine mondial.",
       "fact": "Il fait partie du système récifal mésoaméricain.",
-      "sources": [
-        "UNESCO — Belize Barrier Reef Reserve System"
-      ]
+      "sources": ["UNESCO — Belize Barrier Reef Reserve System"]
     }
   },
   {
@@ -201,9 +176,7 @@
       "rarity": "rare",
       "discovery": "Forêt de nuages d'altitude réputée pour sa biodiversité et ses ponts suspendus.",
       "fact": "La réserve abrite notamment l'inséparable quetzal resplendissant.",
-      "sources": [
-        "Encyclopædia Britannica — Monteverde"
-      ]
+      "sources": ["Encyclopædia Britannica — Monteverde"]
     }
   },
   {
@@ -218,9 +191,7 @@
       "rarity": "epic",
       "discovery": "Île océanique isolée, sanctuaire de requins et de forêts tropicales.",
       "fact": "Elle est inscrite au patrimoine mondial de l'UNESCO depuis 1997.",
-      "sources": [
-        "UNESCO — Cocos Island National Park"
-      ]
+      "sources": ["UNESCO — Cocos Island National Park"]
     }
   },
   {
@@ -235,9 +206,7 @@
       "rarity": "rare",
       "discovery": "Ville coloniale aux places pavées et maisons colorées du centre de Cuba.",
       "fact": "Trinidad et la vallée des Ingenios sont inscrites à l'UNESCO depuis 1988.",
-      "sources": [
-        "UNESCO — Trinidad and the Valley de los Ingenios"
-      ]
+      "sources": ["UNESCO — Trinidad and the Valley de los Ingenios"]
     }
   },
   {
@@ -252,9 +221,7 @@
       "rarity": "rare",
       "discovery": "Parc national volcanique de forêts tropicales, lacs et fumerolles.",
       "fact": "Il est inscrit au patrimoine mondial de l'UNESCO depuis 1997.",
-      "sources": [
-        "UNESCO — Morne Trois Pitons National Park"
-      ]
+      "sources": ["UNESCO — Morne Trois Pitons National Park"]
     }
   },
   {
@@ -269,9 +236,7 @@
       "rarity": "uncommon",
       "discovery": "Territoire du peuple autochtone kalinago sur la côte est de l'île.",
       "fact": "C'est l'un des derniers espaces communautaires kalinago des Petites Antilles.",
-      "sources": [
-        "Encyclopædia Britannica — Dominica"
-      ]
+      "sources": ["Encyclopædia Britannica — Dominica"]
     }
   },
   {
@@ -286,9 +251,7 @@
       "rarity": "uncommon",
       "discovery": "Parc national d'altitude autour d'un lac de cratère au centre de Grenade.",
       "fact": "La forêt tropicale y abrite une faune variée, dont des singes mona introduits.",
-      "sources": [
-        "Encyclopædia Britannica — Grenada"
-      ]
+      "sources": ["Encyclopædia Britannica — Grenada"]
     }
   },
   {
@@ -303,9 +266,7 @@
       "rarity": "uncommon",
       "discovery": "Fort colonial dominant le port de Saint-Georges.",
       "fact": "Construit au début du XVIIIe siècle, il reste un symbole de la capitale.",
-      "sources": [
-        "Encyclopædia Britannica — Saint George's"
-      ]
+      "sources": ["Encyclopædia Britannica — Saint George's"]
     }
   },
   {
@@ -320,9 +281,7 @@
       "rarity": "epic",
       "discovery": "Lac de caldeira entouré de volcans dans les hautes terres mayas.",
       "fact": "Aldous Huxley le décrivait comme l'un des plus beaux lacs du monde.",
-      "sources": [
-        "Encyclopædia Britannica — Lake Atitlán"
-      ]
+      "sources": ["Encyclopædia Britannica — Lake Atitlán"]
     }
   },
   {
@@ -337,9 +296,7 @@
       "rarity": "rare",
       "discovery": "Palais royal du roi Henri Christophe au pied de la citadelle.",
       "fact": "Avec la citadelle et Ramiers, il forme un site UNESCO.",
-      "sources": [
-        "UNESCO — National History Park – Citadel, Sans Souci, Ramiers"
-      ]
+      "sources": ["UNESCO — National History Park – Citadel, Sans Souci, Ramiers"]
     }
   },
   {
@@ -354,10 +311,7 @@
       "rarity": "uncommon",
       "discovery": "Carnaval réputé pour ses masques en papier mâché et ses défilés colorés.",
       "fact": "Jacmel est aussi connue pour son architecture et son artisanat.",
-      "sources": [
-        "UNESCO — Jacmel",
-        "Encyclopædia Britannica — Haiti"
-      ]
+      "sources": ["UNESCO — Jacmel", "Encyclopædia Britannica — Haiti"]
     }
   },
   {
@@ -372,9 +326,7 @@
       "rarity": "rare",
       "discovery": "Vaste réserve de forêt tropicale sur la côte caraïbe du Honduras.",
       "fact": "Elle est inscrite au patrimoine mondial de l'UNESCO depuis 1982.",
-      "sources": [
-        "UNESCO — Río Plátano Biosphere Reserve"
-      ]
+      "sources": ["UNESCO — Río Plátano Biosphere Reserve"]
     }
   },
   {
@@ -389,9 +341,7 @@
       "rarity": "uncommon",
       "discovery": "Archipel caraïbe aux récifs coralliens, dont Roatán et Utila.",
       "fact": "Les îles appartiennent au système récifal mésoaméricain.",
-      "sources": [
-        "Encyclopædia Britannica — Bay Islands"
-      ]
+      "sources": ["Encyclopædia Britannica — Bay Islands"]
     }
   },
   {
@@ -406,9 +356,7 @@
       "rarity": "rare",
       "discovery": "Cascades de travertin que les visiteurs montent souvent en file.",
       "fact": "Elles se jettent près de la mer des Caraïbes, à Ocho Rios.",
-      "sources": [
-        "Encyclopædia Britannica — Jamaica"
-      ]
+      "sources": ["Encyclopædia Britannica — Jamaica"]
     }
   },
   {
@@ -423,9 +371,7 @@
       "rarity": "rare",
       "discovery": "Île formée de deux volcans au milieu du lac Nicaragua.",
       "fact": "Son nom nahuatl évoque « deux montagnes ».",
-      "sources": [
-        "Encyclopædia Britannica — Ometepe"
-      ]
+      "sources": ["Encyclopædia Britannica — Ometepe"]
     }
   },
   {
@@ -440,9 +386,7 @@
       "rarity": "uncommon",
       "discovery": "Ville coloniale colorée sur les rives du lac Nicaragua.",
       "fact": "Fondée au XVIe siècle, elle compte parmi les plus anciennes cités d'Amérique centrale.",
-      "sources": [
-        "Encyclopædia Britannica — Granada Nicaragua"
-      ]
+      "sources": ["Encyclopædia Britannica — Granada Nicaragua"]
     }
   },
   {
@@ -457,9 +401,7 @@
       "rarity": "rare",
       "discovery": "Ruines de la première ville de Panama, détruite en 1671.",
       "fact": "Avec le Casco Antiguo, le site est inscrit au patrimoine mondial de l'UNESCO.",
-      "sources": [
-        "UNESCO — Archaeological Site of Panamá Viejo and Historic District of Panamá"
-      ]
+      "sources": ["UNESCO — Archaeological Site of Panamá Viejo and Historic District of Panamá"]
     }
   },
   {
@@ -474,9 +416,7 @@
       "rarity": "epic",
       "discovery": "Archipel et réserve marine au large de la côte pacifique.",
       "fact": "Il est inscrit au patrimoine mondial de l'UNESCO depuis 2005.",
-      "sources": [
-        "UNESCO — Coiba National Park and its Special Zone of Marine Protection"
-      ]
+      "sources": ["UNESCO — Coiba National Park and its Special Zone of Marine Protection"]
     }
   },
   {
@@ -491,9 +431,7 @@
       "rarity": "rare",
       "discovery": "Premier siège colonial permanent en Amérique, aux rues pavées et fortifications.",
       "fact": "La ville coloniale est inscrite au patrimoine mondial depuis 1990.",
-      "sources": [
-        "UNESCO — Colonial City of Santo Domingo"
-      ]
+      "sources": ["UNESCO — Colonial City of Santo Domingo"]
     }
   },
   {
@@ -508,9 +446,7 @@
       "rarity": "uncommon",
       "discovery": "Lac salé en dépression, habitat de crocodiles américains et d'iguanes.",
       "fact": "C'est le plus grand lac des Caraïbes.",
-      "sources": [
-        "Encyclopædia Britannica — Lake Enriquillo"
-      ]
+      "sources": ["Encyclopædia Britannica — Lake Enriquillo"]
     }
   },
   {
@@ -525,9 +461,7 @@
       "rarity": "uncommon",
       "discovery": "Cône volcanique souvent couronné de nuages au centre de Niévès.",
       "fact": "Il culmine à environ 985 mètres.",
-      "sources": [
-        "Encyclopædia Britannica — Nevis"
-      ]
+      "sources": ["Encyclopædia Britannica — Nevis"]
     }
   },
   {
@@ -542,9 +476,7 @@
       "rarity": "uncommon",
       "discovery": "Capitale de Saint-Christophe-et-Niévès, fondée par les Français au XVIIe siècle.",
       "fact": "Son centre conserve un héritage colonial autour de The Circus et Independence Square.",
-      "sources": [
-        "Encyclopædia Britannica — Basseterre"
-      ]
+      "sources": ["Encyclopædia Britannica — Basseterre"]
     }
   },
   {
@@ -559,9 +491,7 @@
       "rarity": "rare",
       "discovery": "Îlots inhabités aux récifs protégés au cœur des Grenadines.",
       "fact": "Ils forment un parc marin prisé des plongeurs et des voiliers.",
-      "sources": [
-        "Encyclopædia Britannica — Saint Vincent and the Grenadines"
-      ]
+      "sources": ["Encyclopædia Britannica — Saint Vincent and the Grenadines"]
     }
   },
   {
@@ -576,9 +506,7 @@
       "rarity": "uncommon",
       "discovery": "Fort britannique dominant la capitale Kingstown.",
       "fact": "Il a été construit à la fin du XVIIIe siècle pour défendre le port.",
-      "sources": [
-        "Encyclopædia Britannica — Kingstown"
-      ]
+      "sources": ["Encyclopædia Britannica — Kingstown"]
     }
   },
   {
@@ -593,9 +521,7 @@
       "rarity": "uncommon",
       "discovery": "Ancienne île fortifiée reliée à la côte nord par une chaussée.",
       "fact": "Elle abrite les vestiges du fort Rodney et un panorama sur Rodney Bay.",
-      "sources": [
-        "Encyclopædia Britannica — Saint Lucia"
-      ]
+      "sources": ["Encyclopædia Britannica — Saint Lucia"]
     }
   },
   {
@@ -610,9 +536,7 @@
       "rarity": "uncommon",
       "discovery": "Caldeira volcanique abritant les sources soufrées de Sainte-Lucie.",
       "fact": "Le site géothermique est souvent appelé « volcan drivable ».",
-      "sources": [
-        "Encyclopædia Britannica — Saint Lucia"
-      ]
+      "sources": ["Encyclopædia Britannica — Saint Lucia"]
     }
   },
   {
@@ -627,9 +551,7 @@
       "rarity": "rare",
       "discovery": "Complexe archéologique maya aux pyramides de pierre et stèles.",
       "fact": "C'est l'un des sites préhispaniques majeurs du Salvador.",
-      "sources": [
-        "Encyclopædia Britannica — El Salvador"
-      ]
+      "sources": ["Encyclopædia Britannica — El Salvador"]
     }
   },
   {
@@ -644,9 +566,7 @@
       "rarity": "uncommon",
       "discovery": "Lac de cratère aux eaux turquoise dans l'ouest du Salvador.",
       "fact": "Il s'est formé dans la caldeira d'un volcan.",
-      "sources": [
-        "Encyclopædia Britannica — El Salvador"
-      ]
+      "sources": ["Encyclopædia Britannica — El Salvador"]
     }
   },
   {
@@ -661,9 +581,7 @@
       "rarity": "rare",
       "discovery": "Plus grand dépôt naturel d'asphalte du monde, près de La Brea.",
       "fact": "Son bitume a longtemps servi à paver des routes, jusqu'à Londres.",
-      "sources": [
-        "Encyclopædia Britannica — Pitch Lake"
-      ]
+      "sources": ["Encyclopædia Britannica — Pitch Lake"]
     }
   },
   {
@@ -678,9 +596,7 @@
       "rarity": "rare",
       "discovery": "Grand carnaval caribéen de calypso, de soca et de costumes.",
       "fact": "Il précède le carême et attire des défilés massifs à Port-d'Espagne.",
-      "sources": [
-        "Encyclopædia Britannica — Carnival"
-      ]
+      "sources": ["Encyclopædia Britannica — Carnival"]
     }
   },
   {
@@ -695,9 +611,7 @@
       "rarity": "epic",
       "discovery": "Capitale cérémonielle préinca aux monoliths et portes de pierre.",
       "fact": "Le site est inscrit au patrimoine mondial de l'UNESCO depuis 2000.",
-      "sources": [
-        "UNESCO — Tiwanaku: Spiritual and Political Centre of the Tiwanaku Culture"
-      ]
+      "sources": ["UNESCO — Tiwanaku: Spiritual and Political Centre of the Tiwanaku Culture"]
     }
   },
   {
@@ -712,9 +626,7 @@
       "rarity": "epic",
       "discovery": "Cité tayrona de terrasses de pierre enfouie dans la forêt tropicale.",
       "fact": "Elle est aussi appelée Teyuna et précède Machu Picchu de plusieurs siècles.",
-      "sources": [
-        "Encyclopædia Britannica — Colombia"
-      ]
+      "sources": ["Encyclopædia Britannica — Colombia"]
     }
   },
   {
@@ -729,9 +641,7 @@
       "rarity": "uncommon",
       "discovery": "Grand marché couvert au cœur de Georgetown, capitale du Guyana.",
       "fact": "Son horloge et ses halles sont un repère urbain depuis l'époque coloniale.",
-      "sources": [
-        "Encyclopædia Britannica — Georgetown Guyana"
-      ]
+      "sources": ["Encyclopædia Britannica — Georgetown Guyana"]
     }
   },
   {
@@ -746,9 +656,7 @@
       "rarity": "rare",
       "discovery": "Réserve de forêt tropicale dédiée à la conservation et à la recherche.",
       "fact": "Elle s'étend sur près d'un million d'acres au centre du pays.",
-      "sources": [
-        "Encyclopædia Britannica — Guyana"
-      ]
+      "sources": ["Encyclopædia Britannica — Guyana"]
     }
   },
   {
@@ -763,10 +671,7 @@
       "rarity": "epic",
       "discovery": "Plus grande zone humide tropicale du monde, partagée avec le Brésil et la Bolivie.",
       "fact": "Le Pantanal paraguayen accueille une faune abondante en saison des pluies.",
-      "sources": [
-        "UNESCO — Pantanal Conservation Area",
-        "Encyclopædia Britannica — Pantanal"
-      ]
+      "sources": ["UNESCO — Pantanal Conservation Area", "Encyclopædia Britannica — Pantanal"]
     }
   },
   {
@@ -781,9 +686,7 @@
       "rarity": "uncommon",
       "discovery": "Lac d'eau douce près d'Asunción, bordé de villes balnéaires.",
       "fact": "Il inspire chansons et folklore paraguayens depuis le XIXe siècle.",
-      "sources": [
-        "Encyclopædia Britannica — Paraguay"
-      ]
+      "sources": ["Encyclopædia Britannica — Paraguay"]
     }
   },
   {
@@ -798,9 +701,7 @@
       "rarity": "rare",
       "discovery": "Centre-ville colonial en bois inscrit au patrimoine mondial.",
       "fact": "Son architecture mêle influences néerlandaises et créoles.",
-      "sources": [
-        "UNESCO — Historic Inner City of Paramaribo"
-      ]
+      "sources": ["UNESCO — Historic Inner City of Paramaribo"]
     }
   },
   {
@@ -815,10 +716,7 @@
       "rarity": "uncommon",
       "discovery": "Héritage des communautés afro-descendantes échappées des plantations.",
       "fact": "Leurs langues, arts et villages de l'intérieur marquent l'identité du pays.",
-      "sources": [
-        "UNESCO — Maroon Heritage",
-        "Encyclopædia Britannica — Suriname"
-      ]
+      "sources": ["UNESCO — Maroon Heritage", "Encyclopædia Britannica — Suriname"]
     }
   },
   {
@@ -833,9 +731,7 @@
       "rarity": "rare",
       "discovery": "Tradition afro-uruguyenne de tambours et de défilés de carnaval.",
       "fact": "Elle est inscrite au patrimoine culturel immatériel de l'UNESCO depuis 2009.",
-      "sources": [
-        "UNESCO — Candombe and its socio-cultural space"
-      ]
+      "sources": ["UNESCO — Candombe and its socio-cultural space"]
     }
   },
   {
@@ -850,9 +746,7 @@
       "rarity": "uncommon",
       "discovery": "Péninsule balnéaire à la rencontre du Río de la Plata et de l'Atlantique.",
       "fact": "La Main (La Mano) y est devenue un symbole photographique.",
-      "sources": [
-        "Encyclopædia Britannica — Punta del Este"
-      ]
+      "sources": ["Encyclopædia Britannica — Punta del Este"]
     }
   },
   {
@@ -867,9 +761,7 @@
       "rarity": "epic",
       "discovery": "Tepuy aux parois verticales à la frontière du Venezuela, du Brésil et du Guyana.",
       "fact": "Il aurait inspiré Le Monde perdu d'Arthur Conan Doyle.",
-      "sources": [
-        "Encyclopædia Britannica — Mount Roraima"
-      ]
+      "sources": ["Encyclopædia Britannica — Mount Roraima"]
     }
   },
   {
@@ -884,9 +776,7 @@
       "rarity": "rare",
       "discovery": "Archipel corallien aux eaux turquoise au nord de Caracas.",
       "fact": "Il forme un parc national marin depuis 1972.",
-      "sources": [
-        "Encyclopædia Britannica — Los Roques"
-      ]
+      "sources": ["Encyclopædia Britannica — Los Roques"]
     }
   },
   {
@@ -901,9 +791,7 @@
       "rarity": "epic",
       "discovery": "Centre colonial des Andes inscrit parmi les premiers sites UNESCO.",
       "fact": "Il a été classé patrimoine mondial en 1978.",
-      "sources": [
-        "UNESCO — City of Quito"
-      ]
+      "sources": ["UNESCO — City of Quito"]
     }
   },
   {
@@ -918,9 +806,7 @@
       "rarity": "rare",
       "discovery": "Stratovolcan enneigé parmi les plus hauts du monde encore actif.",
       "fact": "Il culmine à environ 5 897 mètres.",
-      "sources": [
-        "Encyclopædia Britannica — Cotopaxi"
-      ]
+      "sources": ["Encyclopædia Britannica — Cotopaxi"]
     }
   },
   {
@@ -935,9 +821,7 @@
       "rarity": "uncommon",
       "discovery": "Dunes côtières protégées sur la côte sud de Viti Levu.",
       "fact": "Le parc national livre aussi des vestiges archéologiques.",
-      "sources": [
-        "Encyclopædia Britannica — Fiji"
-      ]
+      "sources": ["Encyclopædia Britannica — Fiji"]
     }
   },
   {
@@ -952,9 +836,7 @@
       "rarity": "uncommon",
       "discovery": "Danse narrative fidjienne mêlant chant, percussion et gestes codifiés.",
       "fact": "Elle raconte souvent des légendes, des guerres ou des rites de passage.",
-      "sources": [
-        "Encyclopædia Britannica — Fiji"
-      ]
+      "sources": ["Encyclopædia Britannica — Fiji"]
     }
   },
   {
@@ -969,9 +851,7 @@
       "rarity": "uncommon",
       "discovery": "Atoll capitale, théâtre d'une bataille décisive de la Seconde Guerre mondiale.",
       "fact": "South Tarawa concentre aujourd'hui une grande part de la population.",
-      "sources": [
-        "Encyclopædia Britannica — Tarawa"
-      ]
+      "sources": ["Encyclopædia Britannica — Tarawa"]
     }
   },
   {
@@ -986,9 +866,7 @@
       "rarity": "uncommon",
       "discovery": "Maison commune à toit de pandanus, cœur de la vie villageoise gilbertine.",
       "fact": "Les décisions communautaires s'y prennent encore souvent.",
-      "sources": [
-        "Encyclopædia Britannica — Kiribati"
-      ]
+      "sources": ["Encyclopædia Britannica — Kiribati"]
     }
   },
   {
@@ -1003,9 +881,7 @@
       "rarity": "rare",
       "discovery": "Lagon où reposent de nombreux épaves de la flotte japonaise de 1944.",
       "fact": "C'est l'un des sites de plongée sur épaves les plus célèbres au monde.",
-      "sources": [
-        "Encyclopædia Britannica — Chuuk"
-      ]
+      "sources": ["Encyclopædia Britannica — Chuuk"]
     }
   },
   {
@@ -1020,9 +896,7 @@
       "rarity": "rare",
       "discovery": "Disques de calcite géants utilisés comme monnaie traditionnelle à Yap.",
       "fact": "Certaines pierres mesurent plusieurs mètres de diamètre.",
-      "sources": [
-        "Encyclopædia Britannica — Yap"
-      ]
+      "sources": ["Encyclopædia Britannica — Yap"]
     }
   },
   {
@@ -1037,9 +911,7 @@
       "rarity": "uncommon",
       "discovery": "Large baie de la côte est, l'une des plages les plus ouvertes de Nauru.",
       "fact": "Elle contraste avec le plateau central longtemps exploité pour le phosphate.",
-      "sources": [
-        "Encyclopædia Britannica — Nauru"
-      ]
+      "sources": ["Encyclopædia Britannica — Nauru"]
     }
   },
   {
@@ -1054,9 +926,7 @@
       "rarity": "uncommon",
       "discovery": "Point culminant de l'île, ancien poste d'observation de la Seconde Guerre mondiale.",
       "fact": "Il culmine à environ 70 mètres.",
-      "sources": [
-        "Encyclopædia Britannica — Nauru"
-      ]
+      "sources": ["Encyclopædia Britannica — Nauru"]
     }
   },
   {
@@ -1071,9 +941,7 @@
       "rarity": "uncommon",
       "discovery": "Piscines naturelles creusées dans le calcaire de la côte nord-ouest.",
       "fact": "Par marée basse, elles forment des bassins limpides prisés des baigneurs.",
-      "sources": [
-        "Encyclopædia Britannica — Niue"
-      ]
+      "sources": ["Encyclopædia Britannica — Niue"]
     }
   },
   {
@@ -1088,9 +956,7 @@
       "rarity": "uncommon",
       "discovery": "Grotte marine aux piscines naturelles sur la côte ouest.",
       "fact": "Selon la tradition, elle est liée aux origines du peuplement de Niue.",
-      "sources": [
-        "Encyclopædia Britannica — Niue"
-      ]
+      "sources": ["Encyclopædia Britannica — Niue"]
     }
   },
   {
@@ -1105,9 +971,7 @@
       "rarity": "epic",
       "discovery": "Lac marin où évoluent des millions de méduses quasi inoffensives.",
       "fact": "Il se trouve sur l'île d'Eil Malk, dans les Rock Islands.",
-      "sources": [
-        "Encyclopædia Britannica — Palau"
-      ]
+      "sources": ["Encyclopædia Britannica — Palau"]
     }
   },
   {
@@ -1122,9 +986,7 @@
       "rarity": "uncommon",
       "discovery": "Plus grande île de Palaos, aux collines, mangroves et sites traditionnels.",
       "fact": "Elle concentre la plupart des États de la République de Palaos.",
-      "sources": [
-        "Encyclopædia Britannica — Palau"
-      ]
+      "sources": ["Encyclopædia Britannica — Palau"]
     }
   },
   {
@@ -1139,9 +1001,7 @@
       "rarity": "rare",
       "discovery": "Sentier de montagne théâtre de combats décisifs en 1942.",
       "fact": "Il relie la côte sud à Kokoda à travers la cordillère Owen Stanley.",
-      "sources": [
-        "Encyclopædia Britannica — Kokoda Track"
-      ]
+      "sources": ["Encyclopædia Britannica — Kokoda Track"]
     }
   },
   {
@@ -1156,9 +1016,7 @@
       "rarity": "rare",
       "discovery": "Tradition de masques, gambles et maisons des hommes le long du fleuve Sepik.",
       "fact": "Elle compte parmi les expressions artistiques les plus célèbres de Mélanésie.",
-      "sources": [
-        "Encyclopædia Britannica — Sepik River"
-      ]
+      "sources": ["Encyclopædia Britannica — Sepik River"]
     }
   },
   {
@@ -1173,9 +1031,7 @@
       "rarity": "uncommon",
       "discovery": "Tombe de l'écrivain écossais au sommet du mont Vaea, près d'Apia.",
       "fact": "Stevenson vécut ses dernières années à Vailima, à Samoa.",
-      "sources": [
-        "Encyclopædia Britannica — Robert Louis Stevenson"
-      ]
+      "sources": ["Encyclopædia Britannica — Robert Louis Stevenson"]
     }
   },
   {
@@ -1190,9 +1046,7 @@
       "rarity": "rare",
       "discovery": "Mode de vie samoan fondé sur la famille élargie, le respect et le service.",
       "fact": "Le matai, chef de famille, joue un rôle central dans la vie villageoise.",
-      "sources": [
-        "Encyclopædia Britannica — Samoa"
-      ]
+      "sources": ["Encyclopædia Britannica — Samoa"]
     }
   },
   {
@@ -1207,9 +1061,7 @@
       "rarity": "uncommon",
       "discovery": "Alignement de souffleurs marins où l'océan jaillit à travers le calcaire.",
       "fact": "Le site se trouve sur la côte sud de Tongatapu.",
-      "sources": [
-        "Encyclopædia Britannica — Tonga"
-      ]
+      "sources": ["Encyclopædia Britannica — Tonga"]
     }
   },
   {
@@ -1224,9 +1076,7 @@
       "rarity": "uncommon",
       "discovery": "Résidence royale en bois blanc face au front de mer de la capitale.",
       "fact": "Elle date de 1867 et reste un symbole de la monarchie tongienne.",
-      "sources": [
-        "Encyclopædia Britannica — Nuku'alofa"
-      ]
+      "sources": ["Encyclopædia Britannica — Nuku'alofa"]
     }
   },
   {
@@ -1241,9 +1091,7 @@
       "rarity": "uncommon",
       "discovery": "Atoll le plus septentrional de Tuvalu, aux îlots de cocotiers et récifs.",
       "fact": "Comme le reste de l'archipel, il est très vulnérable à la montée des eaux.",
-      "sources": [
-        "Encyclopædia Britannica — Tuvalu"
-      ]
+      "sources": ["Encyclopædia Britannica — Tuvalu"]
     }
   },
   {
@@ -1258,9 +1106,7 @@
       "rarity": "uncommon",
       "discovery": "Danse et chant traditionnels tuvaluans exécutés lors des fêtes communautaires.",
       "fact": "Les danseurs frappent souvent des boîtes en métal pour rythmer la musique.",
-      "sources": [
-        "Encyclopædia Britannica — Tuvalu"
-      ]
+      "sources": ["Encyclopædia Britannica — Tuvalu"]
     }
   },
   {
@@ -1275,9 +1121,7 @@
       "rarity": "epic",
       "discovery": "Volcan actif aux explosions stromboliennes presque permanentes.",
       "fact": "Il est accessible depuis l'île de Tanna et brille la nuit.",
-      "sources": [
-        "Encyclopædia Britannica — Yasur"
-      ]
+      "sources": ["Encyclopædia Britannica — Yasur"]
     }
   },
   {
@@ -1292,9 +1136,7 @@
       "rarity": "uncommon",
       "discovery": "Point culminant de Rarotonga, île principale des îles Cook.",
       "fact": "Il culmine à environ 652 mètres au centre montagneux de l'île.",
-      "sources": [
-        "Encyclopædia Britannica — Cook Islands"
-      ]
+      "sources": ["Encyclopædia Britannica — Cook Islands"]
     }
   },
   {
@@ -1309,9 +1151,7 @@
       "rarity": "uncommon",
       "discovery": "Lagon peu profond bordé d'îlots de sable sur la côte sud-est de Rarotonga.",
       "fact": "C'est l'un des sites de baignade et de voile les plus fréquentés de l'île.",
-      "sources": [
-        "Encyclopædia Britannica — Cook Islands"
-      ]
+      "sources": ["Encyclopædia Britannica — Cook Islands"]
     }
   },
   {
@@ -1326,9 +1166,7 @@
       "rarity": "uncommon",
       "discovery": "Atoll-capitale formant une longue bande de terre autour d'un lagon.",
       "fact": "Il concentre l'administration et une grande part de la population.",
-      "sources": [
-        "Encyclopædia Britannica — Majuro"
-      ]
+      "sources": ["Encyclopædia Britannica — Majuro"]
     }
   },
   {
@@ -1343,9 +1181,7 @@
       "rarity": "rare",
       "discovery": "Cartes de navigation en bâtonnets représentant houles et atolls.",
       "fact": "Les navigateurs marshallais s'en servaient pour enseigner les routes océaniques.",
-      "sources": [
-        "Encyclopædia Britannica — Marshall Islands"
-      ]
+      "sources": ["Encyclopædia Britannica — Marshall Islands"]
     }
   },
   {
@@ -1360,9 +1196,7 @@
       "rarity": "rare",
       "discovery": "L'un des plus grands lagons salés bordés de récifs au monde.",
       "fact": "Il se trouve dans la Province occidentale des Salomon.",
-      "sources": [
-        "Encyclopædia Britannica — Solomon Islands"
-      ]
+      "sources": ["Encyclopædia Britannica — Solomon Islands"]
     }
   },
   {
@@ -1377,9 +1211,7 @@
       "rarity": "rare",
       "discovery": "Île théâtre de la campagne décisive du Pacifique en 1942-1943.",
       "fact": "Honiara, la capitale, s'y trouve aujourd'hui.",
-      "sources": [
-        "Encyclopædia Britannica — Guadalcanal"
-      ]
+      "sources": ["Encyclopædia Britannica — Guadalcanal"]
     }
   }
 ]

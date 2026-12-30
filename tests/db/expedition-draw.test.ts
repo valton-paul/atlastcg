@@ -43,7 +43,7 @@ describe('tirage d’expédition', () => {
 
     await rpc(db, user, 'reveal_expedition_draw', { p_draw_id: draw.draw_id });
     expect(
-      await scalar<string>(db, "select status::text from public.expedition_draws where id = $1", [draw.draw_id]),
+      await scalar<string>(db, 'select status::text from public.expedition_draws where id = $1', [draw.draw_id]),
     ).toBe('revealed');
 
     // Expédition déjà en cours : pas de nouveau tirage.
@@ -72,9 +72,10 @@ describe('tirage d’expédition', () => {
       countries.rows.map((r) => r.card_slug),
     );
 
-    await db.admin.query(`update public.player_wallets set expedition_charges = 0, expedition_charge_anchor = now() where user_id = $1`, [
-      user,
-    ]);
+    await db.admin.query(
+      `update public.player_wallets set expedition_charges = 0, expedition_charge_anchor = now() where user_id = $1`,
+      [user],
+    );
 
     await expect(rpc(db, user, 'draw_expedition')).rejects.toThrow('EXPEDITION_NO_CHARGE');
 

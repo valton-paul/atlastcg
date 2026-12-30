@@ -140,8 +140,7 @@ export default function CollectionScreen() {
   const sideInset = spacing.lg;
   const availableWidth = width - sideInset * 2;
   const rawCardWidth = Math.floor((availableWidth - columnGap * (columns - 1)) / columns);
-  const cardWidth =
-    columns === COLUMNS_DESKTOP ? Math.min(DESKTOP_MAX_CARD_WIDTH, rawCardWidth) : rawCardWidth;
+  const cardWidth = columns === COLUMNS_DESKTOP ? Math.min(DESKTOP_MAX_CARD_WIDTH, rawCardWidth) : rawCardWidth;
   const gridWidth = cardWidth * columns + columnGap * (columns - 1);
   const listPadH = Math.max(sideInset, Math.floor((width - gridWidth) / 2));
   const listBottomPad = MIN_TOUCH + spacing.xxxl + Math.max(insets.bottom, spacing.sm);

@@ -244,9 +244,7 @@ describe('ouverture des paquets', () => {
     expect(sawNew).toBe(true);
     expect(sawDup).toBe(true);
     expect(totalXp).toBeGreaterThan(0);
-    expect(
-      await scalar<number>(db, 'select exploration_xp from public.profiles where id = $1', [user]),
-    ).toBe(totalXp);
+    expect(await scalar<number>(db, 'select exploration_xp from public.profiles where id = $1', [user])).toBe(totalXp);
   });
 
   it('interdit toute écriture directe sur l’inventaire, les paquets et le solde', async () => {
@@ -434,7 +432,13 @@ describe('paquets régénérés (1 toutes les 10 min, réserve de 15)', () => {
 
   it('démarre le minuteur dès qu’il y a de la place (lot de départ déjà au-dessus du plafond)', async () => {
     const user = await createUser(db);
-    expect(await sync(user)).toMatchObject({ available: 16, max_stored: 15, interval_seconds: 600, granted: 0, next_at: null });
+    expect(await sync(user)).toMatchObject({
+      available: 16,
+      max_stored: 15,
+      interval_seconds: 600,
+      granted: 0,
+      next_at: null,
+    });
     await freeTimerSlots(user, 2);
     const state = await sync(user);
     expect(state).toMatchObject({ available: 2, max_stored: 15, granted: 0 });

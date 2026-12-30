@@ -55,10 +55,7 @@ export function AppShell({ children }: Props) {
   }
 
   return (
-    <View
-      style={[styles.outer, Platform.OS === 'web' ? styles.outerWeb : null]}
-      accessibilityElementsHidden={false}
-    >
+    <View style={[styles.outer, Platform.OS === 'web' ? styles.outerWeb : null]} accessibilityElementsHidden={false}>
       {/* Couloirs latéraux : zone libre pour pubs / branding plus tard. */}
       <View style={styles.rail} accessibilityElementsHidden />
       <View style={styles.frame}>{children}</View>

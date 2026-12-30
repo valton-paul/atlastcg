@@ -11,10 +11,7 @@
       "rarity": "epic",
       "discovery": "Vaste complexe cultuel de Thèbes antique, sur la rive orientale du Nil.",
       "fact": "Ses salles hypostyles et ses obélisques en font l’un des plus grands ensembles religieux de l’Égypte pharaonique.",
-      "sources": [
-        "UNESCO — Ancient Thebes with its Necropolis",
-        "Britannica — Karnak"
-      ]
+      "sources": ["UNESCO — Ancient Thebes with its Necropolis", "Britannica — Karnak"]
     }
   },
   {
@@ -29,9 +26,7 @@
       "rarity": "rare",
       "discovery": "Village fortifié en pisé au pied du Haut Atlas, étape historique des caravanes sahariennes.",
       "fact": "Inscrit au patrimoine mondial, il a servi de décor à de nombreux films pour ses kasbahs de terre.",
-      "sources": [
-        "UNESCO — Ksar of Ait-Ben-Haddou"
-      ]
+      "sources": ["UNESCO — Ksar of Ait-Ben-Haddou"]
     }
   },
   {
@@ -46,9 +41,7 @@
       "rarity": "rare",
       "discovery": "Ancienne capitale coloniale située sur une île du fleuve Sénégal, au nord du pays.",
       "fact": "Son plan urbain colonial et ses façades colorées sont inscrits au patrimoine mondial depuis 2000.",
-      "sources": [
-        "UNESCO — Island of Saint-Louis"
-      ]
+      "sources": ["UNESCO — Island of Saint-Louis"]
     }
   },
   {
@@ -63,10 +56,7 @@
       "rarity": "epic",
       "discovery": "Ancienne capitale du royaume d’Aksoum, haut lieu du christianisme éthiopien.",
       "fact": "Ses stèles monolithiques et ses tombes royales témoignent d’une puissance africaine antique liée au commerce de la mer Rouge.",
-      "sources": [
-        "UNESCO — Aksum",
-        "Britannica — Aksum"
-      ]
+      "sources": ["UNESCO — Aksum", "Britannica — Aksum"]
     }
   },
   {
@@ -81,10 +71,7 @@
       "rarity": "legendary",
       "discovery": "Ensemble de sites fossilifères autour de Sterkfontein, au nord-ouest de Johannesburg.",
       "fact": "On y a découvert des restes d’australopithèques, dont le célèbre « Little Foot », clés de l’évolution humaine.",
-      "sources": [
-        "UNESCO — Fossil Hominid Sites of South Africa",
-        "Britannica — Cradle of Humankind"
-      ]
+      "sources": ["UNESCO — Fossil Hominid Sites of South Africa", "Britannica — Cradle of Humankind"]
     }
   },
   {
@@ -99,9 +86,7 @@
       "rarity": "rare",
       "discovery": "Cité romaine fondée sous Trajan dans les Aurès, au nord-est de l’Algérie.",
       "fact": "Son plan en damier, son arc de triomphe et son théâtre illustrent l’urbanisme romain en Afrique du Nord.",
-      "sources": [
-        "UNESCO — Timgad"
-      ]
+      "sources": ["UNESCO — Timgad"]
     }
   },
   {
@@ -116,9 +101,7 @@
       "rarity": "uncommon",
       "discovery": "Falaises d’argile rouge érodées offrant un panorama lunaire au sud de Luanda.",
       "fact": "Le vent et la pluie y ont sculpté des formations rappelant un paysage de cratères.",
-      "sources": [
-        "Britannica — Angola"
-      ]
+      "sources": ["Britannica — Angola"]
     }
   },
   {
@@ -133,9 +116,7 @@
       "rarity": "common",
       "discovery": "Citadelle portugaise du XVIe siècle dominant la baie de Luanda.",
       "fact": "Elle abrite aujourd’hui le Musée des Forces Armées et rappelle le rôle de Luanda dans la traite atlantique.",
-      "sources": [
-        "Britannica — Luanda"
-      ]
+      "sources": ["Britannica — Luanda"]
     }
   },
   {
@@ -150,9 +131,7 @@
       "rarity": "epic",
       "discovery": "Massif de quartzite du désert du Kalahari, lieu sacré des peuples San.",
       "fact": "Plus de 4 500 peintures rupestres y ont été recensées ; le site est inscrit au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Tsodilo"
-      ]
+      "sources": ["UNESCO — Tsodilo"]
     }
   },
   {
@@ -167,9 +146,7 @@
       "rarity": "rare",
       "discovery": "Parc frontalier du fleuve Chobe, célèbre pour ses densités d’éléphants.",
       "fact": "En saison sèche, des centaines d’éléphants se rassemblent le long du fleuve pour s’abreuver.",
-      "sources": [
-        "Britannica — Chobe National Park"
-      ]
+      "sources": ["Britannica — Chobe National Park"]
     }
   },
   {
@@ -184,9 +161,7 @@
       "rarity": "rare",
       "discovery": "Ensemble de bas-fourneaux et de vestiges sidérurgiques répartis dans plusieurs provinces.",
       "fact": "Ils documentent une tradition du fer vieille de plus de 2 500 ans, inscrite au patrimoine mondial en 2019.",
-      "sources": [
-        "UNESCO — Ancient Ferrous Metallurgy Sites of Burkina Faso"
-      ]
+      "sources": ["UNESCO — Ancient Ferrous Metallurgy Sites of Burkina Faso"]
     }
   },
   {
@@ -201,9 +176,7 @@
       "rarity": "uncommon",
       "discovery": "Mosquée soudanaise en banco du début du XXe siècle, au cœur de Sya.",
       "fact": "Ses tours et ses poutres saillantes illustrent l’architecture de terre ouest-africaine.",
-      "sources": [
-        "Britannica — Bobo Dioulasso"
-      ]
+      "sources": ["Britannica — Bobo Dioulasso"]
     }
   },
   {
@@ -218,9 +191,7 @@
       "rarity": "rare",
       "discovery": "Ensemble rituel de percussions royales, patrimoine culturel immatériel de l’UNESCO.",
       "fact": "Les batteurs du karyenda accompagnent jadis les cérémonies de la cour et aujourd’hui les grandes fêtes nationales.",
-      "sources": [
-        "UNESCO — Le rituel du tambour royal du Burundi"
-      ]
+      "sources": ["UNESCO — Le rituel du tambour royal du Burundi"]
     }
   },
   {
@@ -235,9 +206,7 @@
       "rarity": "common",
       "discovery": "Forêt de montagne couvrant une partie de la crête Congo-Nil.",
       "fact": "C’est l’un des derniers grands massifs forestiers du Burundi, refuge de chimpanzés et d’oiseaux endémiques.",
-      "sources": [
-        "Britannica — Burundi"
-      ]
+      "sources": ["Britannica — Burundi"]
     }
   },
   {
@@ -252,10 +221,7 @@
       "rarity": "rare",
       "discovery": "Monument au bord de l’Atlantique, sur la Route de l’Esclave à Ouidah.",
       "fact": "Elle symbolise le départ forcé de captifs vers les Amériques depuis l’ancien royaume du Dahomey.",
-      "sources": [
-        "UNESCO — Slave Route Project",
-        "Britannica — Ouidah"
-      ]
+      "sources": ["UNESCO — Slave Route Project", "Britannica — Ouidah"]
     }
   },
   {
@@ -270,9 +236,7 @@
       "rarity": "uncommon",
       "discovery": "Cité lacustre de maisons sur pilotis, au nord de Cotonou.",
       "fact": "Fondée par des réfugiés toffin fuyant les razzias, elle est parfois appelée « Venise de l’Afrique ».",
-      "sources": [
-        "Britannica — Ganvié"
-      ]
+      "sources": ["Britannica — Ganvié"]
     }
   },
   {
@@ -287,9 +251,7 @@
       "rarity": "uncommon",
       "discovery": "Palais traditionnel bamiléké et case patrimoniale au cœur des Hauts-Plateaux.",
       "fact": "Ses toits coniques et ses sculptures sur bois incarnent l’autorité des chefferies de l’Ouest camerounais.",
-      "sources": [
-        "Britannica — Bamileke"
-      ]
+      "sources": ["Britannica — Bamileke"]
     }
   },
   {
@@ -304,9 +266,7 @@
       "rarity": "common",
       "discovery": "Réserve de savane sahélienne près du lac Tchad, l’une des plus anciennes d’Afrique centrale.",
       "fact": "Éléphants, girafes et lions y fréquentent les mares en saison sèche.",
-      "sources": [
-        "Britannica — Waza National Park"
-      ]
+      "sources": ["Britannica — Waza National Park"]
     }
   },
   {
@@ -321,10 +281,7 @@
       "rarity": "rare",
       "discovery": "Stratovolcan actif culminant à près de 2 800 m, point culminant du Cap-Vert.",
       "fact": "Une éruption en 2014–2015 a détruit des villages dans la caldeira de Chã das Caldeiras.",
-      "sources": [
-        "Britannica — Fogo",
-        "Smithsonian GVP — Fogo"
-      ]
+      "sources": ["Britannica — Fogo", "Smithsonian GVP — Fogo"]
     }
   },
   {
@@ -339,9 +296,7 @@
       "rarity": "common",
       "discovery": "Vieille ville de la capitale, autour de la mosquée du Vendredi et du port.",
       "fact": "Ses ruelles et ses maisons de pierre volcanique témoignent d’un héritage swahili et arabo-islamique.",
-      "sources": [
-        "Britannica — Moroni"
-      ]
+      "sources": ["Britannica — Moroni"]
     }
   },
   {
@@ -356,9 +311,7 @@
       "rarity": "uncommon",
       "discovery": "Cratère lacustre aux eaux alcalines, près de Mitsamiouli.",
       "fact": "Sa couleur change selon les saisons et les colonies de micro-algues.",
-      "sources": [
-        "Britannica — Comoros"
-      ]
+      "sources": ["Britannica — Comoros"]
     }
   },
   {
@@ -373,9 +326,7 @@
       "rarity": "rare",
       "discovery": "Première capitale coloniale de Côte d’Ivoire, au bord de la lagune et de l’Atlantique.",
       "fact": "Son quartier France, ses bâtiments administratifs et ses maisons de commerce sont inscrits au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Historic Town of Grand-Bassam"
-      ]
+      "sources": ["UNESCO — Historic Town of Grand-Bassam"]
     }
   },
   {
@@ -390,9 +341,7 @@
       "rarity": "rare",
       "discovery": "L’une des dernières forêts primaires d’Afrique de l’Ouest, refuge de chimpanzés et d’éléphants de forêt.",
       "fact": "Inscrit au patrimoine mondial, il conserve une biodiversité exceptionnelle menacée par le braconnage et la déforestation.",
-      "sources": [
-        "UNESCO — Taï National Park"
-      ]
+      "sources": ["UNESCO — Taï National Park"]
     }
   },
   {
@@ -407,9 +356,7 @@
       "rarity": "rare",
       "discovery": "Lac salé à la frontière éthiopienne, bordé de cheminées de carbonate de calcium.",
       "fact": "Ses paysages lunaires et ses flamants roses en font un site emblématique du rift afar.",
-      "sources": [
-        "Britannica — Lake Abbe"
-      ]
+      "sources": ["Britannica — Lake Abbe"]
     }
   },
   {
@@ -424,9 +371,7 @@
       "rarity": "common",
       "discovery": "Dernier grand massif forestier de Djibouti, sur les pentes des monts Goda.",
       "fact": "On y trouve encore le genévrier d’Afrique et une avifaune rare dans la Corne de l’Afrique.",
-      "sources": [
-        "Britannica — Djibouti"
-      ]
+      "sources": ["Britannica — Djibouti"]
     }
   },
   {
@@ -441,9 +386,7 @@
       "rarity": "uncommon",
       "discovery": "Immense dôme de granit près de Mbabane, l’un des plus grands monolithes du monde.",
       "fact": "Ses pentes lisses attirent randonneurs et grimpeurs surplombant la vallée du Mbuluzi.",
-      "sources": [
-        "Britannica — Eswatini"
-      ]
+      "sources": ["Britannica — Eswatini"]
     }
   },
   {
@@ -458,9 +401,7 @@
       "rarity": "common",
       "discovery": "Plus grande aire protégée d’Eswatini, vallées et plateaux du Highveld.",
       "fact": "Ses cascades et sa flore de montagne abritent antilopes et oiseaux endémiques.",
-      "sources": [
-        "Britannica — Malolotja"
-      ]
+      "sources": ["Britannica — Malolotja"]
     }
   },
   {
@@ -475,9 +416,7 @@
       "rarity": "rare",
       "discovery": "Parc de forêt dense centré sur le fleuve Ivindo et les chutes de Kongou.",
       "fact": "Inscrit au patrimoine mondial en 2021 pour ses écosystèmes intacts et ses clairières à éléphants.",
-      "sources": [
-        "UNESCO — Ivindo National Park"
-      ]
+      "sources": ["UNESCO — Ivindo National Park"]
     }
   },
   {
@@ -492,9 +431,7 @@
       "rarity": "uncommon",
       "discovery": "Parc côtier où savane, lagune et océan se rencontrent.",
       "fact": "On y observe parfois des éléphants et des buffles marchant sur la plage.",
-      "sources": [
-        "Britannica — Loango National Park"
-      ]
+      "sources": ["Britannica — Loango National Park"]
     }
   },
   {
@@ -509,9 +446,7 @@
       "rarity": "epic",
       "discovery": "Alignements mégalithiques partagés avec le Sénégal, datés du IIIe siècle av. J.-C. au XVIe siècle.",
       "fact": "Les cercles de Wassu et Kerbatch sont inscrits au patrimoine mondial pour leur densité exceptionnelle.",
-      "sources": [
-        "UNESCO — Stone Circles of Senegambia"
-      ]
+      "sources": ["UNESCO — Stone Circles of Senegambia"]
     }
   },
   {
@@ -526,9 +461,7 @@
       "rarity": "common",
       "discovery": "Village et musée associés à l’île Kunta Kinteh, sur la rive nord de la Gambie.",
       "fact": "Le site fait partie du bien UNESCO « Île Kunta Kinteh et sites associés », mémoire de la traite.",
-      "sources": [
-        "UNESCO — Kunta Kinteh Island and Related Sites"
-      ]
+      "sources": ["UNESCO — Kunta Kinteh Island and Related Sites"]
     }
   },
   {
@@ -543,10 +476,7 @@
       "rarity": "epic",
       "discovery": "Plus ancienne forteresse européenne d’Afrique subsaharienne, fondée par les Portugais en 1482.",
       "fact": "Devenue comptoir de la traite, elle fait partie des Forts et châteaux du Ghana inscrits à l’UNESCO.",
-      "sources": [
-        "UNESCO — Forts and Castles of Ghana",
-        "Britannica — Elmina Castle"
-      ]
+      "sources": ["UNESCO — Forts and Castles of Ghana", "Britannica — Elmina Castle"]
     }
   },
   {
@@ -561,9 +491,7 @@
       "rarity": "rare",
       "discovery": "Massif de plateaux et de falaises, « château d’eau » de l’Afrique de l’Ouest.",
       "fact": "Les sources du Sénégal, de la Gambie et du Niger y prennent naissance.",
-      "sources": [
-        "Britannica — Fouta Djallon"
-      ]
+      "sources": ["Britannica — Fouta Djallon"]
     }
   },
   {
@@ -578,9 +506,7 @@
       "rarity": "common",
       "discovery": "Vaste mosquée inaugurée en 1982, l’une des plus grandes d’Afrique de l’Ouest.",
       "fact": "Financée avec l’aide de l’Arabie saoudite, elle peut accueillir des dizaines de milliers de fidèles.",
-      "sources": [
-        "Britannica — Conakry"
-      ]
+      "sources": ["Britannica — Conakry"]
     }
   },
   {
@@ -595,9 +521,7 @@
       "rarity": "uncommon",
       "discovery": "Plus grand parc de Guinée équatoriale, forêt atlantique d’Afrique centrale.",
       "fact": "Il protège gorilles, chimpanzés et éléphants de forêt sur les monts de Niefang.",
-      "sources": [
-        "Britannica — Monte Alén National Park"
-      ]
+      "sources": ["Britannica — Monte Alén National Park"]
     }
   },
   {
@@ -612,9 +536,7 @@
       "rarity": "common",
       "discovery": "Cathédrale néogothique édifiée au début du XXe siècle sur l’île de Bioko.",
       "fact": "Ses flèches blanches marquent le centre historique de la capitale.",
-      "sources": [
-        "Britannica — Malabo"
-      ]
+      "sources": ["Britannica — Malabo"]
     }
   },
   {
@@ -629,9 +551,7 @@
       "rarity": "uncommon",
       "discovery": "Comptoir portugais du XVIe siècle sur le fleuve Cacheu, lié à la traite atlantique.",
       "fact": "Le fort abrite un musée sur l’histoire de la traite et la résistance locale.",
-      "sources": [
-        "Britannica — Cacheu"
-      ]
+      "sources": ["Britannica — Cacheu"]
     }
   },
   {
@@ -646,9 +566,7 @@
       "rarity": "common",
       "discovery": "Fête populaire annuelle mêlant masques, danses et défilés de quartiers.",
       "fact": "Les groupes de jeunes rivalisent de créativité en costumes colorés dans les rues de la capitale.",
-      "sources": [
-        "Britannica — Guinea-Bissau"
-      ]
+      "sources": ["Britannica — Guinea-Bissau"]
     }
   },
   {
@@ -663,9 +581,7 @@
       "rarity": "epic",
       "discovery": "Plus ancienne cité swahilie encore habitée, sur une île de la côte indienne.",
       "fact": "Ses ruelles sans voitures, ses maisons de corail et sa culture musulmane sont inscrits au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Lamu Old Town"
-      ]
+      "sources": ["UNESCO — Lamu Old Town"]
     }
   },
   {
@@ -680,9 +596,7 @@
       "rarity": "rare",
       "discovery": "Montagne-plateau fortifiée, berceau du royaume basotho sous Moshoeshoe Ier.",
       "fact": "Jamais prise militairement, elle reste un lieu de mémoire nationale du Lesotho.",
-      "sources": [
-        "Britannica — Thaba Bosiu"
-      ]
+      "sources": ["Britannica — Thaba Bosiu"]
     }
   },
   {
@@ -697,9 +611,7 @@
       "rarity": "uncommon",
       "discovery": "Cascade d’environ 192 m, l’une des plus hautes d’Afrique australe à chute unique.",
       "fact": "Elle alimente un canyon spectaculaire dans les montagnes du Maloti.",
-      "sources": [
-        "Britannica — Lesotho"
-      ]
+      "sources": ["Britannica — Lesotho"]
     }
   },
   {
@@ -714,10 +626,7 @@
       "rarity": "uncommon",
       "discovery": "Îlot sur la Mesurado où débarquèrent les premiers colons afro-américains en 1822.",
       "fact": "Il symbolise la fondation de la colonie qui deviendra le Liberia indépendant.",
-      "sources": [
-        "Britannica — Liberia",
-        "Britannica — Monrovia"
-      ]
+      "sources": ["Britannica — Liberia", "Britannica — Monrovia"]
     }
   },
   {
@@ -732,9 +641,7 @@
       "rarity": "common",
       "discovery": "Cascades en forêt près de Gbarnga, site naturel populaire du centre du Liberia.",
       "fact": "Deux chutes successives y alimentent des bassins naturels fréquentés par les visiteurs.",
-      "sources": [
-        "Britannica — Liberia"
-      ]
+      "sources": ["Britannica — Liberia"]
     }
   },
   {
@@ -749,9 +656,7 @@
       "rarity": "epic",
       "discovery": "Cité antique punique puis romaine sur la côte méditerranéenne, à l’ouest de Tripoli.",
       "fact": "Son théâtre restauré et ses temples témoignent du commerce saharien et maritime de la Tripolitaine.",
-      "sources": [
-        "UNESCO — Archaeological Site of Sabratha"
-      ]
+      "sources": ["UNESCO — Archaeological Site of Sabratha"]
     }
   },
   {
@@ -766,9 +671,7 @@
       "rarity": "rare",
       "discovery": "Oasis fortifiée du Sahara, « perle du désert », à la frontière algérienne et tunisienne.",
       "fact": "Son tissu urbain couvert et ses maisons à patio sont inscrits au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Old Town of Ghadamès"
-      ]
+      "sources": ["UNESCO — Old Town of Ghadamès"]
     }
   },
   {
@@ -783,9 +686,7 @@
       "rarity": "epic",
       "discovery": "Colline sacrée et résidence royale merina, au nord d’Antananarivo.",
       "fact": "Palais, enceintes et lieux de culte y incarnent l’identité politique et spirituelle du royaume merina.",
-      "sources": [
-        "UNESCO — Royal Hill of Ambohimanga"
-      ]
+      "sources": ["UNESCO — Royal Hill of Ambohimanga"]
     }
   },
   {
@@ -800,9 +701,7 @@
       "rarity": "rare",
       "discovery": "Plus grand ensemble de peintures rupestres d’Afrique centrale, lié aux Chewa et Akafula.",
       "fact": "Inscrit au patrimoine mondial, le site compte plus de 120 abris ornés.",
-      "sources": [
-        "UNESCO — Chongoni Rock-Art Area"
-      ]
+      "sources": ["UNESCO — Chongoni Rock-Art Area"]
     }
   },
   {
@@ -817,9 +716,7 @@
       "rarity": "uncommon",
       "discovery": "Massif granitique culminant à 3 002 m, point culminant du Malawi.",
       "fact": "Ses plateaux brumeux abritent des forêts de cèdres du Mulanje, espèce endémique menacée.",
-      "sources": [
-        "Britannica — Mulanje Massif"
-      ]
+      "sources": ["Britannica — Mulanje Massif"]
     }
   },
   {
@@ -834,10 +731,7 @@
       "rarity": "legendary",
       "discovery": "Escarpement de grès du pays dogon, villages perchés et sanctuaires rupestres.",
       "fact": "Architecture, masques et cosmogonie dogon y forment un paysage culturel inscrit au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Cliff of Bandiagara (Land of the Dogons)",
-        "Britannica — Dogon"
-      ]
+      "sources": ["UNESCO — Cliff of Bandiagara (Land of the Dogons)", "Britannica — Dogon"]
     }
   },
   {
@@ -852,9 +746,7 @@
       "rarity": "uncommon",
       "discovery": "Dunes de sables latéritiques aux teintes naturelles contrastées, dans le sud-ouest de Maurice.",
       "fact": "L’oxydation du fer et de l’aluminium y crée des bandes ocre, violettes et rouges sans se mélanger.",
-      "sources": [
-        "Britannica — Mauritius"
-      ]
+      "sources": ["Britannica — Mauritius"]
     }
   },
   {
@@ -869,9 +761,7 @@
       "rarity": "rare",
       "discovery": "Immense parc côtier de dunes, îles et vasières entre Nouadhibou et Cap Timiris.",
       "fact": "Halte majeure pour les oiseaux migrateurs paléarctiques, inscrit au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Banc d'Arguin National Park"
-      ]
+      "sources": ["UNESCO — Banc d'Arguin National Park"]
     }
   },
   {
@@ -886,9 +776,7 @@
       "rarity": "rare",
       "discovery": "Parc de savane et de forêt au pied du mont Gorongosa, relancé après la guerre civile.",
       "fact": "Sa restauration écologique en a fait un modèle de conservation communautaire en Afrique australe.",
-      "sources": [
-        "Britannica — Gorongosa National Park"
-      ]
+      "sources": ["Britannica — Gorongosa National Park"]
     }
   },
   {
@@ -903,9 +791,7 @@
       "rarity": "uncommon",
       "discovery": "Chaîne d’îles coralliennes du nord du Mozambique, parc national marin et terrestre.",
       "fact": "Récifs, mangroves et villages swahilis y coexistent le long de la côte de l’océan Indien.",
-      "sources": [
-        "Britannica — Quirimbas Islands"
-      ]
+      "sources": ["Britannica — Quirimbas Islands"]
     }
   },
   {
@@ -920,9 +806,7 @@
       "rarity": "epic",
       "discovery": "Site d’art rupestre du Damaraland, parmi les plus riches d’Afrique australe.",
       "fact": "Plus de 2 000 gravures sur grès y représentent animaux et empreintes ; inscrites à l’UNESCO.",
-      "sources": [
-        "UNESCO — Twyfelfontein or /Ui-//aes"
-      ]
+      "sources": ["UNESCO — Twyfelfontein or /Ui-//aes"]
     }
   },
   {
@@ -937,9 +821,7 @@
       "rarity": "rare",
       "discovery": "Parc centré sur l’immense pan salé d’Etosha, point d’eau vital en saison sèche.",
       "fact": "Éléphants, lions, rhinocéros et antilopes s’y concentrent autour des waterholes.",
-      "sources": [
-        "Britannica — Etosha National Park"
-      ]
+      "sources": ["Britannica — Etosha National Park"]
     }
   },
   {
@@ -954,9 +836,7 @@
       "rarity": "rare",
       "discovery": "Immense réserve saharienne alliant massif de l’Aïr et dunes du Ténéré.",
       "fact": "Inscrite au patrimoine mondial, elle abrite addax, gazelles et art rupestre touareg.",
-      "sources": [
-        "UNESCO — Air and Ténéré Natural Reserves"
-      ]
+      "sources": ["UNESCO — Air and Ténéré Natural Reserves"]
     }
   },
   {
@@ -971,10 +851,7 @@
       "rarity": "uncommon",
       "discovery": "Dernière population de girafes d’Afrique de l’Ouest vivant librement en zone peuplée.",
       "fact": "La sous-espèce peralta a été sauvée près de Niamey grâce à une protection communautaire.",
-      "sources": [
-        "Britannica — Niger",
-        "UICN — Giraffa camelopardalis peralta"
-      ]
+      "sources": ["Britannica — Niger", "UICN — Giraffa camelopardalis peralta"]
     }
   },
   {
@@ -989,9 +866,7 @@
       "rarity": "rare",
       "discovery": "Village fortifié et terrasses agricoles des monts Mandara, dans l’État d’Adamawa.",
       "fact": "Premier site culturel nigérian inscrit à l’UNESCO, il illustre une société montagnarde sidérurgique.",
-      "sources": [
-        "UNESCO — Sukur Cultural Landscape"
-      ]
+      "sources": ["UNESCO — Sukur Cultural Landscape"]
     }
   },
   {
@@ -1006,9 +881,7 @@
       "rarity": "epic",
       "discovery": "Enceinte royale baganda abritant les tombeaux de quatre kabakas, à Kampala.",
       "fact": "Le grand toit de chaume du Muzibu Azaala Mpanga est un chef-d’œuvre d’architecture en matériaux végétaux.",
-      "sources": [
-        "UNESCO — Tombs of Buganda Kings at Kasubi"
-      ]
+      "sources": ["UNESCO — Tombs of Buganda Kings at Kasubi"]
     }
   },
   {
@@ -1023,9 +896,7 @@
       "rarity": "rare",
       "discovery": "Réduction spectaculaire du Nil Victoria en un étroit goulot, au cœur d’un parc national.",
       "fact": "Crocodiles et hippopotames peuplent le fleuve en contrebas des cascades.",
-      "sources": [
-        "Britannica — Murchison Falls"
-      ]
+      "sources": ["Britannica — Murchison Falls"]
     }
   },
   {
@@ -1040,9 +911,7 @@
       "rarity": "legendary",
       "discovery": "Ensemble de lieux de mémoire (Nyamata, Murambi, Gisozi, Bisesero) inscrits à l’UNESCO en 2023.",
       "fact": "Ils documentent le génocide des Tutsi de 1994 et le travail de réconciliation du Rwanda.",
-      "sources": [
-        "UNESCO — Memorial sites of the Genocide"
-      ]
+      "sources": ["UNESCO — Memorial sites of the Genocide"]
     }
   },
   {
@@ -1057,9 +926,7 @@
       "rarity": "uncommon",
       "discovery": "Danse guerrière traditionnelle des Intore, autrefois liée à la cour royale.",
       "fact": "Danses, chants et tambours expriment encore la fierté et l’unité culturelle rwandaise.",
-      "sources": [
-        "Britannica — Rwanda"
-      ]
+      "sources": ["Britannica — Rwanda"]
     }
   },
   {
@@ -1074,10 +941,7 @@
       "rarity": "rare",
       "discovery": "Complexe forestier frontalier du Cameroun et du Congo, riche en éléphants et gorilles.",
       "fact": "La clairière de Dzanga Bai concentre des dizaines d’éléphants de forêt autour d’un marais salé.",
-      "sources": [
-        "UNESCO — Sangha Trinational",
-        "Britannica — Dzanga-Sangha"
-      ]
+      "sources": ["UNESCO — Sangha Trinational", "Britannica — Dzanga-Sangha"]
     }
   },
   {
@@ -1092,9 +956,7 @@
       "rarity": "common",
       "discovery": "Cathédrale de la capitale centrafricaine, édifice religieux majeur du centre-ville.",
       "fact": "Elle a accueilli la visite du pape François en 2015, symbole d’espoir en période de crise.",
-      "sources": [
-        "Britannica — Bangui"
-      ]
+      "sources": ["Britannica — Bangui"]
     }
   },
   {
@@ -1109,9 +971,7 @@
       "rarity": "uncommon",
       "discovery": "Grande église de style romano-byzantin construite de 1943 à 1949 à Brazzaville.",
       "fact": "Sa flèche verte et sa nef spacieuse en font un repère de la capitale congolaise.",
-      "sources": [
-        "Britannica — Brazzaville"
-      ]
+      "sources": ["Britannica — Brazzaville"]
     }
   },
   {
@@ -1126,9 +986,7 @@
       "rarity": "rare",
       "discovery": "Forêt primaire du nord du Congo, composante du Trinational de la Sangha.",
       "fact": "Gorilles des plaines, chimpanzés et éléphants de forêt y vivent dans un milieu peu perturbé.",
-      "sources": [
-        "UNESCO — Sangha Trinational"
-      ]
+      "sources": ["UNESCO — Sangha Trinational"]
     }
   },
   {
@@ -1143,9 +1001,7 @@
       "rarity": "rare",
       "discovery": "Parc des monts Kahuzi et Biega, refuge des gorilles de Grauer.",
       "fact": "Inscrit au patrimoine mondial, il est gravement menacé par l’insécurité et l’exploitation minière.",
-      "sources": [
-        "UNESCO — Kahuzi-Biega National Park"
-      ]
+      "sources": ["UNESCO — Kahuzi-Biega National Park"]
     }
   },
   {
@@ -1160,10 +1016,7 @@
       "rarity": "rare",
       "discovery": "Rapides du bas Congo parmi les plus puissants du monde par leur débit.",
       "fact": "Le site concentre un potentiel hydroélectrique exceptionnel sur le second fleuve d’Afrique.",
-      "sources": [
-        "Britannica — Congo River",
-        "Britannica — Inga Falls"
-      ]
+      "sources": ["Britannica — Congo River", "Britannica — Inga Falls"]
     }
   },
   {
@@ -1178,9 +1031,7 @@
       "rarity": "legendary",
       "discovery": "L’un des plus grands atolls coralliens élevés du monde, au sud-ouest des Seychelles.",
       "fact": "Il abrite la plus grande population de tortues géantes des Seychelles, inscrite au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Aldabra Atoll"
-      ]
+      "sources": ["UNESCO — Aldabra Atoll"]
     }
   },
   {
@@ -1195,9 +1046,7 @@
       "rarity": "uncommon",
       "discovery": "Plage bordée de blocs de granite sculptés par l’érosion, sur La Digue.",
       "fact": "Ses rochers et son lagon peu profond en font l’une des images les plus célèbres des Seychelles.",
-      "sources": [
-        "Britannica — Seychelles"
-      ]
+      "sources": ["Britannica — Seychelles"]
     }
   },
   {
@@ -1212,9 +1061,7 @@
       "rarity": "rare",
       "discovery": "Ancien comptoir britannique de traite des esclaves, au nord de Freetown.",
       "fact": "Ses ruines de fort et d’entrepôts rappellent le rôle de la Sierra Leone dans la traite atlantique.",
-      "sources": [
-        "Britannica — Bunce Island"
-      ]
+      "sources": ["Britannica — Bunce Island"]
     }
   },
   {
@@ -1229,9 +1076,7 @@
       "rarity": "common",
       "discovery": "Fromager historique du centre de Freetown, lieu de mémoire des affranchis.",
       "fact": "Selon la tradition, les premiers colons noirs s’y rassemblèrent à la fondation de la ville en 1787.",
-      "sources": [
-        "Britannica — Freetown"
-      ]
+      "sources": ["Britannica — Freetown"]
     }
   },
   {
@@ -1246,9 +1091,7 @@
       "rarity": "uncommon",
       "discovery": "Mosquée historique du quartier Hamar Weyne, parmi les plus anciennes de Mogadiscio.",
       "fact": "Elle témoigne du rayonnement islamique et commercial de la côte somalie au Moyen Âge.",
-      "sources": [
-        "Britannica — Mogadishu"
-      ]
+      "sources": ["Britannica — Mogadishu"]
     }
   },
   {
@@ -1263,9 +1106,7 @@
       "rarity": "common",
       "discovery": "Pointe extrême nord-est de la Corne de l’Afrique, entre golfe d’Aden et océan Indien.",
       "fact": "Les navigateurs antiques le connaissaient comme un repère majeur de la route de l’encens.",
-      "sources": [
-        "Britannica — Cape Guardafui"
-      ]
+      "sources": ["Britannica — Cape Guardafui"]
     }
   },
   {
@@ -1280,9 +1121,7 @@
       "rarity": "epic",
       "discovery": "Montagne sacrée et temples koushites près de Karima, cœur religieux de Napata.",
       "fact": "Avec les sites de la région napatéenne, elle est inscrite au patrimoine mondial.",
-      "sources": [
-        "UNESCO — Gebel Barkal and the Sites of the Napatan Region"
-      ]
+      "sources": ["UNESCO — Gebel Barkal and the Sites of the Napatan Region"]
     }
   },
   {
@@ -1297,9 +1136,7 @@
       "rarity": "rare",
       "discovery": "Capitale de l’un des plus anciens royaumes d’Afrique, en amont de la troisième cataracte.",
       "fact": "Son deffufa de briques crues et ses nécropoles révèlent une civilisation contemporaine de l’Égypte pharaonique.",
-      "sources": [
-        "Britannica — Kerma"
-      ]
+      "sources": ["Britannica — Kerma"]
     }
   },
   {
@@ -1314,10 +1151,7 @@
       "rarity": "uncommon",
       "discovery": "Vaste parc de savane connu pour la migration des antilopes tiang et des gazelles de Mongalla.",
       "fact": "Après des décennies de conflit, il reste l’un des grands réservoirs de faune d’Afrique de l’Est.",
-      "sources": [
-        "Britannica — South Sudan",
-        "African Parks — Boma"
-      ]
+      "sources": ["Britannica — South Sudan", "African Parks — Boma"]
     }
   },
   {
@@ -1332,9 +1166,7 @@
       "rarity": "common",
       "discovery": "Peuple pastoral nilotique du Soudan du Sud, lié aux troupeaux de zébus.",
       "fact": "Chants, scarifications et cycles saisonniers de transhumance structurent encore la vie sociale dinka.",
-      "sources": [
-        "Britannica — Dinka"
-      ]
+      "sources": ["Britannica — Dinka"]
     }
   },
   {
@@ -1349,9 +1181,7 @@
       "rarity": "uncommon",
       "discovery": "Aire protégée couvrant forêts de montagne et côtes des deux îles principales.",
       "fact": "Elle abrite une avifaune endémique exceptionnelle dans les forêts guinéennes du Golfe de Guinée.",
-      "sources": [
-        "Britannica — São Tomé and Príncipe"
-      ]
+      "sources": ["Britannica — São Tomé and Príncipe"]
     }
   },
   {
@@ -1366,9 +1196,7 @@
       "rarity": "common",
       "discovery": "Ancienne plantation coloniale de cacao, parmi les plus vastes de l’île.",
       "fact": "Ses bâtiments et son hôpital témoignent de l’économie de plantation qui façonna l’archipel.",
-      "sources": [
-        "Britannica — São Tomé and Príncipe"
-      ]
+      "sources": ["Britannica — São Tomé and Príncipe"]
     }
   },
   {
@@ -1383,9 +1211,7 @@
       "rarity": "rare",
       "discovery": "Série de lacs dans le Sahara tchadien, alimentés par des nappes fossiles.",
       "fact": "Inscrits au patrimoine mondial, ils forment un paysage d’eau turquoise au milieu des dunes.",
-      "sources": [
-        "UNESCO — Lakes of Ounianga"
-      ]
+      "sources": ["UNESCO — Lakes of Ounianga"]
     }
   },
   {
@@ -1400,10 +1226,7 @@
       "rarity": "rare",
       "discovery": "Parc de savane du bassin du Salamat, sauvé du braconnage au XXIe siècle.",
       "fact": "Ses troupeaux d’éléphants et ses oiseaux d’eau en font un joyau de conservation sahélienne.",
-      "sources": [
-        "Britannica — Zakouma National Park",
-        "African Parks"
-      ]
+      "sources": ["Britannica — Zakouma National Park", "African Parks"]
     }
   },
   {
@@ -1418,10 +1241,7 @@
       "rarity": "uncommon",
       "discovery": "Grand marché vodoun de Lomé, connu pour ses amulettes et objets rituels.",
       "fact": "Il illustre la vitalité des pratiques religieuses ouest-africaines dans la capitale togolaise.",
-      "sources": [
-        "Britannica — Lomé",
-        "Britannica — Vodou"
-      ]
+      "sources": ["Britannica — Lomé", "Britannica — Vodou"]
     }
   },
   {
@@ -1436,9 +1256,7 @@
       "rarity": "common",
       "discovery": "Plus grand parc du Togo, forêts et savanes entre Fazao et Malfakassa.",
       "fact": "Il protège éléphants, buffles et une avifaune diversifiée sur les contreforts de l’Atakora.",
-      "sources": [
-        "Britannica — Togo"
-      ]
+      "sources": ["Britannica — Togo"]
     }
   },
   {
@@ -1453,10 +1271,7 @@
       "rarity": "epic",
       "discovery": "Mosquée fondatrice de l’Ifriqiya, modèle de l’architecture maghrébine.",
       "fact": "Son minaret et sa cour à colonnades font de Kairouan l’une des villes saintes de l’islam sunnite.",
-      "sources": [
-        "UNESCO — Kairouan",
-        "Britannica — Kairouan"
-      ]
+      "sources": ["UNESCO — Kairouan", "Britannica — Kairouan"]
     }
   },
   {
@@ -1471,9 +1286,7 @@
       "rarity": "rare",
       "discovery": "Parc de la vallée du Luangwa, berceau du walking safari moderne.",
       "fact": "Hippopotames, lions et éléphants y abondent le long des méandres du fleuve.",
-      "sources": [
-        "Britannica — South Luangwa National Park"
-      ]
+      "sources": ["Britannica — South Luangwa National Park"]
     }
   },
   {
@@ -1488,10 +1301,7 @@
       "rarity": "uncommon",
       "discovery": "Migration rituelle annuelle du roi lozi hors de la plaine inondable du Zambèze.",
       "fact": "La pirogue royale Nalikwanda conduit la cour de Lealui vers Limulunga au rythme des tambours.",
-      "sources": [
-        "Britannica — Kuomboka",
-        "Britannica — Lozi"
-      ]
+      "sources": ["Britannica — Kuomboka", "Britannica — Lozi"]
     }
   },
   {
@@ -1506,9 +1316,7 @@
       "rarity": "epic",
       "discovery": "Parc de la vallée du Zambèze, fameux pour ses forêts de mahoganys et ses mares saisonnières.",
       "fact": "Inscrit au patrimoine mondial avec les collines de Sapi et Chewore pour sa faune exceptionnelle.",
-      "sources": [
-        "UNESCO — Mana Pools National Park"
-      ]
+      "sources": ["UNESCO — Mana Pools National Park"]
     }
   },
   {
@@ -1523,9 +1331,7 @@
       "rarity": "rare",
       "discovery": "Paysage de chaos granitiques au sud de Bulawayo, sacré pour les Ndebele et les San.",
       "fact": "Art rupestre, tombe de Cecil Rhodes et aigles noirs y coexistent dans un parc national UNESCO.",
-      "sources": [
-        "UNESCO — Matobo Hills"
-      ]
+      "sources": ["UNESCO — Matobo Hills"]
     }
   },
   {
@@ -1540,10 +1346,7 @@
       "rarity": "rare",
       "discovery": "Site archéologique pré-aksoumite et aksoumite sur les hauts plateaux érythréens.",
       "fact": "Temples, digues et inscriptions rappellent une occupation millénaire sur la route de la mer Rouge.",
-      "sources": [
-        "UNESCO — Qohaito (liste indicative)",
-        "Britannica — Eritrea"
-      ]
+      "sources": ["UNESCO — Qohaito (liste indicative)", "Britannica — Eritrea"]
     }
   },
   {
@@ -1558,9 +1361,7 @@
       "rarity": "uncommon",
       "discovery": "Ancien port ottoman puis italien, aux îles et façades coralliennes de la mer Rouge.",
       "fact": "Son architecture ottomane et Art déco témoigne des empires qui se sont disputé la Corne.",
-      "sources": [
-        "Britannica — Massawa"
-      ]
+      "sources": ["Britannica — Massawa"]
     }
   }
 ]

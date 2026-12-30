@@ -30,9 +30,7 @@ export function getSupabaseConfig(): SupabaseConfig | null {
 export function getAppOrigin(): string | null {
   const extra = (Constants.expoConfig?.extra ?? {}) as Extra;
   const raw =
-    readString(extra.appUrl) ??
-    readString(process.env.EXPO_PUBLIC_APP_URL) ??
-    readString(process.env.APP_URL);
+    readString(extra.appUrl) ?? readString(process.env.EXPO_PUBLIC_APP_URL) ?? readString(process.env.APP_URL);
   if (!raw) return null;
   return raw.replace(/\/$/, '');
 }
