@@ -1,5 +1,5 @@
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { memo, useCallback, useEffect, useMemo, useState } from 'react';
+import { memo, useCallback, useMemo, useState } from 'react';
 import { FlatList, Platform, ScrollView, StyleSheet, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
@@ -113,9 +113,12 @@ export default function CollectionScreen() {
     [data, filters],
   );
 
-  useEffect(() => {
+  // La pagination repart du début quand la grille change (ajustement pendant le rendu).
+  const [pagedFor, setPagedFor] = useState({ initialCount, filters, view });
+  if (pagedFor.initialCount !== initialCount || pagedFor.filters !== filters || pagedFor.view !== view) {
+    setPagedFor({ initialCount, filters, view });
     setVisibleCount(initialCount);
-  }, [initialCount, filters, view]);
+  }
 
   const visibleItems = useMemo((): GridItem[] => {
     if (data.status !== 'ready') return [];

@@ -227,27 +227,31 @@ export function WorldMap({
     interactionRef.current = interactionEnabled;
   }, [interactionEnabled]);
 
-  const animateTo = (target: { scale: number; x: number; y: number }) => {
-    if (reduceMotion) {
-      scale.set(target.scale);
-      x.set(target.x);
-      y.set(target.y);
-    } else {
-      scale.set(withTiming(target.scale, { duration: 350 }));
-      x.set(withTiming(target.x, { duration: 350 }));
-      y.set(withTiming(target.y, { duration: 350 }));
-    }
-  };
+  const animateTo = useCallback(
+    (target: { scale: number; x: number; y: number }) => {
+      if (reduceMotion) {
+        scale.set(target.scale);
+        x.set(target.x);
+        y.set(target.y);
+      } else {
+        scale.set(withTiming(target.scale, { duration: 350 }));
+        x.set(withTiming(target.x, { duration: 350 }));
+        y.set(withTiming(target.y, { duration: 350 }));
+      }
+    },
+    [reduceMotion, scale, x, y],
+  );
 
   useEffect(() => {
     // Destination d’expédition (gagnant du tirage) ou sélection manuelle.
     const focusId = selected ?? drawWinner;
     const wasSelected = prevSelected.current;
     prevSelected.current = focusId;
+    const bounds = geometry(width, height, { contentWidth, contentHeight, insetRight, insetBottom });
 
     // Croix du panneau : même reset que le bouton « Vue d’ensemble ».
     if (!focusId) {
-      if (wasSelected) animateTo({ scale: 1, ...clampTranslation(1, 0, 0, g) });
+      if (wasSelected) animateTo({ scale: 1, ...clampTranslation(1, 0, 0, bounds) });
       return;
     }
     const country = mapCountryByNumeric(focusId);
@@ -257,17 +261,9 @@ export function WorldMap({
       offsetX + country.cx * ratio,
       offsetY + country.cy * ratio,
       Math.max(scale.get(), focusScaleForCountry(country, expeditionBoost)),
-      geometry(width, height, { contentWidth, contentHeight, insetRight, insetBottom }),
+      bounds,
     );
-    if (reduceMotion) {
-      scale.set(target.scale);
-      x.set(target.x);
-      y.set(target.y);
-    } else {
-      scale.set(withTiming(target.scale, { duration: 350 }));
-      x.set(withTiming(target.x, { duration: 350 }));
-      y.set(withTiming(target.y, { duration: 350 }));
-    }
+    animateTo(target);
   }, [
     selected,
     drawWinner,
@@ -280,10 +276,8 @@ export function WorldMap({
     contentHeight,
     insetRight,
     insetBottom,
-    reduceMotion,
+    animateTo,
     scale,
-    x,
-    y,
   ]);
 
   const selectAtSvg = useCallback(

@@ -170,8 +170,12 @@ export function OpenPackFlow({
     if (!autoOpen || autoStarted.current) return;
     if (state.phase !== 'sealed') return;
     if (data.status !== 'ready') return;
-    autoStarted.current = true;
-    open();
+    // Différé d’un tick : l’ouverture met à jour l’état, ce qu’un effet ne doit pas faire en direct.
+    const timer = setTimeout(() => {
+      autoStarted.current = true;
+      open();
+    }, 0);
+    return () => clearTimeout(timer);
   }, [autoOpen, state.phase, data.status, open]);
 
   const ordered = useMemo(

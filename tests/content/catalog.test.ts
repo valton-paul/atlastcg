@@ -1,11 +1,19 @@
-import { readFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { readdirSync, readFileSync } from 'node:fs';
+import { join, relative } from 'node:path';
 
 import { parseCatalog } from '../../scripts/content/catalog';
 import { renderSeedSql } from '../../scripts/content/seed-sql';
 
 const root = join(__dirname, '..', '..');
 const readJson = (file: string): unknown => JSON.parse(readFileSync(join(root, 'content', file), 'utf8'));
+
+const illustrationsDir = join(root, 'content', 'illustrations');
+const illustrations = new Set(
+  readdirSync(illustrationsDir, { recursive: true, encoding: 'utf8' }).map((file) =>
+    relative(illustrationsDir, join(illustrationsDir, file)),
+  ),
+);
+const parse = (countries: unknown, game: unknown) => parseCatalog(countries, game, illustrations);
 
 type CountriesDoc = { countries: Record<string, unknown>[] };
 type GameDoc = { packs: { slug: string; dropRates: Record<string, number> }[] };
@@ -18,20 +26,20 @@ function load() {
 }
 
 function issuesOf(countries: unknown, game: unknown) {
-  const result = parseCatalog(countries, game);
+  const result = parse(countries, game);
   return result.ok ? [] : result.issues.map((issue) => issue.message);
 }
 
 describe('catalogue éditorial', () => {
   it('le contenu livré est valide', () => {
     const { countries, game } = load();
-    const result = parseCatalog(countries, game);
+    const result = parse(countries, game);
     expect(result.ok ? [] : result.issues).toEqual([]);
   });
 
   it('supabase/seed.sql correspond exactement au contenu (npm run content:build)', () => {
     const { countries, game } = load();
-    const result = parseCatalog(countries, game);
+    const result = parse(countries, game);
     if (!result.ok) throw new Error('catalogue invalide');
     const seed = readFileSync(join(root, 'supabase', 'seed.sql'), 'utf8');
     expect(seed).toBe(renderSeedSql(result.catalog));
@@ -39,7 +47,7 @@ describe('catalogue éditorial', () => {
 
   it('chaque pays produit des cartes et une expédition', () => {
     const { countries, game } = load();
-    const result = parseCatalog(countries, game);
+    const result = parse(countries, game);
     if (!result.ok) throw new Error('catalogue invalide');
     const { catalog } = result;
     expect(catalog.expeditions).toHaveLength(catalog.countries.length);

@@ -39,7 +39,7 @@ describe('configuration publique', () => {
       SUPABASE_PUBLIC_KEY: 'sb_publishable_x',
       SUPABASE_SECRET_KEY: 'sb_secret_x',
     });
-    expect(config).toEqual({ supabaseUrl: 'https://x.supabase.co', supabaseKey: 'sb_publishable_x' });
+    expect(config).toEqual({ supabaseUrl: 'https://x.supabase.co', supabaseKey: 'sb_publishable_x', appUrl: null });
   });
 
   it('privilégie les variables EXPO_PUBLIC_*', () => {
@@ -47,8 +47,14 @@ describe('configuration publique', () => {
       EXPO_PUBLIC_SUPABASE_URL: 'https://a.supabase.co',
       SUPABASE_URL: 'https://b.supabase.co',
       EXPO_PUBLIC_SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_a',
+      EXPO_PUBLIC_APP_URL: 'https://a.example.com',
+      APP_URL: 'https://b.example.com',
     });
-    expect(config).toEqual({ supabaseUrl: 'https://a.supabase.co', supabaseKey: 'sb_publishable_a' });
+    expect(config).toEqual({
+      supabaseUrl: 'https://a.supabase.co',
+      supabaseKey: 'sb_publishable_a',
+      appUrl: 'https://a.example.com',
+    });
   });
 });
 

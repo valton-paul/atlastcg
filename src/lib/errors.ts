@@ -64,6 +64,7 @@ export const SERVER_ERROR_MESSAGES = {
   CHALLENGE_RATE_LIMITED: 'Vous avez créé beaucoup de défis aujourd’hui. Revenez demain.',
   TOO_MANY_INVITEES: 'Vous pouvez inviter jusqu’à 10 amis par défi.',
   INVALID_REWARD_QUANTITY: 'Cette récompense n’est pas disponible pour le moment.',
+  INVALID_XP: 'Cette récompense n’est pas disponible pour le moment.',
   SETTING_MISSING: 'Ce service n’est pas disponible pour le moment.',
   PLAYER_NOT_INITIALIZED: 'Votre atlas est en cours de préparation. Réessayez dans un instant.',
   DROP_RATES_MUST_SUM_TO_ONE: 'Ce paquet n’est pas disponible pour le moment.',

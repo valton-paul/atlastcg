@@ -65,7 +65,10 @@ function openingPayload() {
 }
 
 async function renderScreen() {
-  const client = new QueryClient({ defaultOptions: { queries: { retry: false }, mutations: { retry: false } } });
+  // gcTime infini : sans cela, les minuteries de purge du cache empêchent Jest de se terminer.
+  const client = new QueryClient({
+    defaultOptions: { queries: { retry: false, gcTime: Infinity }, mutations: { retry: false, gcTime: Infinity } },
+  });
   await render(
     <QueryClientProvider client={client}>
       <OpenPackScreen />

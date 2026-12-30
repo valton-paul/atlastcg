@@ -1,5 +1,5 @@
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
-import { fireEvent, render, screen } from '@testing-library/react-native';
+import { fireEvent, render, screen, waitFor } from '@testing-library/react-native';
 
 import HomeScreen from '@/app/(app)/(tabs)/index';
 import type { AtlasData } from '@/features/player/useAtlasData';
@@ -35,7 +35,10 @@ function ready(packIds: string[]): AtlasData {
 }
 
 async function renderHome() {
-  const client = new QueryClient({ defaultOptions: { queries: { retry: false } } });
+  // gcTime infini : sans cela, les minuteries de purge du cache empêchent Jest de se terminer.
+  const client = new QueryClient({
+    defaultOptions: { queries: { retry: false, gcTime: Infinity }, mutations: { gcTime: Infinity } },
+  });
   await render(
     <QueryClientProvider client={client}>
       <HomeScreen />
@@ -64,7 +67,11 @@ describe('accueil', () => {
   }
 
   it('met en avant le paquet à ouvrir, la réserve et le prochain paquet régénéré', async () => {
-    mockRpc.mockResolvedValue(timerState(2, 7 * 60 + 42));
+    const timer = timerState(2, 7 * 60 + 42);
+    // L’ouverture reste en attente : ce test s’arrête à son déclenchement.
+    mockRpc.mockImplementation((name: string) =>
+      name === 'open_pack' ? new Promise(() => {}) : Promise.resolve(timer),
+    );
     mockData = ready(['a0000000-0000-4000-8000-000000000001', 'a0000000-0000-4000-8000-000000000002']);
     await renderHome();
 
@@ -80,8 +87,9 @@ describe('accueil', () => {
     await fireEvent.press(screen.getByTestId('home-open-pack'));
     // Ouverture en overlay sur l’accueil (pas de navigation vers /open).
     expect(mockRouter.push).not.toHaveBeenCalled();
-    expect(screen.getByLabelText('Fermer')).toBeOnTheScreen();
+    expect(await screen.findByText('Ouverture en cours…')).toBeOnTheScreen();
     expect(screen.getByText('Paquet Classique')).toBeOnTheScreen();
+    await waitFor(() => expect(mockRpc).toHaveBeenCalledWith('open_pack', expect.anything()));
   });
 
   it('cale le compte à rebours sur l’horloge du serveur, pas sur celle de l’appareil', async () => {
@@ -99,7 +107,7 @@ describe('accueil', () => {
     await renderHome();
 
     expect(await screen.findByText('1 / 15')).toBeOnTheScreen();
-    expect(screen.getByText('Réserve pleine')).toBeOnTheScreen();
+    expect(await screen.findByText('Réserve pleine')).toBeOnTheScreen();
     expect(screen.queryByText(/Prochain paquet/)).toBeNull();
   });
 });

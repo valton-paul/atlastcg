@@ -87,9 +87,8 @@ export default function HomeScreen() {
     return [...byPack.values()].sort((a, b) => a.definition.position - b.definition.position);
   }, [data]);
 
-  useEffect(() => {
-    if (selectedIndex >= groups.length) setSelectedIndex(0);
-  }, [groups.length, selectedIndex]);
+  // Ajustement pendant le rendu : le paquet sélectionné a pu disparaître du carrousel.
+  if (selectedIndex !== 0 && selectedIndex >= groups.length) setSelectedIndex(0);
 
   if (data.status === 'loading') return <LoadingState />;
   if (data.status === 'error') return <ErrorState message={errorMessage(data.error)} onRetry={data.retry} />;

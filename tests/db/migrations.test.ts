@@ -28,8 +28,9 @@ describe('migrations sur une base vierge', () => {
 
     await db.admin.query(readSeed());
     await rpc(db, userId, 'ensure_player_initialized');
+    // Lot de départ : 14 classiques, 1 premium, 1 légendaire.
     expect(await scalar<number>(db, 'select count(*)::int from public.user_packs where user_id = $1', [userId])).toBe(
-      2,
+      16,
     );
   });
 
@@ -93,6 +94,7 @@ describe('migrations sur une base vierge', () => {
         'start_expedition',
         'submit_challenge',
         'submit_expedition_step',
+        'sync_expedition_charges',
         'sync_timed_packs',
       ].sort(),
     );
@@ -158,7 +160,17 @@ describe('conversion des doublons existants', () => {
       if (migration.name >= CONVERSION) break;
       await db.admin.query(migration.sql);
     }
-    await db.admin.query(readSeed());
+    // Jeu de données propre à ce schéma ancien : le seed actuel suppose des colonnes ajoutées depuis.
+    await db.admin.query(`
+      insert into public.rarities (rarity, rank, label, duplicate_fragments)
+      values ('common', 1, 'Commune', 5), ('rare', 3, 'Rare', 25);
+      insert into public.countries
+        (iso_code, iso_numeric, name, name_with_article, name_genitive, capital, continent, region, status)
+      values ('FR', '250', 'France', 'la France', 'de la France', 'Paris', 'europe', 'Europe de l’Ouest', 'published');
+      insert into public.cards (slug, title, category, rarity, country_code, status, published_at)
+      values ('pays-fr', 'France', 'country', 'common', 'FR', 'published', now()),
+             ('tour-eiffel', 'Tour Eiffel', 'monument', 'rare', 'FR', 'published', now());
+    `);
   });
   afterAll(() => db.close());
 
